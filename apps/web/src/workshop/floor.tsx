@@ -7,6 +7,7 @@
 import type { LayerId } from '@seyir/core';
 import { useEffect, useId, useRef } from 'react';
 import { useTrail } from '../data.ts';
+import { closeAndReturnFocus } from '../focus.ts';
 import { useT } from '../i18n.ts';
 import { idLabel, useNum } from '../map/common.tsx';
 import { useUi } from '../store.ts';
@@ -67,10 +68,7 @@ export function FloorDialog({
     const dialog = ref.current;
     const opener = document.activeElement instanceof HTMLElement ? document.activeElement : undefined;
     if (dialog && !dialog.open) dialog.showModal();
-    return () => {
-      if (dialog?.open) dialog.close();
-      if (opener?.isConnected) opener.focus();
-    };
+    return () => closeAndReturnFocus(dialog, opener);
   }, []);
   const layer = floor.layer === undefined ? undefined : trail.data?.layers.find((l) => l.layer === floor.layer);
   const touched = layer !== undefined && layer.reads + layer.writes + layer.runs > 0;

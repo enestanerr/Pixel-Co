@@ -1,6 +1,7 @@
 // A modal viewer (the code and diff viewers): the browser's own dialog, so focus stays inside it,
-// Escape closes it and the page behind is inert. Closing gives focus back to what opened it.
+// Escape closes it and the page behind is inert. Closing gives focus back to what opened it, unless the person has already moved it on.
 import { type ReactNode, useEffect, useId, useRef } from 'react';
+import { closeAndReturnFocus } from '../focus.ts';
 import { useT } from '../i18n.ts';
 import { Button, ScrollBox } from '../ui.tsx';
 
@@ -25,10 +26,7 @@ export function Viewer({
     const dialog = ref.current;
     const opener = document.activeElement instanceof HTMLElement ? document.activeElement : undefined;
     if (dialog && !dialog.open) dialog.showModal();
-    return () => {
-      if (dialog?.open) dialog.close();
-      if (opener?.isConnected) opener.focus();
-    };
+    return () => closeAndReturnFocus(dialog, opener);
   }, []);
   return (
     <dialog

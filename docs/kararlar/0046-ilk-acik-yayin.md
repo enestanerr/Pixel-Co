@@ -80,6 +80,14 @@ A0'dan beri hiç koşmamış CI ilk push'ta koştu. `check` dört ortamda da ge�
 - Ubuntu'daki klavye okuma sırası testi bu koşuda ilk denemede geçti.
 - Kararsız testlerin nedeni bulunup giderilmeli. CI'daki tek yeniden deneme onları gizlemez; her koşuda raporda görünürler.
 
+**Beşinci koşu: harita kod görüntüleyici testi gerçek bir hata buldu.**
+
+- Pencere (kod ve fark görüntüleyici, kat penceresi) kapanınca tarayıcı odağı açan düğmeye kendisi verir. Bileşenin temizliği ise odağı bir an sonra yeniden o düğmeye taşıyordu.
+- Kişi arada arama kutusuna geçmişse odak elinden alınıyor, arama listesi de kapanıyordu.
+- Test bunu iki denemede de yakaladı: kapanıştan hemen sonra aramaya yazıyor.
+- Artık odak yalnız kaybolmuşsa geri veriliyor: hiçbir öğede değilse, sayfa gövdesindeyse ya da kapanan pencerenin içindeyse (`apps/web/src/focus.ts`, testi `focus.test.ts`).
+- Harita, erişilebilirlik ve izleme e2e dosyalarının 39 testi geçti; eski kararsız test 8 tekrarda 8/8 geçti.
+
 **Eylem sürümleri.** GitHub eylemleri Node 20 uyarısı veriyordu. `actions/checkout@v7`, `actions/setup-node@v7` ve `pnpm/action-setup@v6` sürümlerine geçildi; üçü de node24 ile çalışıyor ve kıran değişiklikleri bu iş akışını etkilemiyor.
 
 ## Sonuçlar
