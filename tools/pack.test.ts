@@ -161,26 +161,32 @@ describe('[ENT-KURULUM] the published package', () => {
     }
   });
 
-  it('maps two samples exactly as the repository does: the parse worker, the grammars and the SQL parser load', () => {
-    for (const sample of ['samples/fastapi-shop', 'samples/supabase-todo']) {
-      const fromPackage = run(['scan', sample, '--json']);
-      const fromSource = spawnSync(
-        process.execPath,
-        [path.join(root, 'apps/cli/src/bin.ts'), 'scan', sample, '--json'],
-        {
-          cwd: root,
-          encoding: 'utf8',
-          env: env(),
-          timeout: MINUTES,
-        },
-      );
-      expect(fromPackage.status, fromPackage.stderr).toBe(0);
-      expect(fromSource.status, fromSource.stderr).toBe(0);
-      const { generatedAt: _a, ...packedMap } = JSON.parse(fromPackage.stdout);
-      const { generatedAt: _b, ...sourceMap } = JSON.parse(fromSource.stdout);
-      expect(packedMap).toEqual(sourceMap);
-    }
-  });
+  it(
+    'maps two samples exactly as the repository does: the parse worker, the grammars and the SQL parser load',
+    () => {
+      for (const sample of ['samples/fastapi-shop', 'samples/supabase-todo']) {
+        const fromPackage = run(['scan', sample, '--json']);
+        const fromSource = spawnSync(
+          process.execPath,
+          [path.join(root, 'apps/cli/src/bin.ts'), 'scan', sample, '--json'],
+          {
+            cwd: root,
+            encoding: 'utf8',
+            env: env(),
+            timeout: MINUTES,
+          },
+        );
+        expect(fromPackage.status, fromPackage.stderr).toBe(0);
+        expect(fromSource.status, fromSource.stderr).toBe(0);
+        const { generatedAt: _a, ...packedMap } = JSON.parse(fromPackage.stdout);
+        const { generatedAt: _b, ...sourceMap } = JSON.parse(fromSource.stdout);
+        expect(packedMap).toEqual(sourceMap);
+      }
+      // Four programs start here, each allowed a minute: vitest's default 5 s is too short for them on a
+      // CI runner, though not on a developer's computer.
+    },
+    4 * MINUTES,
+  );
 });
 
 /** The first address of this computer that is not its loopback, if it has one. */

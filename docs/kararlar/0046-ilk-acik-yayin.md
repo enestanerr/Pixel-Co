@@ -61,7 +61,8 @@ A0'dan beri hiç koşmamış CI ilk push'ta koştu. `check` dört ortamda da ge�
   - harita aramasında bir seçenek görünür olmuyor;
   - yolculuk testinde sayfa `ERR_FILE_NOT_FOUND` günlüğe düşürüyor.
 
-  Bunlar "Linux'ta sınanmış" yol haritası maddesinin işidir.
+  İkinci koşuda yalnız ilki düştü; diğer ikisi geçti, yani Linux'ta kararsızlar. Bunlar "Linux'ta sınanmış" yol haritası maddesinin işidir.
+- **pack testinin "iki örneği haritalar" adımı** dört program başlatıyor; her birine zaten 1 dk tanınıyordu. vitest'in genel 5 sn sınırı ikinci koşuda bunları kesti; bu test için 4 dk yapıldı.
 
 **Eylem sürümleri.** GitHub eylemleri Node 20 uyarısı veriyordu. `actions/checkout@v7`, `actions/setup-node@v7` ve `pnpm/action-setup@v6` sürümlerine geçildi; üçü de node24 ile çalışıyor ve kıran değişiklikleri bu iş akışını etkilemiyor.
 
