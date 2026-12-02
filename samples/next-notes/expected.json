@@ -1,0 +1,242 @@
+{
+  "sample": "next-notes",
+  "note": "Elle yazıldı: kaynak okunarak, harita çalıştırılmadan (docs/19 §5).",
+  "notes": [
+    "usedIn yalnız içe aktarma satırlarını sayar: JSX'in örtük react/jsx-runtime'ı sayılmaz; hiçbir dosyada adıyla içe aktarılmayan @types/*, eslint, eslint-config-next, prisma, react-dom, tsx ve typescript 0.",
+    "README: `cp .env.example .env` kabuk adımı, `#` satırı yorum, ```text bloğu kabuk değil; `npx prisma migrate dev` veritabanı komutu olduğu için other.",
+    "`db:push` betiğinin adı bir tür söylemez; komutu (prisma db push) veritabanı sınıfında olduğu için other.",
+    "Çalıştırma türleri docs/10 §6.4'ten yeniden çıkarıldı, hiçbiri değişmedi: betik adları dev, build, start, lint, test türü söyler; README'de npm install install, npm run dev betikle aynı komut olduğu için dev, npm test test.",
+    "Ortam listeleri (docs/10 §8.2): NODE_ENV kodda okunur (lib/db.ts), örnekte yok; NEXTAUTH_URL örnekte var, projenin kodunda okunmaz (next-auth kendi okur); NEXT_PUBLIC_STRIPE_SECRET_KEY istemci önekli ve adında SECRET var: exposedSecrets. NEXT_PUBLIC_APP_URL açık ama sır gibi durmuyor.",
+    "prisma/schema.prisma'daki env(\"DATABASE_URL\") D-15 kalıplarından biri değil; DATABASE_URL'in usedIn'i yalnız lib/db.ts.",
+    "Kullanılmayan (docs/10 §8.1): react-dom dependencies'te ve hiçbir dosya içe aktarmıyor (Next kendi kullanır): unused. Sıfır kullanımlı öteki paketler devDependencies'te ya da @types/*; sayılmaz.",
+    "Uç noktalar (D-05): route.ts'in dışa aktardığı her yöntem bir uç nokta; yol klasörden, parametre Next'in yazdığı gibi ([id], [...nextauth]). handler dışa aktarılan işlevin adıdır; NextAuth yolunda işleyici adsız bir değerdir (handler = NextAuth(...)), beklenmez. Bileşenlerdeki fetch('/api/notes') çağrıları uç nokta değildir.",
+    "Sayfalar (D-16): app/**/page.tsx; layout.tsx, not-found.tsx ve providers.tsx sayfa değildir.",
+    "Okuma ve yazma (docs/10 §6.2): not uçları lib/session.ts'teki currentUser'ı (db.user.findUnique: user okuma) ve lib/notes.ts işlevlerini çağırır (findMany, findFirst okuma; create, deleteMany yazma). createNote'taki tags: { connectOrCreate } Tag modelinin adını taşımaz: sayılmaz. NextAuth, lib/auth.ts'teki signIn geri çağrısını (db.user.upsert) GitHub dönüşünde, bir GET isteğinde çalıştırır; POST girişi başlatır ya da çıkış yapar (JWT oturumu, bağdaştırıcı yok): user'a yalnız GET yazar.",
+    "Tablolar (D-08): tablo adı model adının küçük harflisi; ilişki alanları (notes, author, tags) kolon değildir. Prisma'nın örtük _NoteToTag tablosu şemada yazılı değil: beklenmez. Prisma şeması satır güvenliğini ifade etmez: rls unknown.",
+    "Model çağrısı (D-13): lib/summarize.ts 8. satırdaki generateText; model anthropic('claude-opus-5-5') içinde dizgi olarak yazılmış. provider beklenmez: docs/10 §7.1 bu çağrıyı 'Vercel AI SDK' satırına koyar, modeli sunan ise Anthropic. Testteki vi.mocked(generateText) çağrı değildir.",
+    "Dış servisler (D-14): next-auth docs/10 §7.3'te bir kimlik servisi; onu içe aktaran yedi dosyanın her birinden calls kenarı çıkar (usedIn'deki yedi dosya). upgrade-banner.tsx Stripe'a SDK olmadan fetch ile gider: stripe öğesi beklenmez (ret örneği). @prisma/client ve @ai-sdk/anthropic servis listesinde değil.",
+    "Testler (D-17): Vitest kökte (vitest.config.ts); it( sayısı 2 + 3 = 5; tests kenarları test dosyalarının içe aktardığı iki kaynak dosyaya.",
+    "Bileşenler (D-16, isComponentFile kuralı): components/ altındaki .tsx dosyaları (ui/button.tsx dahil); components/ui/index.ts .ts olduğu için bileşen değil. app/ altındakiler Next.js'in rota dosyaları (page, layout, not-found) ya da küçük harfle adlanmış, components/ dışında bir dosyadır (providers.tsx): bileşen sayılmaz.",
+    "Okunmayanlar (docs/10 §10): kapsamın yalnız saydığı tek dil prisma (1 dosya). D-08 onu okuduğu için veritabanı merceği saymaz. Prisma tablo tanımlar; içinde uç nokta, model çağrısı, sayfa ya da test olmaz, bu yüzden dil kuralı onu api, model, ui ve tests merceklerine yazmaz. Ortam değişkenini ise env(\"…\") ile okur ve D-15 Prisma dosyası açmaz: schema.prisma'daki env(\"DATABASE_URL\") ortam merceğine girmez, ortam merceği prisma'yı sayar. Yığınların ve kütüphanelerin hepsi merceklerin okuduğu türden ya da hiçbir merceği ilgilendirmeyen türden; kütüphane bildirimi yalnız package.json.",
+    "Okuma ve yazmada bilinen eksik (knownMissing): NextAuth'un signIn geri çağrısındaki user yazması; gerekçesi girdinin yanında."
+  ],
+  "files": [
+    [".env.example", "env"],
+    [".eslintrc.json", "json"],
+    [".gitignore", "other"],
+    ["README.md", "markdown"],
+    ["app/api/auth/[...nextauth]/route.ts", "typescript"],
+    ["app/api/notes/[id]/route.ts", "typescript"],
+    ["app/api/notes/route.ts", "typescript"],
+    ["app/globals.css", "css"],
+    ["app/layout.tsx", "typescript"],
+    ["app/login/page.tsx", "typescript"],
+    ["app/not-found.tsx", "typescript"],
+    ["app/notes/[id]/page.tsx", "typescript"],
+    ["app/page.tsx", "typescript"],
+    ["app/providers.tsx", "typescript"],
+    ["components/delete-note-button.tsx", "typescript"],
+    ["components/header.tsx", "typescript"],
+    ["components/new-note-form.tsx", "typescript"],
+    ["components/note-card.tsx", "typescript"],
+    ["components/note-list.tsx", "typescript"],
+    ["components/share-button.tsx", "typescript"],
+    ["components/ui/button.tsx", "typescript"],
+    ["components/ui/index.ts", "typescript"],
+    ["components/upgrade-banner.tsx", "typescript"],
+    ["expected.json", "json"],
+    ["lib/auth.ts", "typescript"],
+    ["lib/config.ts", "typescript"],
+    ["lib/db.ts", "typescript"],
+    ["lib/notes.ts", "typescript"],
+    ["lib/session.ts", "typescript"],
+    ["lib/summarize.ts", "typescript"],
+    ["lib/validation.ts", "typescript"],
+    ["middleware.ts", "typescript"],
+    ["next.config.ts", "typescript"],
+    ["package-lock.json", "json"],
+    ["package.json", "json"],
+    ["prisma/schema.prisma", "prisma"],
+    ["prisma/seed.ts", "typescript"],
+    ["tests/summarize.test.ts", "typescript"],
+    ["tests/validation.test.ts", "typescript"],
+    ["tsconfig.json", "json"],
+    ["vitest.config.ts", "typescript"]
+  ],
+  "stacks": [
+    "data-tool:prisma",
+    "framework:next",
+    "framework:react",
+    "language:typescript",
+    "package-manager:npm",
+    "runtime:node"
+  ],
+  "subprojects": [],
+  "imports": [
+    ["app/api/auth/[...nextauth]/route.ts", "lib/auth.ts"],
+    ["app/api/notes/[id]/route.ts", "lib/notes.ts"],
+    ["app/api/notes/[id]/route.ts", "lib/session.ts"],
+    ["app/api/notes/route.ts", "lib/notes.ts"],
+    ["app/api/notes/route.ts", "lib/session.ts"],
+    ["app/api/notes/route.ts", "lib/summarize.ts"],
+    ["app/api/notes/route.ts", "lib/validation.ts"],
+    ["app/layout.tsx", "app/globals.css"],
+    ["app/layout.tsx", "app/providers.tsx"],
+    ["app/layout.tsx", "components/header.tsx"],
+    ["app/layout.tsx", "lib/config.ts"],
+    ["app/login/page.tsx", "components/ui/index.ts"],
+    ["app/notes/[id]/page.tsx", "components/delete-note-button.tsx"],
+    ["app/notes/[id]/page.tsx", "components/share-button.tsx"],
+    ["app/notes/[id]/page.tsx", "lib/notes.ts"],
+    ["app/notes/[id]/page.tsx", "lib/session.ts"],
+    ["app/page.tsx", "components/new-note-form.tsx"],
+    ["app/page.tsx", "components/note-list.tsx"],
+    ["app/page.tsx", "lib/notes.ts"],
+    ["app/page.tsx", "lib/session.ts"],
+    ["components/delete-note-button.tsx", "components/ui/index.ts"],
+    ["components/header.tsx", "components/ui/index.ts"],
+    ["components/header.tsx", "components/upgrade-banner.tsx"],
+    ["components/new-note-form.tsx", "components/ui/index.ts"],
+    ["components/note-list.tsx", "components/note-card.tsx"],
+    ["components/share-button.tsx", "components/ui/button.tsx"],
+    ["components/ui/index.ts", "components/ui/button.tsx"],
+    ["components/upgrade-banner.tsx", "components/ui/button.tsx"],
+    ["lib/auth.ts", "lib/db.ts"],
+    ["lib/notes.ts", "lib/db.ts"],
+    ["lib/notes.ts", "lib/validation.ts"],
+    ["lib/session.ts", "lib/auth.ts"],
+    ["lib/session.ts", "lib/db.ts"],
+    ["prisma/seed.ts", "lib/db.ts"],
+    ["tests/summarize.test.ts", "lib/summarize.ts"],
+    ["tests/validation.test.ts", "lib/validation.ts"]
+  ],
+  "unresolvedImports": 0,
+  "libraries": [
+    { "ecosystem": "npm", "name": "@ai-sdk/anthropic", "version": "1.2.4", "exact": true, "dev": false, "usedIn": 1 },
+    { "ecosystem": "npm", "name": "@prisma/client", "version": "6.1.0", "exact": true, "dev": false, "usedIn": 4 },
+    { "ecosystem": "npm", "name": "@types/node", "version": "22.10.5", "exact": true, "dev": true, "usedIn": 0 },
+    { "ecosystem": "npm", "name": "@types/react", "version": "19.0.4", "exact": true, "dev": true, "usedIn": 0 },
+    { "ecosystem": "npm", "name": "@types/react-dom", "version": "19.0.2", "exact": true, "dev": true, "usedIn": 0 },
+    { "ecosystem": "npm", "name": "ai", "version": "4.3.9", "exact": true, "dev": false, "usedIn": 2 },
+    { "ecosystem": "npm", "name": "eslint", "version": "9.17.0", "exact": true, "dev": true, "usedIn": 0 },
+    { "ecosystem": "npm", "name": "eslint-config-next", "version": "15.1.3", "exact": true, "dev": true, "usedIn": 0 },
+    { "ecosystem": "npm", "name": "next", "version": "15.1.3", "exact": true, "dev": false, "usedIn": 11 },
+    { "ecosystem": "npm", "name": "next-auth", "version": "4.24.11", "exact": true, "dev": false, "usedIn": 7 },
+    { "ecosystem": "npm", "name": "prisma", "version": "6.1.0", "exact": true, "dev": true, "usedIn": 0 },
+    { "ecosystem": "npm", "name": "react", "version": "19.0.0", "exact": true, "dev": false, "usedIn": 6 },
+    { "ecosystem": "npm", "name": "react-dom", "version": "19.0.0", "exact": true, "dev": false, "usedIn": 0, "unused": true },
+    { "ecosystem": "npm", "name": "tsx", "version": "4.19.2", "exact": true, "dev": true, "usedIn": 0 },
+    { "ecosystem": "npm", "name": "typescript", "version": "5.7.2", "exact": true, "dev": true, "usedIn": 0 },
+    { "ecosystem": "npm", "name": "vitest", "version": "2.1.8", "exact": true, "dev": true, "usedIn": 3 },
+    { "ecosystem": "npm", "name": "zod", "version": "3.24.1", "exact": true, "dev": false, "usedIn": 1 }
+  ],
+  "env": [
+    { "name": "ANTHROPIC_API_KEY", "usedIn": ["lib/summarize.ts"], "declaredIn": [".env.example"], "hasDefault": false, "clientExposed": false },
+    { "name": "DATABASE_URL", "usedIn": ["lib/db.ts"], "declaredIn": [".env.example"], "hasDefault": false, "clientExposed": false },
+    { "name": "GITHUB_ID", "usedIn": ["lib/auth.ts"], "declaredIn": [".env.example"], "hasDefault": true, "clientExposed": false },
+    { "name": "GITHUB_SECRET", "usedIn": ["lib/auth.ts"], "declaredIn": [".env.example"], "hasDefault": true, "clientExposed": false },
+    { "name": "NEXTAUTH_SECRET", "usedIn": ["lib/auth.ts"], "declaredIn": [".env.example"], "hasDefault": false, "clientExposed": false },
+    { "name": "NEXTAUTH_URL", "usedIn": [], "declaredIn": [".env.example"], "hasDefault": false, "clientExposed": false },
+    { "name": "NEXT_PUBLIC_APP_URL", "usedIn": ["components/share-button.tsx", "lib/config.ts"], "declaredIn": [".env.example"], "hasDefault": true, "clientExposed": true },
+    { "name": "NEXT_PUBLIC_STRIPE_SECRET_KEY", "usedIn": ["components/upgrade-banner.tsx"], "declaredIn": [".env.example"], "hasDefault": false, "clientExposed": true },
+    { "name": "NODE_ENV", "usedIn": ["lib/db.ts"], "declaredIn": [], "hasDefault": false, "clientExposed": false }
+  ],
+  "envLists": {
+    "missingFromExample": ["NODE_ENV"],
+    "unusedInCode": ["NEXTAUTH_URL"],
+    "exposedSecrets": ["NEXT_PUBLIC_STRIPE_SECRET_KEY"]
+  },
+  "runCommands": [
+    { "kind": "dev", "command": "npm run dev", "source": "package.json", "path": "" },
+    { "kind": "build", "command": "npm run build", "source": "package.json", "path": "" },
+    { "kind": "start", "command": "npm run start", "source": "package.json", "path": "" },
+    { "kind": "lint", "command": "npm run lint", "source": "package.json", "path": "" },
+    { "kind": "test", "command": "npm run test", "source": "package.json", "path": "" },
+    { "kind": "other", "command": "npm run db:push", "source": "package.json", "path": "" },
+    { "kind": "install", "command": "npm install", "source": "README", "path": "" },
+    { "kind": "other", "command": "npx prisma migrate dev", "source": "README", "path": "" },
+    { "kind": "dev", "command": "npm run dev", "source": "README", "path": "" },
+    { "kind": "test", "command": "npm test", "source": "README", "path": "" }
+  ],
+  "endpoints": [
+    { "id": "endpoint:app/api/auth/[...nextauth]/route.ts#GET /api/auth/[...nextauth]", "facts": { "method": "GET", "path": "/api/auth/[...nextauth]", "framework": "next" } },
+    { "id": "endpoint:app/api/auth/[...nextauth]/route.ts#POST /api/auth/[...nextauth]", "facts": { "method": "POST", "path": "/api/auth/[...nextauth]", "framework": "next" } },
+    { "id": "endpoint:app/api/notes/[id]/route.ts#DELETE /api/notes/[id]", "facts": { "method": "DELETE", "path": "/api/notes/[id]", "handler": "DELETE", "framework": "next" } },
+    { "id": "endpoint:app/api/notes/[id]/route.ts#GET /api/notes/[id]", "facts": { "method": "GET", "path": "/api/notes/[id]", "handler": "GET", "framework": "next" } },
+    { "id": "endpoint:app/api/notes/route.ts#GET /api/notes", "facts": { "method": "GET", "path": "/api/notes", "handler": "GET", "framework": "next" } },
+    { "id": "endpoint:app/api/notes/route.ts#POST /api/notes", "facts": { "method": "POST", "path": "/api/notes", "handler": "POST", "framework": "next" } }
+  ],
+  "pages": [
+    { "id": "page:app/login/page.tsx#/login", "facts": { "route": "/login" } },
+    { "id": "page:app/notes/[id]/page.tsx#/notes/[id]", "facts": { "route": "/notes/[id]" } },
+    { "id": "page:app/page.tsx#/", "facts": { "route": "/" } }
+  ],
+  "tables": [
+    { "id": "table:note", "facts": { "columns": ["id", "title", "body", "summary", "authorId", "createdAt", "updatedAt"], "rls": "unknown", "models": ["Note"] } },
+    { "id": "table:tag", "facts": { "columns": ["id", "name"], "rls": "unknown", "models": ["Tag"] } },
+    { "id": "table:user", "facts": { "columns": ["id", "email", "name", "createdAt"], "rls": "unknown", "models": ["User"] } }
+  ],
+  "modelCalls": [
+    { "id": "model-call:lib/summarize.ts:8", "facts": { "call": "generateText", "model": "claude-opus-5-5" } }
+  ],
+  "promptFiles": [],
+  "externalServices": [
+    { "id": "external-service:next-auth" }
+  ],
+  "testSuites": [
+    { "id": "test-suite:#vitest", "facts": { "framework": "vitest", "tests": 5 } }
+  ],
+  "handles": [
+    ["endpoint:app/api/auth/[...nextauth]/route.ts#GET /api/auth/[...nextauth]", "file:app/api/auth/[...nextauth]/route.ts"],
+    ["endpoint:app/api/auth/[...nextauth]/route.ts#POST /api/auth/[...nextauth]", "file:app/api/auth/[...nextauth]/route.ts"],
+    ["endpoint:app/api/notes/[id]/route.ts#DELETE /api/notes/[id]", "file:app/api/notes/[id]/route.ts"],
+    ["endpoint:app/api/notes/[id]/route.ts#GET /api/notes/[id]", "file:app/api/notes/[id]/route.ts"],
+    ["endpoint:app/api/notes/route.ts#GET /api/notes", "file:app/api/notes/route.ts"],
+    ["endpoint:app/api/notes/route.ts#POST /api/notes", "file:app/api/notes/route.ts"]
+  ],
+  "readsWrites": [
+    ["writes", "endpoint:app/api/auth/[...nextauth]/route.ts#GET /api/auth/[...nextauth]", "table:user"],
+    ["reads", "endpoint:app/api/notes/[id]/route.ts#DELETE /api/notes/[id]", "table:user"],
+    ["writes", "endpoint:app/api/notes/[id]/route.ts#DELETE /api/notes/[id]", "table:note"],
+    ["reads", "endpoint:app/api/notes/[id]/route.ts#GET /api/notes/[id]", "table:note"],
+    ["reads", "endpoint:app/api/notes/[id]/route.ts#GET /api/notes/[id]", "table:user"],
+    ["reads", "endpoint:app/api/notes/route.ts#GET /api/notes", "table:note"],
+    ["reads", "endpoint:app/api/notes/route.ts#GET /api/notes", "table:user"],
+    ["reads", "endpoint:app/api/notes/route.ts#POST /api/notes", "table:user"],
+    ["writes", "endpoint:app/api/notes/route.ts#POST /api/notes", "table:note"]
+  ],
+  "tests": [
+    ["file:tests/summarize.test.ts", "file:lib/summarize.ts"],
+    ["file:tests/validation.test.ts", "file:lib/validation.ts"]
+  ],
+  "calls": [
+    ["file:app/api/auth/[...nextauth]/route.ts", "external-service:next-auth"],
+    ["file:app/login/page.tsx", "external-service:next-auth"],
+    ["file:app/providers.tsx", "external-service:next-auth"],
+    ["file:components/header.tsx", "external-service:next-auth"],
+    ["file:lib/auth.ts", "external-service:next-auth"],
+    ["file:lib/session.ts", "external-service:next-auth"],
+    ["file:middleware.ts", "external-service:next-auth"]
+  ],
+  "references": [],
+  "components": [
+    "components/delete-note-button.tsx",
+    "components/header.tsx",
+    "components/new-note-form.tsx",
+    "components/note-card.tsx",
+    "components/note-list.tsx",
+    "components/share-button.tsx",
+    "components/ui/button.tsx",
+    "components/upgrade-banner.tsx"
+  ],
+  "lensNotRead": {
+    "env": [{ "what": "prisma", "files": 1 }]
+  },
+  "knownMissing": [
+    {
+      "list": "readsWrites",
+      "entry": ["writes", "endpoint:app/api/auth/[...nextauth]/route.ts#GET /api/auth/[...nextauth]", "table:user"],
+      "reason": "db.user.upsert, lib/auth.ts'teki authOptions nesnesinin callbacks.signIn işlevindedir; route.ts bu nesneyi NextAuth(authOptions) çağrısına verir ve işlevi adıyla hiç çağırmaz. Karar 0024'ün kapsamı işleyici ve onun adıyla çağırdığı işlevlerdir; seçenek nesnesine gömülü geri çağrıyı bulmak NextAuth'a özel bilgi ister."
+    }
+  ]
+}

@@ -1,0 +1,1731 @@
+@import "tailwindcss";
+
+/* The building's signs (decision 0035): Pixelify Sans, bundled with the page under the SIL Open
+   Font License 1.1 (fonts/OFL.txt, decision 0036); nothing is fetched from outside. */
+@font-face {
+  font-family: "Pixelify Sans";
+  src: url("./fonts/PixelifySans.ttf") format("truetype");
+  font-weight: 400;
+  font-display: swap;
+}
+
+/* Pixel-Co (decision 0043): a white or black ground, flat surfaces with no box inside a box, ink for
+   what is chosen, and four accents from Enes's pixel symbols, used sparingly and each with one meaning:
+   green good, blue the agent at work or information, red a real error only, yellow attention (waiting
+   on you, a risk). Light unless the system or the person asks for dark. Colours always come with a
+   sign and a word (docs/17 §7); every text pair below meets WCAG AA on its ground. */
+:root {
+  color-scheme: light;
+  --bg: #ffffff;
+  --panel: #f3f3f3;
+  --panel-2: #e6e6e6;
+  --ink: #0b0b0b;
+  --muted: #5c5c5c;
+  --line: #e2e2e2;
+  /* A rule that has to stand out: the current page, a chosen tab. */
+  --line-strong: #0b0b0b;
+  --focus: #1a6db3;
+  /* What is chosen and the main action: filled with ink, its letters in the ground's colour. */
+  --plate: #0b0b0b;
+  --plate-ink: #ffffff;
+  --plate-edge: #0b0b0b;
+  /* The four accents, the same in both themes: signs, bar fills, a chosen dot. Text on them is black. */
+  --green: #3dbe4a;
+  --blue: #2c8fd6;
+  --red: #e8382f;
+  --yellow: #f7b71d;
+  --on-accent: #0b0b0b;
+  /* The signs' outline, black as in Enes's symbols. */
+  --sign-line: #0b0b0b;
+  /* Tone text. On white the accents are too light to read, so words take their deep shade. */
+  --work: #13568f;
+  --work-bg: #e6f1fa;
+  --wait: #734b00;
+  --wait-bg: #fdf3d9;
+  --good: #176325;
+  --good-bg: #e6f5e8;
+  --bad: #a8201a;
+  --bad-bg: #fce8e6;
+  --info: #5c5c5c;
+  --info-bg: #f3f3f3;
+  /* The agent's writes on the map (docs/10 §11): apart from its reads (--work), and over them. */
+  --write: #734b00;
+  --write-bg: #fdf3d9;
+  --drop: rgb(0 0 0 / 0.14);
+}
+
+/* Dark: the same rules on a black ground. Chosen by the person, or the system's while none is chosen. */
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #0b0b0b;
+  --panel: #161616;
+  --panel-2: #242424;
+  --ink: #f5f5f5;
+  --muted: #a3a3a3;
+  --line: #2a2a2a;
+  --line-strong: #f5f5f5;
+  --focus: #4aa6ec;
+  --plate: #f5f5f5;
+  --plate-ink: #0b0b0b;
+  --plate-edge: #f5f5f5;
+  --work: #4aa6ec;
+  --work-bg: #0f2233;
+  --wait: #f7b71d;
+  --wait-bg: #2b2108;
+  --good: #3dbe4a;
+  --good-bg: #10261a;
+  --bad: #ff8077;
+  --bad-bg: #2e1311;
+  --info: #a3a3a3;
+  --info-bg: #1c1c1c;
+  --write: #f7b71d;
+  --write-bg: #2b2108;
+  --drop: rgb(0 0 0 / 0.6);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --bg: #0b0b0b;
+    --panel: #161616;
+    --panel-2: #242424;
+    --ink: #f5f5f5;
+    --muted: #a3a3a3;
+    --line: #2a2a2a;
+    --line-strong: #f5f5f5;
+    --focus: #4aa6ec;
+    --plate: #f5f5f5;
+    --plate-ink: #0b0b0b;
+    --plate-edge: #f5f5f5;
+    --work: #4aa6ec;
+    --work-bg: #0f2233;
+    --wait: #f7b71d;
+    --wait-bg: #2b2108;
+    --good: #3dbe4a;
+    --good-bg: #10261a;
+    --bad: #ff8077;
+    --bad-bg: #2e1311;
+    --info: #a3a3a3;
+    --info-bg: #1c1c1c;
+    --write: #f7b71d;
+    --write-bg: #2b2108;
+    --drop: rgb(0 0 0 / 0.6);
+  }
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-panel: var(--panel);
+  --color-panel-2: var(--panel-2);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-focus: var(--focus);
+  --color-work: var(--work);
+  --color-work-bg: var(--work-bg);
+  --color-wait: var(--wait);
+  --color-wait-bg: var(--wait-bg);
+  --color-good: var(--good);
+  --color-good-bg: var(--good-bg);
+  --color-bad: var(--bad);
+  --color-bad-bg: var(--bad-bg);
+  --color-info: var(--info);
+  --color-info-bg: var(--info-bg);
+  --color-write: var(--write);
+  --color-write-bg: var(--write-bg);
+  --color-line-strong: var(--line-strong);
+  --color-plate: var(--plate);
+  --color-plate-ink: var(--plate-ink);
+  --color-green: var(--green);
+  --color-blue: var(--blue);
+  --color-red: var(--red);
+  --color-yellow: var(--yellow);
+  --color-on-accent: var(--on-accent);
+  /* Square corners, like a pixel's. Depth only where something floats over the page. */
+  --radius-xs: 0px;
+  --radius-sm: 0px;
+  --radius-md: 0px;
+  --radius-lg: 0px;
+  --radius-xl: 0px;
+  --radius: 0px;
+  --shadow-md: 0 4px 14px var(--drop);
+  --shadow-lg: 0 14px 36px var(--drop);
+  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: ui-monospace, "SFMono-Regular", "Cascadia Mono", Consolas, "Liberation Mono", monospace;
+  --font-pixel: "Pixelify Sans", var(--font-mono);
+}
+
+html,
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 1.45;
+  -webkit-font-smoothing: antialiased;
+}
+html {
+  scrollbar-color: var(--panel-2) transparent;
+}
+::selection {
+  background: var(--ink);
+  color: var(--bg);
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+  border-radius: 0;
+}
+
+/* A line kept at the bottom of the window (the map's coverage line): an element scrolled into view
+   by keyboard focus stops above it, never behind it (WCAG 2.2, 2.4.11). On a wide window the page
+   scrolls inside its own box, so the box keeps the room too. */
+html:has(.sticky-foot),
+.page-scroll:has(.sticky-foot) {
+  scroll-padding-bottom: 8rem;
+}
+
+/* The app's own parts sit in the components layer, so a utility class on an element still wins. */
+@layer components {
+  /* The app's frame (decisions 0038 and 0043): one bar across the top on the page's own ground, a thin
+     rule under it; under that the page. Wide: the window never scrolls, the page scrolls inside itself.
+     Narrower: the bar wraps and sticks, and the page scrolls as a whole. */
+  .app-shell {
+    display: flex;
+    flex-direction: column;
+    min-height: 100dvh;
+  }
+  .topbar {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem 1.5rem;
+    min-height: 60px;
+    padding: 0.5rem 1.25rem;
+    border-bottom: 1px solid var(--line);
+    background: var(--bg);
+  }
+  .top-brand {
+    display: flex;
+    align-items: center;
+    color: var(--ink);
+  }
+  .logo {
+    display: inline-flex;
+    align-items: flex-end;
+    gap: 10px;
+  }
+  .logo-word {
+    font-family: var(--font-pixel);
+    font-size: 24px;
+    line-height: 20px;
+  }
+  .top-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.125rem;
+  }
+  /* A page: quiet until pointed at; the current one is in ink, underlined like a chosen tab. */
+  .nav-item {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.5rem 0.625rem;
+    color: var(--muted);
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.25rem;
+    white-space: nowrap;
+    box-shadow: inset 0 -3px 0 0 transparent;
+  }
+  .nav-item:hover {
+    background: var(--panel);
+    color: var(--ink);
+  }
+  .nav-item[aria-current="page"] {
+    color: var(--ink);
+    box-shadow: inset 0 -3px 0 0 var(--ink);
+  }
+  .top-tools {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem 1rem;
+    margin-left: auto;
+  }
+  .picker {
+    max-width: 14rem;
+    padding: 0.3125rem 0.5rem;
+    border: 1px solid var(--line);
+    border-radius: 0;
+    background: var(--bg);
+    color: var(--ink);
+  }
+  .picker:hover {
+    border-color: var(--ink);
+  }
+  .app-main {
+    min-width: 0;
+  }
+  /* The page's title sits on the same column as the page under it. */
+  .page-bar {
+    display: flex;
+    align-items: baseline;
+    gap: 0.75rem;
+    width: 100%;
+    max-width: 1680px;
+    margin-inline: auto;
+    padding: 1.25rem 1rem 0.25rem;
+  }
+  .page-title {
+    font-family: var(--font-pixel);
+    font-size: 28px;
+    line-height: 32px;
+  }
+  /* Where the bar is short of room the pages show their signs alone (the name stays for screen
+     readers): on a phone, and on a window too narrow for names and tools on one line. */
+  @media (width < 40rem), (width >= 80rem) and (width < 100rem) {
+    .nav-label {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      margin: -1px;
+      padding: 0;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+  }
+  @media (width >= 80rem) {
+    .app-shell {
+      height: 100dvh;
+      overflow: hidden;
+    }
+    .topbar {
+      position: relative;
+      flex: none;
+      flex-wrap: nowrap;
+    }
+    /* Every box that scrolls on its own holds its screen-reader-only text too: placed off it, that
+       text would lengthen the window, which must not scroll. */
+    .app-main {
+      position: relative;
+      display: flex;
+      flex: 1 1 auto;
+      flex-direction: column;
+      min-height: 0;
+      overflow: hidden;
+    }
+    .page-bar {
+      flex: none;
+    }
+    .page-scroll {
+      position: relative;
+      flex: 1 1 auto;
+      min-height: 0;
+      overflow-y: auto;
+    }
+  }
+
+  /* The workshop (decision 0038): the stage with the whole building on the left; on the right one
+     panel on the page's ground, its head (what the agent is doing now and two numbers) over the crew,
+     the alerts and the tabs. Wide: they fill the window under the top bar and the panel scrolls inside
+     itself. Narrower: the head, the stage and the panel follow each other down the page. */
+  .workshop {
+    display: flex;
+    flex-direction: column;
+  }
+  .workshop-body {
+    display: flex;
+    flex-direction: column;
+  }
+  .stage {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+  }
+  .stage-strip {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem 1rem;
+    padding: 0.5rem 1rem;
+    border-bottom: 1px solid var(--line);
+  }
+  .stage-scene {
+    min-height: 0;
+  }
+  .stage-empty {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 60dvh;
+    min-height: 20rem;
+    padding: 1rem;
+    background: #39a8fc;
+  }
+  .stage-foot {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.25rem 0.75rem;
+    padding: 0.375rem 1rem;
+    border-top: 1px solid var(--line);
+    background: var(--bg);
+    color: var(--muted);
+    font-size: 12px;
+  }
+  .side-head {
+    padding: 1rem 1.25rem;
+    border-bottom: 1px solid var(--line);
+    background: var(--bg);
+  }
+  .side {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    min-width: 0;
+    padding: 1rem 1.25rem;
+    background: var(--bg);
+  }
+  /* The two numbers under the head: no frame, a number and its word. */
+  .stat-tiles {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.25rem;
+    margin-top: 1rem;
+  }
+  .stat-tiles:empty {
+    display: none;
+  }
+  .stat {
+    min-width: 0;
+  }
+  .stat-label {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+    margin-bottom: 0.25rem;
+    color: var(--muted);
+    font-size: 12px;
+    font-weight: 600;
+  }
+  /* A member of the crew: their face, who they are and where. Their state is the sign and the word
+     beside it; one who waits on you is lifted onto the attention colour's tint. */
+  .crew-row {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.375rem;
+  }
+  .crew-row[data-state="wait"] {
+    background: var(--wait-bg);
+  }
+  @media (width >= 80rem) {
+    .workshop {
+      flex: 1 1 auto;
+      min-height: 0;
+    }
+    .workshop-body {
+      display: grid;
+      flex: 1 1 auto;
+      grid-template-columns: minmax(0, 1fr) 360px;
+      grid-template-rows: auto minmax(0, 1fr);
+      min-height: 0;
+    }
+    .stage {
+      grid-row: 1 / span 2;
+      grid-column: 1;
+      min-height: 0;
+    }
+    .stage-scene {
+      flex: 1 1 auto;
+    }
+    .stage-empty {
+      height: 100%;
+      min-height: 0;
+    }
+    .side-head {
+      grid-row: 1;
+      grid-column: 2;
+      border-left: 1px solid var(--line);
+    }
+    .side {
+      position: relative;
+      grid-row: 2;
+      grid-column: 2;
+      min-height: 0;
+      overflow-y: auto;
+      border-left: 1px solid var(--line);
+      scrollbar-width: thin;
+    }
+  }
+  @media (width >= 96rem) {
+    .workshop-body {
+      grid-template-columns: minmax(0, 1fr) 440px;
+    }
+  }
+
+  /* Tabs: words on the ground, the chosen one in ink and underlined. */
+  .tabs {
+    display: flex;
+    border-bottom: 1px solid var(--line);
+  }
+  .tab {
+    flex: 1 1 auto;
+    padding: 0.25rem 0.5rem;
+    color: var(--muted);
+    font-size: 18px;
+    line-height: 1.75rem;
+    box-shadow: inset 0 -3px 0 0 transparent;
+  }
+  .tab:hover {
+    color: var(--ink);
+  }
+  .tab[aria-selected="true"] {
+    color: var(--ink);
+    box-shadow: inset 0 -3px 0 0 var(--ink);
+  }
+
+  /* A card: a flat surface a shade off the ground, square, no frame and no shadow. What sits inside it
+     is never framed again. Its title is in the pixel face (PIXEL_TITLE). */
+  .panel {
+    border-radius: 0;
+    background: var(--panel);
+  }
+  /* In a grid of cards each is as tall as what it holds; a stretched grey field says nothing. */
+  .grid > .panel {
+    align-self: start;
+  }
+
+  /* Buttons. The main action is filled with ink; the rest are a shade off the surface they sit on. */
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.375rem;
+    padding: 0.3125rem 0.75rem;
+    border: 1px solid transparent;
+    border-radius: 0;
+    background: var(--panel-2);
+    color: var(--ink);
+    font-size: 13px;
+    font-weight: 600;
+    transition: background-color 120ms ease-out;
+  }
+  .btn:hover:not(:disabled) {
+    background: color-mix(in srgb, var(--ink) 16%, var(--bg));
+  }
+  .btn:active:not(:disabled) {
+    transform: translateY(1px);
+  }
+  .btn:disabled {
+    cursor: not-allowed;
+    opacity: 0.45;
+  }
+  .btn-primary {
+    background: var(--plate);
+    color: var(--plate-ink);
+  }
+  .btn-primary:hover:not(:disabled) {
+    background: color-mix(in srgb, var(--plate) 80%, var(--bg));
+  }
+  .btn-quiet {
+    background: transparent;
+    color: var(--muted);
+  }
+  .btn-quiet:hover:not(:disabled) {
+    background: var(--panel-2);
+    color: var(--ink);
+  }
+  .btn-danger {
+    border-color: var(--bad);
+    background: transparent;
+    color: var(--bad);
+  }
+  .btn-danger:hover:not(:disabled) {
+    background: var(--bad-bg);
+  }
+
+  /* A switch of two or more (Sade | Uzman, TR | EN, Açık | Koyu): the chosen one is filled with ink. */
+  .seg {
+    display: inline-flex;
+    gap: 2px;
+    padding: 2px;
+    background: var(--panel);
+  }
+  .seg-opt {
+    padding: 0.1875rem 0.5rem;
+    color: var(--muted);
+    font-size: 12px;
+    font-weight: 600;
+  }
+  .seg-opt:hover {
+    color: var(--ink);
+  }
+  .seg-opt[aria-pressed="true"] {
+    background: var(--plate);
+    color: var(--plate-ink);
+  }
+
+  /* A meter made of cells: the fill is cut every 6 px by a seam of the ground, like the building's
+     gauges. */
+  .pixel-bar {
+    background: var(--panel-2);
+  }
+  .pixel-bar-fill {
+    background-image: repeating-linear-gradient(90deg, transparent 0 6px, var(--bg) 6px 8px);
+  }
+}
+
+/* Fields take the page's ground and a thin frame, in ink when they have the keys. Unlayered, these win
+   over the utility classes a page gives its fields, so every field in the app looks the same. */
+:is(input:not([type="checkbox"], [type="radio"], [type="range"]), textarea, select) {
+  border-color: var(--line);
+  background: var(--bg);
+  color: var(--ink);
+}
+:is(input:not([type="checkbox"], [type="radio"], [type="range"]), textarea, select):focus {
+  border-color: var(--ink);
+}
+::placeholder {
+  color: var(--muted);
+  opacity: 1;
+}
+input[type="checkbox"],
+input[type="radio"] {
+  accent-color: var(--ink);
+}
+
+/* Inside a card nothing is framed again (decision 0043): a block within it keeps at most its shade, and
+   a list or group within it is set apart by space, not by a frame. Fields and controls keep theirs. */
+.panel .border.border-line:not(input, textarea, select, button, a, img, video, iframe, canvas) {
+  border-color: transparent;
+}
+
+/* An estimate is marked with "~" and a dotted underline, never italics (docs/17 §7). */
+.estimate {
+  text-decoration: underline dotted;
+  text-underline-offset: 3px;
+}
+
+/* A glossary word (docs/03 §3): dotted underline, its sentence on hover, focus or tap. */
+.gloss {
+  position: relative;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-align: inherit;
+  text-decoration: underline dotted;
+  text-underline-offset: 3px;
+  cursor: help;
+}
+
+.gloss-tip {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  z-index: 30;
+  width: max-content;
+  max-width: min(20rem, 80vw);
+  margin-top: 4px;
+  padding: 6px 8px;
+  background: var(--ink);
+  color: var(--bg);
+  box-shadow: var(--shadow-md);
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 1.4;
+  white-space: normal;
+}
+
+.num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* The only motion: a new line fades in. Off when the user asks for less motion. */
+@keyframes line-in {
+  from {
+    opacity: 0;
+    transform: translateY(2px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.line-in {
+  animation: line-in 180ms ease-out;
+}
+@media (prefers-reduced-motion: reduce) {
+  .line-in {
+    animation: none;
+  }
+}
+
+/* The map drawing (docs/17 §3). The library draws the boxes where the page puts them; these rules
+   give it the page's colours. Unlayered, they win over the library's own layer. A box focused by
+   the keyboard never scrolls the drawing out of place: it clips instead of scrolling. */
+.react-flow {
+  --xy-edge-stroke: var(--muted);
+  --xy-background-color: transparent;
+  --xy-node-background-color: transparent;
+  --xy-node-border: none;
+  overflow: clip;
+}
+.react-flow__node {
+  cursor: default;
+}
+.map-handle {
+  width: 1px;
+  min-width: 1px;
+  height: 1px;
+  min-height: 1px;
+  border: 0;
+  background: transparent;
+  opacity: 0;
+  pointer-events: none;
+}
+/* The map as a pixel city (decision 0043, R3): a board of dots, the layers as districts, the imports
+   as roads with packets running on them from the importing layer to the imported. */
+.map-board {
+  border: 2px solid var(--ink);
+  background-color: var(--bg);
+  background-image: radial-gradient(var(--line) 1.2px, transparent 1.6px);
+  background-size: 16px 16px;
+}
+.map-flow-line {
+  fill: none;
+  stroke: var(--panel-2);
+  stroke-width: 7;
+}
+.map-flow-packets {
+  fill: none;
+  stroke: var(--muted);
+  stroke-width: 3;
+  stroke-dasharray: 3 13;
+  animation: road-run 2.4s linear infinite;
+}
+.map-flow-packets[data-live="true"] {
+  stroke: var(--blue);
+  stroke-width: 4;
+  animation-duration: 0.8s;
+}
+@keyframes road-run {
+  to {
+    stroke-dashoffset: -16;
+  }
+}
+.map-flow-head {
+  fill: var(--muted);
+}
+.district-body {
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.375rem;
+  padding: 0.5rem 0.75rem 0.625rem;
+  border: 2px solid var(--ink);
+  background: var(--bg);
+}
+button.district-body:hover {
+  background: var(--panel);
+}
+button.district-body[aria-expanded="true"] {
+  background: var(--panel);
+  outline: 3px solid var(--blue);
+  outline-offset: 2px;
+}
+.district-empty {
+  border-style: dashed;
+  border-color: var(--line);
+  color: var(--muted);
+}
+.district-head {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  gap: 0.5rem;
+}
+.district-name {
+  min-width: 0;
+  flex: 1;
+  font-size: 18px;
+  line-height: 22px;
+}
+.district-agent {
+  margin: -0.25rem -0.25rem -0.25rem 0;
+  animation: toon-bob 0.9s steps(2) infinite;
+}
+.district-blocks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px;
+  max-width: 100%;
+}
+.district-blocks i {
+  width: 8px;
+  height: 8px;
+  background: color-mix(in srgb, var(--ink) 28%, transparent);
+}
+.district[data-live] .district-blocks i {
+  animation: block-light 0.84s steps(1) infinite;
+}
+.district[data-live="write"] .district-blocks i {
+  animation-name: block-light-write;
+}
+@keyframes block-light {
+  0%,
+  70% {
+    background: color-mix(in srgb, var(--ink) 28%, transparent);
+  }
+  71%,
+  100% {
+    background: var(--blue);
+  }
+}
+@keyframes block-light-write {
+  0%,
+  70% {
+    background: color-mix(in srgb, var(--ink) 28%, transparent);
+  }
+  71%,
+  100% {
+    background: var(--yellow);
+  }
+}
+/* Inside a district: what stands in it as tiles, each with its block, then its files. */
+.district-inside {
+  padding: 0.75rem 1rem 1rem;
+  border: 2px solid var(--ink);
+  background: var(--bg);
+}
+.district-inside-h {
+  margin-bottom: 0.25rem;
+  color: var(--muted);
+  font-size: 12px;
+}
+.tile-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr));
+  gap: 4px;
+}
+.tile {
+  display: grid;
+  grid-template-columns: 8px minmax(0, 1fr);
+  align-items: start;
+  gap: 0.125rem 0.5rem;
+  padding: 0.375rem 0.5rem;
+  background: var(--panel);
+}
+.tile > * {
+  grid-column: 2;
+  justify-self: start;
+}
+.tile::before {
+  content: "";
+  grid-row: 1;
+  grid-column: 1;
+  width: 8px;
+  height: 8px;
+  margin-top: 0.4em;
+  background: color-mix(in srgb, var(--ink) 28%, transparent);
+}
+.tile-item::before {
+  background: var(--blue);
+}
+.tile-folder::before {
+  background: var(--yellow);
+}
+@media (prefers-reduced-motion: reduce) {
+  .map-flow-packets,
+  .district-agent,
+  .district[data-live] .district-blocks i {
+    animation: none;
+  }
+}
+.map-flow-label {
+  position: absolute;
+  padding: 0 4px;
+  border: 1px solid var(--line);
+  border-radius: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  line-height: 16px;
+  pointer-events: none;
+}
+
+/* Where the agent works (docs/10 §11): a read glows in the work colour, a write in its own and
+   over a read, a shell command's glow on its layer is dashed and fainter. The glow's strength is
+   the heat; the word next to it says the same. It pulses gently, and not at all for those who ask
+   for less motion. */
+.glow {
+  position: relative;
+  --glow-color: var(--work);
+  box-shadow:
+    0 0 0 2px color-mix(in srgb, var(--glow-color) calc(35% + var(--glow, 1) * 65%), transparent),
+    0 0 calc(4px + var(--glow, 1) * 14px) calc(var(--glow, 1) * 3px)
+    color-mix(in srgb, var(--glow-color) calc(var(--glow, 1) * 55%), transparent);
+}
+.glow-write {
+  --glow-color: var(--write);
+}
+.glow-run {
+  box-shadow: 0 0 calc(var(--glow, 1) * 10px) 0
+    color-mix(in srgb, var(--glow-color) calc(var(--glow, 1) * 40%), transparent);
+  outline: 2px dashed color-mix(in srgb, var(--glow-color) 70%, transparent);
+  outline-offset: 2px;
+}
+.glow::after {
+  content: "";
+  position: absolute;
+  inset: -3px;
+  border-radius: inherit;
+  pointer-events: none;
+  animation: glow-pulse 1.8s ease-in-out infinite;
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--glow-color) 45%, transparent);
+}
+@keyframes glow-pulse {
+  0%,
+  100% {
+    opacity: 0;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .glow::after {
+    animation: none;
+    opacity: 0;
+  }
+}
+
+/* Lens tables: the header stays in view while a long list scrolls. A row the agent touches now is
+   tinted whole in the touch's colour, and the word beside its name says the same: the colour is
+   never the only sign. Every text colour keeps AA contrast on both tints, in both themes. */
+.lens-table thead th {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  background: var(--panel);
+}
+.row-read > td {
+  background: color-mix(in srgb, var(--work) 14%, transparent);
+}
+.row-write > td {
+  background: color-mix(in srgb, var(--write) 14%, transparent);
+}
+
+/* The code and diff viewers: read-only, long lines wrap instead of scrolling sideways. */
+dialog.viewer {
+  margin: auto;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 0;
+  background: var(--bg);
+  color: var(--ink);
+  box-shadow: var(--shadow-lg);
+}
+dialog.viewer::backdrop {
+  background: rgb(0 0 0 / 0.45);
+}
+.code-text {
+  font-family: var(--font-mono);
+  font-size: 12.5px;
+  line-height: 1.5;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+/* The workshop's building (decision 0035). The scene is drawn in art pixels and scaled up whole,
+   so every size below is one art pixel, not one screen pixel. Its colours are the pictures' own and
+   the same in both themes: a sunny cut-away under a blue sky. */
+.pixel-art {
+  image-rendering: pixelated;
+}
+/* The stage (decision 0037): on a wide window the box fills the space between the top bar, the rail
+   and the side column; narrower, it takes most of the window's height and the page scrolls past it. */
+/* The building is shown whole (decision 0038): on a wide window the box is the stage and the drawing
+   fits it; on a narrow one the drawing sets the box's height. */
+.building-box {
+  background: #b54e3c;
+}
+@media (width >= 80rem) {
+  .building-box {
+    height: 100%;
+    min-height: 0;
+  }
+}
+/* A wing's wall: seen only where a floor's picture is shorter than its neighbour's. */
+.building-wall {
+  background: #5b6290;
+}
+.floor {
+  color: #1b2147;
+}
+.floor:focus-visible {
+  z-index: 2;
+  outline: 1px solid #fffaf0;
+  outline-offset: -1px;
+  border-radius: 0;
+  box-shadow: inset 0 0 0 2px #1b2147;
+}
+.floor-sign {
+  position: absolute;
+  top: 6px;
+  left: 14px;
+  display: flex;
+  align-items: stretch;
+  border: 1px solid #1b2147;
+  background: #fffaf0;
+  box-shadow: 1px 1px 0 rgb(12 16 48 / 0.45);
+  font-size: 8px;
+  line-height: 9px;
+  white-space: nowrap;
+}
+/* The storey number is in the sans face: at this size the pixel face's 5 reads as an S and its Z
+   as a 2. The pixel face has one weight; a bold one would be made up and smear its pixels. */
+.floor-mark {
+  min-width: 9px;
+  padding: 0 2px;
+  background: #1b2147;
+  color: #fffaf0;
+  font-family: var(--font-sans);
+  font-weight: 700;
+  text-align: center;
+}
+.floor-name {
+  padding: 0 3px;
+}
+.floor:hover .floor-sign,
+.floor:focus-visible .floor-sign {
+  background: #ffffff;
+}
+/* A missing floor's plate is the colour of the scaffold's warning boards. */
+.floor[data-scaffold="true"] .floor-sign {
+  background: #ffd877;
+}
+/* The shaft is the style frame's own glass tube, a piece of it repeated downwards, and at each storey
+   the frame's band across it (decision 0042); the pictures are set inline. Under them, the tube's
+   blue, should a picture be missing. */
+.lift-shaft {
+  background-color: #8dd7fd;
+  background-repeat: repeat-y;
+}
+.lift-line {
+  position: absolute;
+  right: 0;
+  left: 0;
+  background-size: 100% 100%;
+}
+.lift-cable {
+  width: 1px;
+  background: #1b2147;
+}
+/* The car: a lit ceiling band, its wall, and a shaded floor band, as hard colour stops. */
+.lift-car {
+  border: 1px solid #1b2147;
+  background: linear-gradient(#fffaf0 0 2px, #dfe4f2 2px calc(100% - 3px), #9aa3c7 calc(100% - 3px) 100%);
+}
+/* While the car moves, the lamp on its roof blinks. */
+.lift-car[data-moving="true"]::before {
+  content: "";
+  position: absolute;
+  top: -3px;
+  left: calc(50% - 1px);
+  width: 2px;
+  height: 2px;
+  background: #ffd94a;
+  animation: toon-blink 0.25s step-end infinite;
+}
+
+/* Cartoon motion (decision 0039). Everything is stepped at about 8 frames a second and moves in whole
+   art pixels (the scene is scaled, so 1px here is one art pixel). People squash and stretch from their
+   feet; the pieces round the agent rise, drip, puff, burst or blink. Off when less motion is asked for:
+   the drawing then leaves the pieces out, and these rules stop whatever is left. */
+.toon {
+  transform-origin: 50% 100%;
+}
+.toon-type {
+  animation: toon-bob 0.5s steps(2, jump-none) infinite;
+}
+.toon-breathe {
+  animation: toon-breathe 1.75s steps(2, jump-none) infinite;
+}
+.toon-fidget {
+  animation: toon-bob 0.375s steps(2, jump-none) infinite;
+}
+/* Someone asleep at a desk breathes slowly. */
+.toon-doze {
+  animation: toon-breathe 3s steps(2, jump-none) infinite;
+}
+.toon-land.toon-type {
+  animation:
+    toon-land 0.375s steps(3) both,
+    toon-bob 0.5s steps(2, jump-none) 0.375s infinite;
+}
+.toon-land.toon-breathe {
+  animation:
+    toon-land 0.375s steps(3) both,
+    toon-breathe 1.75s steps(2, jump-none) 0.375s infinite;
+}
+.toon-land.toon-fidget {
+  animation:
+    toon-land 0.375s steps(3) both,
+    toon-bob 0.375s steps(2, jump-none) 0.375s infinite;
+}
+.toon-ding {
+  animation: toon-land 0.375s steps(3) both;
+}
+/* The bubble pops out of its tail, then floats. */
+.toon-pop {
+  transform-origin: 20% 100%;
+  animation:
+    toon-pop 0.5s steps(4) both,
+    toon-bob 1.5s steps(2, jump-none) 0.5s infinite;
+}
+.toon-rise {
+  animation: toon-rise 1.5s steps(12) infinite both;
+}
+.toon-drip {
+  animation: toon-drip 1.25s steps(8) infinite both;
+}
+.toon-puff {
+  animation: toon-puff 1.5s steps(8) infinite both;
+}
+.toon-burst {
+  animation: toon-burst 1.25s steps(10) both;
+}
+.toon-twinkle {
+  transform-origin: 50% 50%;
+  animation: toon-twinkle 1.25s step-end infinite;
+}
+.toon-dot {
+  animation: toon-dot 1.25s step-end infinite;
+}
+/* Clouds cross the box at 8 steps a second, starting part-way so the sky is never empty. */
+.toon-drift {
+  animation: toon-drift 120s steps(960) linear infinite;
+}
+.toon-drift-slow {
+  animation-duration: 200s;
+  animation-timing-function: steps(1600);
+}
+@keyframes toon-bob {
+  0%,
+  100% {
+    translate: 0 0;
+  }
+  50% {
+    translate: 0 -1px;
+  }
+}
+@keyframes toon-breathe {
+  0%,
+  100% {
+    scale: 1 1;
+  }
+  50% {
+    scale: 0.97 1.04;
+  }
+}
+@keyframes toon-land {
+  0% {
+    scale: 1.2 0.8;
+  }
+  50% {
+    scale: 0.9 1.12;
+  }
+  100% {
+    scale: 1 1;
+  }
+}
+@keyframes toon-pop {
+  0% {
+    scale: 0;
+  }
+  50% {
+    scale: 1.3;
+  }
+  75% {
+    scale: 0.9;
+  }
+  100% {
+    scale: 1;
+  }
+}
+@keyframes toon-rise {
+  0% {
+    translate: 0 0;
+    opacity: 0;
+  }
+  15%,
+  70% {
+    opacity: 1;
+  }
+  100% {
+    translate: 0 -12px;
+    opacity: 0;
+  }
+}
+@keyframes toon-drip {
+  0% {
+    translate: 0 0;
+    opacity: 0;
+  }
+  20%,
+  70% {
+    opacity: 1;
+  }
+  100% {
+    translate: 1px 8px;
+    opacity: 0;
+  }
+}
+@keyframes toon-puff {
+  0% {
+    translate: 0 0;
+    scale: 0.5;
+    opacity: 0;
+  }
+  25%,
+  60% {
+    opacity: 1;
+  }
+  100% {
+    translate: 0 -8px;
+    scale: 1.5;
+    opacity: 0;
+  }
+}
+@keyframes toon-burst {
+  0% {
+    translate: 0 0;
+    opacity: 1;
+  }
+  50% {
+    translate: var(--dx) var(--dy);
+    opacity: 1;
+  }
+  100% {
+    translate: var(--dx) calc(var(--dy) + 10px);
+    opacity: 0;
+  }
+}
+@keyframes toon-twinkle {
+  0%,
+  49% {
+    opacity: 1;
+    scale: 1;
+  }
+  50%,
+  100% {
+    opacity: 0.35;
+    scale: 0.6;
+  }
+}
+@keyframes toon-dot {
+  0%,
+  32% {
+    opacity: 1;
+    translate: 0 -1px;
+  }
+  33%,
+  100% {
+    opacity: 0.3;
+    translate: 0 0;
+  }
+}
+@keyframes toon-drift {
+  from {
+    left: -12%;
+  }
+  to {
+    left: 104%;
+  }
+}
+@keyframes toon-blink {
+  0%,
+  49% {
+    opacity: 1;
+  }
+  50%,
+  100% {
+    opacity: 0.15;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .toon,
+  .lift-car[data-moving="true"]::before {
+    animation: none;
+  }
+}
+
+/* Speech bubbles over the building (decision 0043): white, framed in black, square, in screen pixels
+   over the scaled picture. The span's bottom-left corner is the tail's tip, set on the speaker's head;
+   near the right edge the bubble opens to the left and its tail turns round. The colours are the
+   picture's, the same in both themes. */
+.speech {
+  position: absolute;
+  z-index: 3;
+  display: block;
+  transform: translate(-5px, -100%);
+  transform-origin: 5px 100%;
+  pointer-events: none;
+}
+.speech-left {
+  transform: translate(calc(-100% + 5px), -100%);
+  transform-origin: calc(100% - 5px) 100%;
+}
+.speech-body {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  width: max-content;
+  max-width: 15rem;
+  padding: 4px 8px;
+  border: 2px solid #0b0b0b;
+  background: #ffffff;
+  color: #0b0b0b;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 16px;
+}
+.speech-tail {
+  display: block;
+  margin-top: -2px;
+  margin-left: 4px;
+}
+.speech-left .speech-tail {
+  margin-right: 4px;
+  margin-left: auto;
+  transform: scaleX(-1);
+}
+.speech-pop {
+  animation: speech-pop 0.3s steps(3) both;
+}
+@keyframes speech-pop {
+  0% {
+    scale: 0.4;
+    opacity: 0;
+  }
+  66% {
+    scale: 1.08;
+    opacity: 1;
+  }
+  100% {
+    scale: 1;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .speech-pop {
+    animation: none;
+  }
+}
+
+/* The live strip and a floor's crew (decision 0043): a face, then the sentence; a new step slides in. */
+.live-row {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  animation: live-in 0.32s steps(4) both;
+}
+@keyframes live-in {
+  from {
+    translate: 12px 0;
+    opacity: 0;
+  }
+  to {
+    translate: 0 0;
+    opacity: 1;
+  }
+}
+
+/* A floor, opened (decision 0043): a 2 px ink frame, the floor's own picture across its top on the
+   building's sky; it floats with the soft shadow every floating thing has. */
+.floor {
+  cursor: pointer;
+}
+dialog.floor-dialog {
+  /* The floor's picture at exactly twice its size, inside the 2 px frame. */
+  width: min(calc(744px + 4px), calc(100vw - 2rem));
+  margin: auto;
+  padding: 0;
+  border: 2px solid var(--ink);
+  border-radius: 0;
+  background: var(--bg);
+  color: var(--ink);
+  box-shadow: var(--shadow-lg);
+}
+dialog.floor-dialog[open] {
+  animation: speech-pop 0.3s steps(3) both;
+}
+dialog.floor-dialog::backdrop {
+  background: rgb(0 0 0 / 0.45);
+}
+.floor-dialog-art {
+  display: flex;
+  justify-content: center;
+  overflow: hidden;
+  border-bottom: 2px solid var(--ink);
+  background: #39a8fc;
+}
+.floor-dialog-art img {
+  max-width: 100%;
+  height: auto;
+}
+.floor-dialog-title {
+  display: flex;
+  align-items: stretch;
+  gap: 0.625rem;
+  font-size: 22px;
+  line-height: 30px;
+}
+.floor-dialog-mark {
+  min-width: 30px;
+  padding: 0 0.375rem;
+  background: var(--ink);
+  color: var(--bg);
+  font-family: var(--font-sans);
+  font-size: 18px;
+  font-weight: 700;
+  text-align: center;
+}
+.floor-dialog-h {
+  margin-bottom: 0.375rem;
+  color: var(--muted);
+  font-size: 12px;
+}
+@media (prefers-reduced-motion: reduce) {
+  .live-row,
+  dialog.floor-dialog[open] {
+    animation: none;
+  }
+}
+/* A project card's roof: the building's own picture at its own size, centred and cut to the card. */
+.project-roof {
+  display: flex;
+  justify-content: center;
+  overflow: hidden;
+  padding-top: 12px;
+  background: #39a8fc;
+}
+
+/* The guide beside the building: portraits on a tile, and where each number comes from. */
+/* A face in a small window of the building: sky behind, a 2 px frame. */
+.portrait {
+  border: 2px solid #0b0b0b;
+  background: linear-gradient(#7cc0ff, #39a8fc);
+}
+.source-tag {
+  border-color: var(--line);
+  color: var(--muted);
+}
+.source-tag[data-source="measured"] {
+  border-color: color-mix(in srgb, var(--good) 55%, transparent);
+  color: var(--good);
+}
+.source-tag[data-source="estimated"] {
+  border-color: color-mix(in srgb, var(--work) 55%, transparent);
+  color: var(--work);
+}
+.missing-chip {
+  border-color: color-mix(in srgb, var(--wait) 45%, var(--line));
+  background: var(--wait-bg);
+  color: var(--ink);
+}
+
+/* The database lens: a padlock badge, the tables down the left and the rows on the right under a
+   header that stays in view, like a database program with no way to write. */
+.db-lock {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+  padding: 0.125rem 0.5rem;
+  border: 2px solid var(--ink);
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.db-body {
+  display: grid;
+  grid-template-columns: minmax(10rem, 14rem) minmax(0, 1fr);
+  align-items: start;
+  gap: 0.75rem;
+}
+@media (max-width: 720px) {
+  .db-body {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+.db-tables {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  max-height: 28rem;
+  overflow-y: auto;
+}
+.db-table {
+  display: flex;
+  width: 100%;
+  align-items: baseline;
+  gap: 0.5rem;
+  padding: 0.375rem 0.5rem;
+  background: var(--panel);
+  font-family: var(--font-mono);
+  font-size: 13px;
+  text-align: left;
+}
+.db-table:hover {
+  background: var(--panel-2);
+}
+.db-table[aria-current] {
+  background: var(--plate);
+  color: var(--plate-ink);
+}
+.db-table[aria-current] .text-muted {
+  color: inherit;
+}
+.db-grid-wrap {
+  max-height: 28rem;
+  overflow: auto;
+  border: 2px solid var(--ink);
+  background: var(--bg);
+}
+.db-grid {
+  min-width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-family: var(--font-mono);
+  font-size: 12.5px;
+}
+.db-grid thead th {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  padding: 0.375rem 0.625rem;
+  border-bottom: 2px solid var(--ink);
+  background: var(--panel);
+  font-weight: 600;
+  text-align: left;
+  vertical-align: bottom;
+  white-space: nowrap;
+}
+.db-grid tbody td {
+  max-width: 24rem;
+  padding: 0.3125rem 0.625rem;
+  border-bottom: 1px solid var(--line);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  vertical-align: top;
+  white-space: nowrap;
+}
+.db-grid tbody tr:hover td {
+  background: var(--panel);
+}
+.db-null {
+  color: var(--muted);
+  font-style: italic;
+}
+.db-key {
+  color: var(--info);
+  font-weight: 700;
+}
+.db-type {
+  display: block;
+  color: var(--muted);
+  font-size: 11px;
+  font-weight: 400;
+}
+
+/* The journey: a stage framed like a screen with the moment's image, a slider through time with a
+   pixel thumb, and a strip of thumbnails from the first step to now. */
+.journey {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+.journey-stage {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  aspect-ratio: 16 / 10;
+  /* On a wide window the stage keeps half its height, so the slider and the strip stay in view. */
+  max-height: min(52vh, 34rem);
+  overflow: hidden;
+  border: 2px solid var(--ink);
+  background: var(--panel-2);
+  box-shadow: 4px 4px 0 var(--drop);
+}
+.journey-img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: top center;
+  animation: journey-in 180ms ease-out;
+}
+@keyframes journey-in {
+  from {
+    opacity: 0.35;
+  }
+}
+.journey-note {
+  color: var(--muted);
+  font-size: 13px;
+}
+.journey-caption {
+  position: absolute;
+  bottom: 0.5rem;
+  left: 0.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.375rem;
+}
+.journey-chip {
+  padding: 0.125rem 0.5rem;
+  background: var(--plate);
+  color: var(--plate-ink);
+  font-family: var(--font-pixel);
+  font-size: 14px;
+  line-height: 1.25rem;
+}
+.journey-when {
+  padding: 0.125rem 0.5rem;
+  border: 2px solid var(--ink);
+  background: var(--bg);
+  color: var(--ink);
+  font-size: 12px;
+  line-height: 1rem;
+}
+.journey-controls {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+.journey-controls .btn {
+  padding-inline: 0.5rem;
+}
+.journey-count {
+  color: var(--muted);
+  font-size: 12px;
+  white-space: nowrap;
+}
+/* The slider: a two-pixel rail in ink and a square thumb, the part already travelled in blue. */
+.journey-range {
+  flex: 1;
+  min-width: 0;
+  height: 1.5rem;
+  background: transparent;
+  accent-color: var(--blue);
+  cursor: pointer;
+}
+.journey-range:disabled {
+  cursor: default;
+  opacity: 0.5;
+}
+.journey-strip {
+  display: flex;
+  gap: 0.5rem;
+  margin: 0;
+  padding: 2px 2px 0.375rem;
+  overflow-x: auto;
+  list-style: none;
+}
+.journey-thumb {
+  position: relative;
+  display: block;
+  padding: 0;
+  border: 2px solid var(--line);
+  background: var(--panel);
+  cursor: pointer;
+}
+.journey-thumb:hover {
+  border-color: var(--muted);
+}
+.journey-thumb[aria-current] {
+  border-color: var(--ink);
+  box-shadow: 0 4px 0 var(--blue);
+}
+.journey-thumb-img {
+  display: block;
+  width: 7.5rem;
+  height: 4.6875rem;
+  object-fit: cover;
+  object-position: top;
+}
+.journey-thumb-wait {
+  background: repeating-linear-gradient(45deg, var(--panel) 0 6px, var(--panel-2) 6px 12px);
+}
+.journey-tag {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  padding: 0 0.25rem;
+  background: var(--plate);
+  color: var(--plate-ink);
+  font-size: 11px;
+  line-height: 1rem;
+}
+.journey-live {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.journey-dot {
+  width: 8px;
+  height: 8px;
+  background: var(--green);
+  animation: journey-blink 1.6s steps(2, jump-none) infinite;
+}
+@keyframes journey-blink {
+  50% {
+    opacity: 0.25;
+  }
+}
+.journey-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  min-height: 14rem;
+  padding: 1.5rem 1rem;
+  border: 2px dashed var(--line-strong);
+  color: var(--muted);
+  text-align: center;
+}
+.journey-empty-icon {
+  width: 48px;
+  height: 48px;
+  color: var(--ink);
+}
+@media (max-width: 640px) {
+  .journey-thumb-img {
+    width: 5.5rem;
+    height: 3.4375rem;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .journey-img,
+  .journey-dot {
+    animation: none;
+  }
+}

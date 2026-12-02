@@ -1,0 +1,104 @@
+{
+  "sample": "polyglot",
+  "note": "Elle yazıldı: kaynak okunarak, harita çalıştırılmadan (docs/19 §5).",
+  "notes": [
+    "Go dosyaları yalnız sayılır: main.go'daki os.Getenv okumaları (PORT, READ_TIMEOUT) sayılmaz; PORT yalnız .env.example bildirimiyle listede, READ_TIMEOUT hiç yok.",
+    "'from scripts.common import ...' ve 'from . import common' yalnız scripts/common.py'ye kenardır; scripts/__init__.py'ye kenar yok.",
+    "go.sum yok: Go sürümleri go.mod'da yazıldığı gibi, exact false.",
+    "Ortam listeleri (docs/10 §8.2): REPORT_LIMIT ve SEED_DRY_RUN Python betiklerinde okunur, .env.example'da yok. PORT örnekte var; tek okuyanı main.go ve Go yalnız envanterde (docs/10 §3), bu yüzden haritanın gördüğü kodda okunmuyor: unusedInCode.",
+    "Kullanılmayan (docs/10 §8.1): Go kütüphanelerinde söylenmez (içe aktarmaları okunmuyor, usedIn de yok); requests ve tabulate içe aktarılıyor. unused yok.",
+    "Çalıştırma türleri (docs/10 §6.4): Makefile'daki run hedefi addan start, README'deki go run . komuttan start. python -m scripts.seed_items ve python -m scripts.report scripts/ altındaki programlar (seed, report): other. source .venv/bin/activate kabuk adımı, alınmaz.",
+    "Go yalnız envanterde (docs/10 §3): main.go ve internal/handlers'taki chi yolları uç nokta, items_test.go test takımı sayılmaz (ret örneği). Python betikleri API'yi requests ile çağırır, uç nokta tanımlamaz; requests ve tabulate dış servis değil.",
+    "Testler (D-17): scripts/test_formatting.py unittest kullanır (pytest bildirilmemiş, Makefile unittest discover çalıştırır), iki def test_; takımın klasörü kök (''). tests kenarı scripts/formatting.py'ye gider.",
+    "Okunmayanlar (docs/10 §10): kapsamın yalnız saydığı dil go (main.go, internal/ altında dört dosya: 5); Go genel amaçlı bir dildir, kodu her merceğin gösterdiğini barındırabilir ve kod okuyan altı merceğin hiçbiri okumaz: dil kuralı onu altısına da yazar (Go'nun chi yolları, os.Getenv okumaları ve testi bu yüzden görünmez). go.mod'daki github.com/go-chi/chi/v5 bir web çatısıdır ve hiçbir uç nokta dedektörü onu okumaz: API merceği onu da sayar (go-chi/render yönlendirici değil, yanıt yardımcısı). Dockerfile docker yığınıdır, D-15 Dockerfile'ı okumaz: ortam merceği docker'ı da sayar. go.mod ve requirements.txt okunur: kütüphaneler merceğinde okunmayan bildirim yok."
+  ],
+  "files": [
+    [".env.example", "env"],
+    [".gitignore", "other"],
+    ["Dockerfile", "dockerfile"],
+    ["Makefile", "makefile"],
+    ["README.md", "markdown"],
+    ["expected.json", "json"],
+    ["go.mod", "other"],
+    ["internal/handlers/health.go", "go"],
+    ["internal/handlers/items.go", "go"],
+    ["internal/handlers/items_test.go", "go"],
+    ["internal/store/memory.go", "go"],
+    ["main.go", "go"],
+    ["requirements.txt", "text"],
+    ["scripts/__init__.py", "python"],
+    ["scripts/common.py", "python"],
+    ["scripts/config.json", "json"],
+    ["scripts/formatting.py", "python"],
+    ["scripts/report.py", "python"],
+    ["scripts/seed_items.py", "python"],
+    ["scripts/test_formatting.py", "python"]
+  ],
+  "stacks": [
+    "container:docker",
+    "language:go",
+    "language:python",
+    "package-manager:pip"
+  ],
+  "subprojects": [],
+  "imports": [
+    ["scripts/formatting.py", "scripts/common.py"],
+    ["scripts/report.py", "scripts/common.py"],
+    ["scripts/report.py", "scripts/formatting.py"],
+    ["scripts/seed_items.py", "scripts/common.py"],
+    ["scripts/test_formatting.py", "scripts/formatting.py"]
+  ],
+  "unresolvedImports": 0,
+  "libraries": [
+    { "ecosystem": "go", "name": "github.com/go-chi/chi/v5", "version": "v5.1.0", "exact": false, "dev": false },
+    { "ecosystem": "go", "name": "github.com/go-chi/render", "version": "v1.0.3", "exact": false, "dev": false },
+    { "ecosystem": "pypi", "name": "requests", "version": "==2.32.3", "exact": false, "dev": false, "usedIn": 1 },
+    { "ecosystem": "pypi", "name": "tabulate", "version": "==0.9.0", "exact": false, "dev": false, "usedIn": 1 }
+  ],
+  "env": [
+    { "name": "API_BASE_URL", "usedIn": ["scripts/common.py"], "declaredIn": [".env.example"], "hasDefault": true, "clientExposed": false },
+    { "name": "PORT", "usedIn": [], "declaredIn": [".env.example"], "hasDefault": false, "clientExposed": false },
+    { "name": "REPORT_LIMIT", "usedIn": ["scripts/report.py"], "declaredIn": [], "hasDefault": true, "clientExposed": false },
+    { "name": "SEED_DRY_RUN", "usedIn": ["scripts/seed_items.py"], "declaredIn": [], "hasDefault": false, "clientExposed": false }
+  ],
+  "envLists": {
+    "missingFromExample": ["REPORT_LIMIT", "SEED_DRY_RUN"],
+    "unusedInCode": ["PORT"],
+    "exposedSecrets": []
+  },
+  "runCommands": [
+    { "kind": "build", "command": "make build", "source": "Makefile", "path": "" },
+    { "kind": "start", "command": "make run", "source": "Makefile", "path": "" },
+    { "kind": "test", "command": "make test", "source": "Makefile", "path": "" },
+    { "kind": "start", "command": "go run .", "source": "README", "path": "" },
+    { "kind": "install", "command": "python3 -m venv .venv", "source": "README", "path": "" },
+    { "kind": "install", "command": "pip install -r requirements.txt", "source": "README", "path": "" },
+    { "kind": "other", "command": "python -m scripts.seed_items", "source": "README", "path": "" },
+    { "kind": "other", "command": "python -m scripts.report", "source": "README", "path": "" },
+    { "kind": "test", "command": "make test", "source": "README", "path": "" }
+  ],
+  "endpoints": [],
+  "pages": [],
+  "tables": [],
+  "modelCalls": [],
+  "promptFiles": [],
+  "externalServices": [],
+  "testSuites": [
+    { "id": "test-suite:#unittest", "facts": { "framework": "unittest", "tests": 2 } }
+  ],
+  "handles": [],
+  "readsWrites": [],
+  "tests": [
+    ["file:scripts/test_formatting.py", "file:scripts/formatting.py"]
+  ],
+  "calls": [],
+  "references": [],
+  "lensNotRead": {
+    "api": [{ "what": "go", "files": 5 }, { "what": "github.com/go-chi/chi/v5" }],
+    "data": [{ "what": "go", "files": 5 }],
+    "model": [{ "what": "go", "files": 5 }],
+    "ui": [{ "what": "go", "files": 5 }],
+    "tests": [{ "what": "go", "files": 5 }],
+    "env": [{ "what": "go", "files": 5 }, { "what": "docker" }]
+  }
+}

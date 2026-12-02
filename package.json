@@ -1,0 +1,41 @@
+{
+  "name": "seyir-workspace",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@10.5.0",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "check": "node tools/check.ts",
+    "test": "vitest run",
+    "test:e2e": "node tools/e2e.ts",
+    "test:live": "node tools/live/run.ts",
+    "gate": "node tools/gate.ts",
+    "build:plugin": "node tools/build-plugin.ts",
+    "seyir": "node apps/cli/src/bin.ts"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.14.0",
+    "@biomejs/biome": "2.6.8",
+    "@modelcontextprotocol/client": "2.4.0",
+    "@playwright/test": "1.65.1",
+    "@seyir/core": "workspace:*",
+    "@seyir/engine": "workspace:*",
+    "@swc/core": "1.16.22",
+    "@types/node": "26.6.6",
+    "@vitest/coverage-v8": "5.1.1",
+    "dependency-cruiser": "18.8.0",
+    "hono": "4.13.19",
+    "rolldown": "1.2.19",
+    "typescript": "7.0.2",
+    "vitest": "5.1.1"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [],
+    "ignoredBuiltDependencies": [
+      "@swc/core",
+      "electron-winstaller"
+    ]
+  }
+}

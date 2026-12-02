@@ -1,0 +1,91 @@
+[
+  {
+    "session_id": "8f2c1a7e-1111-4222-8333-944455556666",
+    "transcript_path": "/home/demo/.gemini/tmp/shop/chats/session-2026-11-22T10-15-8f2c1a7e.jsonl",
+    "cwd": "/home/demo/shop",
+    "hook_event_name": "SessionStart",
+    "timestamp": "2026-11-22T10:15:00.000Z",
+    "source": "startup"
+  },
+  {
+    "session_id": "8f2c1a7e-1111-4222-8333-944455556666",
+    "transcript_path": "/home/demo/.gemini/tmp/shop/chats/session-2026-11-22T10-15-8f2c1a7e.jsonl",
+    "cwd": "/home/demo/shop",
+    "hook_event_name": "BeforeTool",
+    "timestamp": "2026-11-22T10:15:20.123Z",
+    "tool_name": "run_shell_command",
+    "tool_input": { "command": "npm test", "description": "Run the tests" }
+  },
+  {
+    "session_id": "8f2c1a7e-1111-4222-8333-944455556666",
+    "transcript_path": "/home/demo/.gemini/tmp/shop/chats/session-2026-11-22T10-15-8f2c1a7e.jsonl",
+    "cwd": "/home/demo/shop",
+    "hook_event_name": "AfterTool",
+    "timestamp": "2026-11-22T10:15:23.623Z",
+    "tool_name": "run_shell_command",
+    "tool_input": { "description": "Run the tests", "command": "npm test" },
+    "tool_response": {
+      "llmContent": "llm-content-never-stored: 42 passed",
+      "returnDisplay": "return-display-never-stored"
+    }
+  },
+  {
+    "session_id": "8f2c1a7e-1111-4222-8333-944455556666",
+    "transcript_path": "/home/demo/.gemini/tmp/shop/chats/session-2026-11-22T10-15-8f2c1a7e.jsonl",
+    "cwd": "/home/demo/shop",
+    "hook_event_name": "BeforeTool",
+    "timestamp": "2026-11-22T10:15:30.000Z",
+    "tool_name": "write_file",
+    "tool_input": { "file_path": "/home/demo/shop/src/app.ts", "content": "file-content-never-stored" }
+  },
+  {
+    "session_id": "8f2c1a7e-1111-4222-8333-944455556666",
+    "transcript_path": "/home/demo/.gemini/tmp/shop/chats/session-2026-11-22T10-15-8f2c1a7e.jsonl",
+    "cwd": "/home/demo/shop",
+    "hook_event_name": "AfterTool",
+    "timestamp": "2026-11-22T10:15:30.250Z",
+    "tool_name": "write_file",
+    "tool_input": { "file_path": "/home/demo/shop/src/app.ts", "content": "file-content-never-stored" },
+    "tool_response": {
+      "llmContent": "",
+      "returnDisplay": "",
+      "error": { "message": "error-text-never-stored: permission denied" }
+    }
+  },
+  {
+    "session_id": "8f2c1a7e-1111-4222-8333-944455556666",
+    "transcript_path": "/home/demo/.gemini/tmp/shop/chats/session-2026-11-22T10-15-8f2c1a7e.jsonl",
+    "cwd": "/home/demo/shop",
+    "hook_event_name": "Notification",
+    "timestamp": "2026-11-22T10:15:40.000Z",
+    "notification_type": "ToolPermission",
+    "message": "message-never-stored: allow rm -rf build?",
+    "details": { "type": "exec", "command": "rm -rf build" }
+  },
+  {
+    "session_id": "8f2c1a7e-1111-4222-8333-944455556666",
+    "transcript_path": "/home/demo/.gemini/tmp/shop/chats/session-2026-11-22T10-15-8f2c1a7e.jsonl",
+    "cwd": "/home/demo/shop",
+    "hook_event_name": "AfterAgent",
+    "timestamp": "2026-11-22T10:16:00.000Z",
+    "prompt": "prompt-never-stored",
+    "prompt_response": "answer-never-stored",
+    "stop_hook_active": false
+  },
+  {
+    "session_id": "8f2c1a7e-1111-4222-8333-944455556666",
+    "transcript_path": "/home/demo/.gemini/tmp/shop/chats/session-2026-11-22T10-15-8f2c1a7e.jsonl",
+    "cwd": "/home/demo/shop",
+    "hook_event_name": "PreCompress",
+    "timestamp": "2026-11-22T10:20:00.000Z",
+    "trigger": "manual"
+  },
+  {
+    "session_id": "8f2c1a7e-1111-4222-8333-944455556666",
+    "transcript_path": "/home/demo/.gemini/tmp/shop/chats/session-2026-11-22T10-15-8f2c1a7e.jsonl",
+    "cwd": "/home/demo/shop",
+    "hook_event_name": "SessionEnd",
+    "timestamp": "2026-11-22T10:30:00.000Z",
+    "reason": "exit"
+  }
+]

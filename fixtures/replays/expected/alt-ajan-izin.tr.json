@@ -1,0 +1,27 @@
+{
+  "feed": [
+    {
+      "prompt": null,
+      "lines": ["Oturum başladı"]
+    },
+    {
+      "prompt": "Find unused dependencies and remove them",
+      "lines": [
+        "Yardımcı ajana iş veriyor",
+        "Yardımcı ajan çalışmaya başladı",
+        "Kullanılan kütüphanelere bakıyor",
+        "Projede arama yapıyor",
+        "Yardımcı ajan işini bitirdi",
+        "Bir komut çalıştırıyor",
+        "Devam etmek için iznini bekliyor",
+        "Bu turu bitirdi, sıra sende",
+        "Oturum kapandı"
+      ]
+    }
+  ],
+  "summary": {
+    "header": "Bu oturumda (19 sn etkin çalışma, 1 tur):",
+    "lines": ["13 bin belirteç; liste fiyatıyla yaklaşık 0,05 $", "Bir kez iznin beklendi (8 sn)"],
+    "attention": null
+  }
+}

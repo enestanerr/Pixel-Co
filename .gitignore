@@ -1,0 +1,46 @@
+# Bağımlılıklar ve derleme çıktıları
+node_modules/
+dist/
+build/
+coverage/
+.turbo/
+*.tsbuildinfo
+apps/desktop/out/
+apps/desktop/release/
+
+# Sırlar ve yerel ayarlar
+.env
+.env.*
+!.env.example
+!samples/bad-app/.env
+.claude/settings.local.json
+
+# Gerçek kayıtlar depoya girmez (docs/19 §1)
+fixtures/private/
+kabul/gizli/
+*.local.jsonl
+
+# Test ve araç çıktıları
+playwright-report/
+test-results/
+.cache/
+*.log
+
+# Mod için Claude Code'un yazdığı tip bildirimleri
+plugin/.claude-plugin/types/claude-code/
+
+# Obsidian çalışma alanı dosyaları
+docs/.obsidian/*
+!docs/.obsidian/app.json
+
+# Impeccable: ham görseller ve deneme kareleri büyük, depoya girmez; onaylı D2 karesi ve yüzey özeti girer
+apps/web/.impeccable/assets/
+apps/web/.impeccable/mocks/*
+!apps/web/.impeccable/mocks/decision/
+apps/web/.impeccable/mocks/decision/*
+!apps/web/.impeccable/mocks/decision/pixel-tower-d2.png
+!apps/web/.impeccable/mocks/decision/pixel-tower-d2.png.json
+
+# İş modeli ve kabul belgeleri yalnız yerelde kalır (karar 0046)
+docs/22-is-modeli-ve-dogrulama.md
+docs/23-kabul-ve-el-testi.md

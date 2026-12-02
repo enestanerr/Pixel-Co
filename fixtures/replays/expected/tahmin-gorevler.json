@@ -1,0 +1,114 @@
+{
+  "settled": [
+    {
+      "kind": "step",
+      "subject": "tasks|3|Add the export endpoint",
+      "madeAt": 620,
+      "low": 270000,
+      "mid": 300000,
+      "high": 330000,
+      "actual": 300000,
+      "censored": false,
+      "inRange": true,
+      "deviation": 0
+    },
+    {
+      "kind": "step",
+      "subject": "tasks|4|Write the tests",
+      "madeAt": 920,
+      "low": 270000,
+      "mid": 300000,
+      "high": 330000,
+      "actual": 420000,
+      "censored": false,
+      "inRange": false,
+      "deviation": 0.2857
+    },
+    {
+      "kind": "step",
+      "subject": "tasks|5|Handle an empty list",
+      "madeAt": 1340,
+      "low": 285000,
+      "mid": 330000,
+      "high": 375000,
+      "actual": 300000,
+      "censored": false,
+      "inRange": true,
+      "deviation": 0.1
+    },
+    {
+      "kind": "step",
+      "subject": "tasks|6|Add the download button",
+      "madeAt": 1640,
+      "low": 300000,
+      "mid": 300000,
+      "high": 360000,
+      "actual": 360000,
+      "censored": false,
+      "inRange": true,
+      "deviation": 0.1667
+    },
+    {
+      "kind": "step",
+      "subject": "tasks|7|Update the docs",
+      "madeAt": 2000,
+      "low": 300000,
+      "mid": 330000,
+      "high": 360000,
+      "actual": 480000,
+      "censored": false,
+      "inRange": false,
+      "deviation": 0.3125
+    },
+    {
+      "kind": "step",
+      "subject": "tasks|8|Run the whole test suite",
+      "madeAt": 2480,
+      "low": 300000,
+      "mid": 360000,
+      "high": 390000,
+      "actual": 300000,
+      "censored": false,
+      "inRange": true,
+      "deviation": 0.2
+    },
+    {
+      "kind": "limit",
+      "subject": "claude-code|five_hour",
+      "madeAt": 720,
+      "low": 1292308,
+      "mid": 1400000,
+      "high": 1527273,
+      "actual": 1500000,
+      "censored": false,
+      "inRange": true,
+      "deviation": 0.0667
+    },
+    {
+      "kind": "limit",
+      "subject": "claude-code|five_hour",
+      "madeAt": 1620,
+      "low": 392308,
+      "mid": 500000,
+      "high": 627273,
+      "actual": 600000,
+      "censored": false,
+      "inRange": true,
+      "deviation": 0.1667
+    }
+  ],
+  "open": [
+    {
+      "kind": "limit",
+      "subject": "claude-code|seven_day",
+      "madeAt": 720,
+      "low": 41400000,
+      "mid": 41400000,
+      "high": 41400000,
+      "resetsAt": 432000
+    }
+  ],
+  "steps": { "ok": true, "settled": 6, "medianError": 0.1833, "inRange": 0.6667, "tooNarrow": false },
+  "limits": { "ok": false, "settled": 2 },
+  "inRange": 0.75
+}

@@ -1,0 +1,43 @@
+[project]
+name = "notebox"
+version = "0.1.0"
+description = "NoteBox: notes with AI summaries."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.115",
+    "uvicorn[standard]>=0.32",
+    "psycopg[binary]>=3.2",
+    "pydantic>=2.9",
+    "pyjwt>=2.9",
+    "bcrypt>=4.2",
+    "slowapi>=0.1.9",
+    "pyyaml>=6.0.2",
+    "requests>=2.32",
+    "python-multipart>=0.0.18",
+    "anthropic>=0.69",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3",
+    "pytest-cov>=6.0",
+    "httpx>=0.28",
+    "ruff>=0.12",
+    "mypy>=1.17",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+addopts = "--cov=app"
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E", "F", "I"]
+
+[tool.mypy]
+python_version = "3.12"
+check_untyped_defs = true
+ignore_missing_imports = true

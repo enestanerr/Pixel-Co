@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security problem
+    url: https://github.com/enestanerr/Pixel-Co/security/advisories/new
+    about: Please report vulnerabilities privately, not in a public issue.
+  - name: Questions, ideas and show & tell
+    url: https://github.com/enestanerr/Pixel-Co/discussions
+    about: Ask a question, or share a screenshot of your own agent factory at work.

@@ -1,0 +1,24 @@
+{
+  "feed": [
+    {
+      "prompt": null,
+      "lines": ["The session started"]
+    },
+    {
+      "prompt": "The build fails, please fix it",
+      "lines": [
+        "Building the project",
+        "The command failed (exit code 2)",
+        "Reading the code",
+        "Writing code",
+        "Building the project",
+        "Finished this turn; it is your move"
+      ]
+    }
+  ],
+  "summary": {
+    "header": "In this session (28 s of active work, 1 turn):",
+    "lines": ["1 file changed (other code: 1)", "6,650 tokens; about $0.05 at list price"],
+    "attention": null
+  }
+}

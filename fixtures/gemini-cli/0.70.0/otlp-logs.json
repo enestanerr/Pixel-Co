@@ -1,0 +1,88 @@
+{
+  "resourceLogs": [
+    {
+      "resource": {
+        "attributes": [
+          { "key": "service.name", "value": { "stringValue": "gemini-cli" } },
+          { "key": "session.id", "value": { "stringValue": "8f2c1a7e-1111-4222-8333-944455556666" } }
+        ]
+      },
+      "scopeLogs": [
+        {
+          "scope": { "name": "gemini-cli" },
+          "logRecords": [
+            {
+              "timeUnixNano": "1795000520000000000",
+              "body": { "stringValue": "User prompt. Length: 19." },
+              "attributes": [
+                { "key": "event.name", "value": { "stringValue": "gemini_cli.user_prompt" } },
+                { "key": "prompt_length", "value": { "intValue": "19" } },
+                { "key": "prompt_id", "value": { "stringValue": "8f2c1a7e########0" } },
+                { "key": "prompt", "value": { "stringValue": "prompt-never-stored" } }
+              ]
+            },
+            {
+              "timeUnixNano": "1795000521000000000",
+              "body": { "stringValue": "API request to gemini-2.5-pro." },
+              "attributes": [
+                { "key": "event.name", "value": { "stringValue": "gemini_cli.api_request" } },
+                { "key": "model", "value": { "stringValue": "gemini-2.5-pro" } },
+                { "key": "prompt_id", "value": { "stringValue": "8f2c1a7e########0" } }
+              ]
+            },
+            {
+              "timeUnixNano": "1795000523500000000",
+              "body": { "stringValue": "API response from gemini-2.5-pro. Status: 200. Duration: 2500ms." },
+              "attributes": [
+                { "key": "event.name", "value": { "stringValue": "gemini_cli.api_response" } },
+                { "key": "model", "value": { "stringValue": "gemini-2.5-pro" } },
+                { "key": "status_code", "value": { "intValue": "200" } },
+                { "key": "duration_ms", "value": { "intValue": "2500" } },
+                { "key": "input_token_count", "value": { "intValue": "15230" } },
+                { "key": "output_token_count", "value": { "intValue": "420" } },
+                { "key": "cached_content_token_count", "value": { "intValue": "12000" } },
+                { "key": "thoughts_token_count", "value": { "intValue": "310" } },
+                { "key": "tool_token_count", "value": { "intValue": "0" } },
+                { "key": "total_token_count", "value": { "intValue": "15960" } },
+                { "key": "prompt_id", "value": { "stringValue": "8f2c1a7e########0" } },
+                { "key": "auth_type", "value": { "stringValue": "oauth-personal" } },
+                { "key": "response_text", "value": { "stringValue": "answer-never-stored" } }
+              ]
+            },
+            {
+              "body": { "stringValue": "API response from gemini-2.5-flash. Status: 200." },
+              "attributes": [
+                { "key": "event.name", "value": { "stringValue": "gemini_cli.api_response" } },
+                { "key": "event.timestamp", "value": { "stringValue": "2026-11-22T10:20:00.000Z" } },
+                { "key": "session.id", "value": { "stringValue": "1a2b3c4d-2222-4333-8444-955566667777" } },
+                { "key": "model", "value": { "stringValue": "gemini-2.5-flash" } },
+                { "key": "input_token_count", "value": { "intValue": 1000 } },
+                { "key": "output_token_count", "value": { "intValue": 50 } },
+                { "key": "cached_content_token_count", "value": { "intValue": 200 } },
+                { "key": "thoughts_token_count", "value": { "intValue": 30 } }
+              ]
+            },
+            {
+              "timeUnixNano": "1795000530000000000",
+              "body": { "stringValue": "Slash command." },
+              "attributes": [{ "key": "event.name", "value": { "stringValue": "gemini_cli.slash_command" } }]
+            },
+            {
+              "timeUnixNano": "1795000531000000000",
+              "body": { "stringValue": "GenAI operation details." },
+              "attributes": [
+                { "key": "event.name", "value": { "stringValue": "gen_ai.client.inference.operation.details" } },
+                { "key": "gen_ai.input.messages", "value": { "stringValue": "prompt-never-stored-either" } }
+              ]
+            },
+            {
+              "timeUnixNano": "1795000532000000000",
+              "body": { "stringValue": "A record that names no event." },
+              "attributes": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

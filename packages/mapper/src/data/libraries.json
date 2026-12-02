@@ -1,0 +1,1262 @@
+{
+  "npm": {
+    "@ai-sdk/anthropic": {
+      "tr": "Vercel AI SDK ile Anthropic Claude modellerini kullanmayı sağlayan bağlantı paketi.",
+      "en": "Connects the Vercel AI SDK to Anthropic's Claude models."
+    },
+    "@ai-sdk/openai": {
+      "tr": "Vercel AI SDK ile OpenAI modellerini kullanmayı sağlayan bağlantı paketi.",
+      "en": "Connects the Vercel AI SDK to OpenAI's models."
+    },
+    "@ai-sdk/react": {
+      "tr": "Yapay zekâ sohbetini ve akan metin yanıtlarını React arayüzünde göstermeye yarayan yardımcılar.",
+      "en": "React helpers for showing AI chat and streaming text replies in the interface."
+    },
+    "@angular/core": {
+      "tr": "Angular çatısının çekirdeği; web uygulaması arayüzlerini bileşenlerle kurmayı sağlar.",
+      "en": "The core of the Angular framework for building web app interfaces from components."
+    },
+    "@anthropic-ai/sdk": {
+      "tr": "Anthropic Claude modellerini çağırmak için resmi JavaScript ve TypeScript istemcisi.",
+      "en": "Anthropic's official JavaScript and TypeScript client for calling Claude models."
+    },
+    "@apollo/client": {
+      "tr": "Web arayüzünün GraphQL sunucusundan veri alıp önbellekte tutmasını sağlayan istemci.",
+      "en": "Lets a web interface fetch data from a GraphQL server and keep it cached."
+    },
+    "@aws-sdk/client-s3": {
+      "tr": "Amazon bulut depolama hizmetine dosya yükleyip indirmek için resmi AWS istemcisi.",
+      "en": "Official AWS client for uploading and downloading files in Amazon S3 storage."
+    },
+    "@babel/core": {
+      "tr": "Yeni JavaScript kodunu eski tarayıcıların da anlayacağı biçime çeviren Babel aracının çekirdeği.",
+      "en": "The core of Babel, which converts modern JavaScript into a form older browsers understand."
+    },
+    "@biomejs/biome": {
+      "tr": "JavaScript ve TypeScript kodunu hem biçimlendiren hem de hatalara karşı denetleyen tek araç.",
+      "en": "A single tool that both formats and checks JavaScript and TypeScript code for mistakes."
+    },
+    "@clerk/nextjs": {
+      "tr": "Next.js uygulamalarına Clerk hizmetiyle hazır giriş, kayıt ve kullanıcı yönetimi ekler.",
+      "en": "Adds ready-made sign-in, sign-up and user management from Clerk to Next.js apps."
+    },
+    "@emotion/react": {
+      "tr": "React bileşenlerinin görünümünü JavaScript içinde CSS yazarak belirlemeyi sağlar.",
+      "en": "Lets you style React components by writing CSS inside JavaScript."
+    },
+    "@google-cloud/storage": {
+      "tr": "Google Cloud Storage üzerinde dosya saklayıp okumak için resmi istemci.",
+      "en": "Official client for storing and reading files in Google Cloud Storage."
+    },
+    "@google/genai": {
+      "tr": "Google Gemini modellerini çağırmak için resmi JavaScript istemcisi.",
+      "en": "Google's official JavaScript client for calling Gemini models."
+    },
+    "@hookform/resolvers": {
+      "tr": "React Hook Form ile yapılan formları Zod ve Yup gibi doğrulama kütüphanelerine bağlar.",
+      "en": "Connects React Hook Form to validation libraries such as Zod and Yup."
+    },
+    "@langchain/core": {
+      "tr": "LangChain paketlerinin ortak temeli; yapay zekâ model çağrılarını adım adım birbirine bağlamaya yarar.",
+      "en": "The shared foundation of LangChain packages for chaining AI model calls step by step."
+    },
+    "@langchain/openai": {
+      "tr": "LangChain ile OpenAI modellerini kullanmayı sağlayan bağlantı paketi.",
+      "en": "Connects LangChain to OpenAI's models."
+    },
+    "@modelcontextprotocol/sdk": {
+      "tr": "Yapay zekâ uygulamalarına araç ve veri sunan MCP sunucuları ile istemcileri yazmak için resmi paket.",
+      "en": "Official kit for building MCP servers and clients that give AI apps tools and data."
+    },
+    "@mui/material": {
+      "tr": "Material Design görünümünde hazır React arayüz bileşenleri.",
+      "en": "Ready-made React interface components in the Material Design style."
+    },
+    "@nestjs/core": {
+      "tr": "Düzenli ve katmanlı Node.js sunucu uygulamaları kurmak için NestJS çatısının çekirdeği.",
+      "en": "The core of NestJS, a framework for building structured Node.js server apps."
+    },
+    "@playwright/test": {
+      "tr": "Web uygulamasını gerçek tarayıcılarda açıp kullanıcı gibi tıklayarak test eden araç.",
+      "en": "Tests a web app by opening it in real browsers and clicking through it like a user."
+    },
+    "@prisma/client": {
+      "tr": "Prisma şemasından üretilen, uygulamanın veritabanı sorgularını kolaylaştıran istemci.",
+      "en": "The generated client that lets the app query its database through Prisma."
+    },
+    "@radix-ui/react-dialog": {
+      "tr": "React arayüzlerine erişilebilir açılır pencere ekleyen hazır bileşen.",
+      "en": "An accessible pop-up dialog component for React interfaces."
+    },
+    "@react-three/fiber": {
+      "tr": "Three.js ile üç boyutlu sahneleri React bileşenleri olarak kurmayı sağlar.",
+      "en": "Lets you build Three.js three-dimensional scenes as React components."
+    },
+    "@reduxjs/toolkit": {
+      "tr": "Redux ile uygulama durumunu daha az kodla yönetmek için resmi araç takımı.",
+      "en": "The official toolkit for managing app state with Redux using less code."
+    },
+    "@sendgrid/mail": {
+      "tr": "SendGrid hizmeti üzerinden e-posta göndermek için resmi istemci.",
+      "en": "Official client for sending email through SendGrid."
+    },
+    "@sentry/nextjs": {
+      "tr": "Next.js uygulamasındaki hataları ve yavaşlıkları yakalayıp Sentry hizmetine bildirir.",
+      "en": "Catches errors and slowdowns in a Next.js app and reports them to Sentry."
+    },
+    "@sentry/node": {
+      "tr": "Node.js sunucusundaki hataları yakalayıp Sentry hizmetine bildiren istemci.",
+      "en": "Catches errors in a Node.js server and reports them to Sentry."
+    },
+    "@stripe/stripe-js": {
+      "tr": "Tarayıcıda Stripe ödeme formlarını güvenli biçimde yüklemek için resmi istemci.",
+      "en": "Official browser client for loading Stripe's secure payment forms."
+    },
+    "@supabase/ssr": {
+      "tr": "Sunucuda hazırlanan sayfalarda Supabase oturumlarını çerezlerle yönetmeye yarar.",
+      "en": "Manages Supabase sign-in sessions with cookies in server-rendered pages."
+    },
+    "@supabase/supabase-js": {
+      "tr": "Supabase veritabanı, kullanıcı girişi ve dosya depolama hizmetlerine bağlanmak için resmi istemci.",
+      "en": "Official client for Supabase's database, user sign-in and file storage services."
+    },
+    "@sveltejs/kit": {
+      "tr": "Svelte ile sayfaları ve sunucu kodu olan tam web uygulamaları kurmak için çatı.",
+      "en": "A framework for building full web apps with Svelte, including pages and server code."
+    },
+    "@tanstack/react-query": {
+      "tr": "Sunucudan gelen veriyi çekmek, önbellekte tutmak ve güncel kalmasını sağlamak için React aracı.",
+      "en": "A React tool for fetching server data, caching it and keeping it up to date."
+    },
+    "@tanstack/react-table": {
+      "tr": "Sıralama, süzme ve sayfalama gibi tablo özelliklerini görünüme karışmadan sağlayan React aracı.",
+      "en": "A React tool that adds sorting, filtering and paging to tables while leaving the look to you."
+    },
+    "@testing-library/jest-dom": {
+      "tr": "Testlerde bir sayfa öğesinin görünür ya da etkin olup olmadığını okunaklı biçimde denetler.",
+      "en": "Adds readable test checks for page elements, such as whether something is visible."
+    },
+    "@testing-library/react": {
+      "tr": "React bileşenlerini kullanıcının gördüğü biçimiyle test etmeyi sağlayan araçlar.",
+      "en": "Tools for testing React components the way a user sees and uses them."
+    },
+    "@trpc/server": {
+      "tr": "Sunucu işlevlerini ayrı bir şema yazmadan, tür denetimli biçimde arayüze açmak için tRPC paketi.",
+      "en": "Lets a server expose functions to the front end with shared types and no separate schema."
+    },
+    "@types/express": {
+      "tr": "Express için TypeScript tür tanımları; kod editörünün hataları önceden göstermesini sağlar.",
+      "en": "TypeScript type definitions for Express, so the editor can catch mistakes early."
+    },
+    "@types/node": {
+      "tr": "Node.js yerleşik araçları için TypeScript tür tanımları; editörün hataları önceden göstermesini sağlar.",
+      "en": "TypeScript type definitions for Node.js built-in features, so the editor can catch mistakes early."
+    },
+    "@types/react": {
+      "tr": "React için TypeScript tür tanımları; bileşen kodundaki hataların önceden görülmesini sağlar.",
+      "en": "TypeScript type definitions for React, so mistakes in component code show up early."
+    },
+    "@types/react-dom": {
+      "tr": "React DOM için TypeScript tür tanımları; editörün hataları önceden göstermesini sağlar.",
+      "en": "TypeScript type definitions for React DOM, so the editor can catch mistakes early."
+    },
+    "@typescript-eslint/eslint-plugin": {
+      "tr": "ESLint denetimine TypeScript koduna özel kurallar ekleyen eklenti.",
+      "en": "Adds TypeScript-specific rules to ESLint checks."
+    },
+    "@typescript-eslint/parser": {
+      "tr": "ESLint aracının TypeScript kodunu okuyup denetleyebilmesini sağlar.",
+      "en": "Lets ESLint read and check TypeScript code."
+    },
+    "@vitejs/plugin-react": {
+      "tr": "Vite derleme aracına React desteği ve kod değiştikçe sayfayı anında güncelleme özelliği ekler.",
+      "en": "Adds React support to Vite, including instant page updates while you edit code."
+    },
+    "ai": {
+      "tr": "Vercel AI SDK; farklı yapay zekâ modelleriyle sohbet ve metin üretimini tek arayüzden yönetir.",
+      "en": "The Vercel AI SDK for chat and text generation with many AI models through one interface."
+    },
+    "ajv": {
+      "tr": "Gelen JSON verisinin önceden tanımlanmış bir şemaya uyup uymadığını hızlıca denetler.",
+      "en": "Quickly checks whether JSON data matches a predefined schema."
+    },
+    "antd": {
+      "tr": "Yönetim panelleri gibi kurumsal ekranlar için hazır React arayüz bileşenleri (Ant Design).",
+      "en": "Ready-made React interface components (Ant Design) for business screens such as admin panels."
+    },
+    "astro": {
+      "tr": "İçerik ağırlıklı web sitelerini tarayıcıya az JavaScript göndererek hızlı açan site çatısı.",
+      "en": "A framework for content-heavy websites that load fast by sending little JavaScript to the browser."
+    },
+    "autoprefixer": {
+      "tr": "CSS kurallarına farklı tarayıcıların gerektirdiği ön ekleri otomatik olarak ekler.",
+      "en": "Automatically adds the browser-specific prefixes that CSS rules need."
+    },
+    "aws-sdk": {
+      "tr": "Amazon Web Services hizmetlerinin tümüne tek paketten erişim sağlayan genel AWS istemcisi.",
+      "en": "An all-in-one client for reaching Amazon Web Services from a single package."
+    },
+    "axios": {
+      "tr": "Tarayıcıdan ya da sunucudan başka web servislerine istek gönderip yanıt almak için kullanılır.",
+      "en": "Sends requests to other web services and receives their responses, in the browser or on a server."
+    },
+    "bcrypt": {
+      "tr": "Kullanıcı şifrelerini geri çevrilemeyen bir biçime dönüştürerek güvenle saklamaya yarar.",
+      "en": "Turns user passwords into a form that cannot be reversed, so they can be stored safely."
+    },
+    "bcryptjs": {
+      "tr": "Şifreleri güvenle saklamak için bcrypt yönteminin derleme gerektirmeyen, saf JavaScript uyarlaması.",
+      "en": "A pure JavaScript take on bcrypt for storing passwords safely, with nothing to compile."
+    },
+    "better-sqlite3": {
+      "tr": "Node.js programlarından tek dosyalık SQLite veritabanını hızlı ve basit biçimde kullanmayı sağlar.",
+      "en": "Lets Node.js programs use a single-file SQLite database quickly and simply."
+    },
+    "body-parser": {
+      "tr": "Express sunucusuna gelen form ve JSON verilerini okunabilir hale getirir.",
+      "en": "Reads form and JSON data sent to an Express server and makes it easy to use."
+    },
+    "chai": {
+      "tr": "Testlerde beklenen sonucu okunaklı ifadelerle denetlemeyi sağlayan doğrulama kütüphanesi.",
+      "en": "An assertion library for checking expected results in tests with readable phrases."
+    },
+    "chalk": {
+      "tr": "Komut satırı çıktısındaki yazıları renklendirip biçimlendirir.",
+      "en": "Adds colors and styles to text printed in the command line."
+    },
+    "chart.js": {
+      "tr": "Web sayfalarında çizgi, sütun ve pasta gibi grafikler çizen kütüphane.",
+      "en": "Draws line, bar, pie and other charts on web pages."
+    },
+    "class-variance-authority": {
+      "tr": "Bir bileşenin boyut ve renk gibi görünüm seçeneklerini düzenli CSS sınıf listelerine çevirir.",
+      "en": "Turns a component's look options, such as size and color, into tidy CSS class lists."
+    },
+    "clsx": {
+      "tr": "Koşula göre CSS sınıf adlarını birleştirip tek bir metin haline getiren küçük yardımcı.",
+      "en": "A tiny helper that joins CSS class names into one string based on conditions."
+    },
+    "commander": {
+      "tr": "Komut satırı programlarında komutları, seçenekleri ve yardım metnini tanımlamayı sağlar.",
+      "en": "Defines commands, options and help text for command-line programs."
+    },
+    "concurrently": {
+      "tr": "Birden çok komutu tek terminalde aynı anda çalıştırır; örneğin sunucuyu ve arayüzü birlikte.",
+      "en": "Runs several commands at once in one terminal, for example a server and a front end together."
+    },
+    "cors": {
+      "tr": "Express sunucusunun başka adreslerdeki sayfalardan gelen isteklere izin verip vermeyeceğini ayarlar.",
+      "en": "Controls whether an Express server accepts requests from web pages on other domains."
+    },
+    "cross-env": {
+      "tr": "Ortam değişkenlerini Windows, macOS ve Linux üzerinde aynı komutla ayarlamayı sağlar.",
+      "en": "Sets environment variables with the same command on Windows, macOS and Linux."
+    },
+    "cypress": {
+      "tr": "Web uygulamasını tarayıcıda açıp kullanıcı adımlarını tekrarlayarak baştan sona test eden araç.",
+      "en": "Tests a web app end to end by opening it in a browser and repeating user steps."
+    },
+    "d3": {
+      "tr": "Veriyi web sayfasında özel grafiklere ve etkileşimli görsellere dönüştüren kütüphane.",
+      "en": "Turns data into custom charts and interactive visuals on web pages."
+    },
+    "date-fns": {
+      "tr": "Tarih hesaplamak, karşılaştırmak ve biçimlendirmek için küçük işlevlerden oluşan kütüphane.",
+      "en": "A set of small functions for calculating, comparing and formatting dates."
+    },
+    "dayjs": {
+      "tr": "Tarihleri okumak, hesaplamak ve biçimlendirmek için çok küçük boyutlu kütüphane.",
+      "en": "A very small library for reading, calculating and formatting dates."
+    },
+    "dotenv": {
+      "tr": "Gizli ayarları ve anahtarları .env dosyasından okuyup programa ortam değişkeni olarak verir.",
+      "en": "Loads settings and secret keys from a .env file into the program's environment variables."
+    },
+    "drizzle-kit": {
+      "tr": "Drizzle şemasına göre veritabanı tablolarını oluşturan ve değişiklik dosyaları üreten araç.",
+      "en": "A tool that creates database tables from a Drizzle schema and generates change files."
+    },
+    "drizzle-orm": {
+      "tr": "Veritabanı tablolarını TypeScript ile tanımlayıp tür denetimli sorgular yazmayı sağlayan hafif araç.",
+      "en": "A lightweight tool for defining database tables in TypeScript and writing type-safe queries."
+    },
+    "electron": {
+      "tr": "Web teknolojileriyle Windows, macOS ve Linux için masaüstü uygulamaları yapmayı sağlar.",
+      "en": "Builds desktop apps for Windows, macOS and Linux using web technologies."
+    },
+    "esbuild": {
+      "tr": "JavaScript ve TypeScript kodunu çok hızlı biçimde birleştirip küçülten derleme aracı.",
+      "en": "A very fast build tool that bundles and shrinks JavaScript and TypeScript code."
+    },
+    "eslint": {
+      "tr": "JavaScript ve TypeScript kodundaki hataları ve kötü alışkanlıkları kod çalışmadan bulan denetim aracı.",
+      "en": "Finds mistakes and bad habits in JavaScript and TypeScript code before it runs."
+    },
+    "eslint-config-next": {
+      "tr": "Next.js projeleri için hazırlanmış ESLint kural ayarları.",
+      "en": "Ready-made ESLint rule settings for Next.js projects."
+    },
+    "eslint-config-prettier": {
+      "tr": "Prettier ile çakışan ESLint biçim kurallarını kapatır.",
+      "en": "Turns off ESLint formatting rules that would clash with Prettier."
+    },
+    "eslint-plugin-react-hooks": {
+      "tr": "React kancalarının (hooks) doğru kullanılıp kullanılmadığını denetleyen ESLint kuralları.",
+      "en": "ESLint rules that check React hooks are used correctly."
+    },
+    "expo": {
+      "tr": "React Native ile iOS ve Android uygulamaları geliştirmeyi ve yayımlamayı kolaylaştıran platform.",
+      "en": "A platform that makes building and publishing iOS and Android apps with React Native easier."
+    },
+    "express": {
+      "tr": "Node.js ile web sunucusu ve API kurmak için kullanılan sade çatı.",
+      "en": "A minimal framework for building web servers and APIs with Node.js."
+    },
+    "fastify": {
+      "tr": "Node.js ile hızlı ve düşük yükle çalışan web sunucuları kurmak için çatı.",
+      "en": "A framework for building fast, low-overhead web servers with Node.js."
+    },
+    "firebase": {
+      "tr": "Uygulamanın Firebase veritabanı, kullanıcı girişi ve dosya depolama hizmetlerini kullanmasını sağlar.",
+      "en": "Lets an app use Firebase's database, user sign-in and file storage services."
+    },
+    "firebase-admin": {
+      "tr": "Sunucudan Firebase hizmetlerini yönetici yetkisiyle kullanmak için resmi paket.",
+      "en": "Official package for using Firebase services with admin rights from a server."
+    },
+    "framer-motion": {
+      "tr": "React arayüzlerine akıcı geçişler ve animasyonlar eklemek için kütüphane.",
+      "en": "Adds smooth transitions and animations to React interfaces."
+    },
+    "graphql": {
+      "tr": "GraphQL için temel JavaScript paketi; veri şemasını tanımlar ve sorguları çalıştırır.",
+      "en": "The core JavaScript package for GraphQL that defines data schemas and runs queries."
+    },
+    "helmet": {
+      "tr": "Express sunucusunun yanıtlarına güvenliği artıran HTTP başlıklarını ekler.",
+      "en": "Adds security-related HTTP headers to an Express server's responses."
+    },
+    "hono": {
+      "tr": "Farklı sunucu ve bulut ortamlarında çalışan, küçük ve hızlı web sunucusu çatısı.",
+      "en": "A small, fast framework for web servers that runs on many server and cloud platforms."
+    },
+    "husky": {
+      "tr": "Git kaydı ya da gönderimi öncesinde otomatik denetim komutlarını çalıştırır.",
+      "en": "Runs automatic checks before Git commits or pushes."
+    },
+    "i18next": {
+      "tr": "Uygulama metinlerini birden çok dile çevirip seçilen dile göre gösteren çeviri altyapısı.",
+      "en": "A translation framework that shows the app's text in the chosen language."
+    },
+    "inquirer": {
+      "tr": "Komut satırında kullanıcıya soru sorup listeden seçim ya da yazılı yanıt alan etkileşimli istemler.",
+      "en": "Interactive command-line prompts that ask questions and collect answers from lists or text."
+    },
+    "ioredis": {
+      "tr": "Node.js programlarından Redis veri deposuna, küme kurulumları dahil, bağlanmak için istemci.",
+      "en": "A client for connecting Node.js programs to Redis, including clustered setups."
+    },
+    "jest": {
+      "tr": "JavaScript ve TypeScript kodunun beklendiği gibi çalıştığını otomatik testlerle denetleyen araç.",
+      "en": "Runs automated tests that check JavaScript and TypeScript code works as expected."
+    },
+    "joi": {
+      "tr": "Verinin beklenen biçimini ve kurallarını tanımlayıp gelen verinin bunlara uyup uymadığını denetler.",
+      "en": "Describes the expected shape of data and checks whether incoming data follows it."
+    },
+    "jose": {
+      "tr": "JWT gibi imzalı ve şifreli belirteçleri oluşturup doğrulamak için kütüphane.",
+      "en": "Creates and verifies signed and encrypted tokens such as JWTs."
+    },
+    "jotai": {
+      "tr": "React uygulamalarında paylaşılan durumu küçük, bağımsız parçalarla yönetmeyi sağlar.",
+      "en": "Manages shared state in React apps using small, independent pieces."
+    },
+    "js-yaml": {
+      "tr": "YAML biçimindeki ayar dosyalarını okuyup yazmak için kütüphane.",
+      "en": "Reads and writes YAML configuration files."
+    },
+    "jsdom": {
+      "tr": "Gerçek tarayıcı olmadan bir web sayfasını taklit eder; çoğunlukla testlerde kullanılır.",
+      "en": "Imitates a web page without a real browser, mostly for tests."
+    },
+    "jsonwebtoken": {
+      "tr": "Kullanıcı girişini kanıtlayan imzalı JWT belirteçlerini oluşturup doğrular.",
+      "en": "Creates and verifies signed JWT tokens that prove a user is signed in."
+    },
+    "knex": {
+      "tr": "SQL veritabanı sorgularını JavaScript ile adım adım kurmayı ve tablo değişikliklerini yönetmeyi sağlar.",
+      "en": "Builds SQL database queries step by step in JavaScript and manages table changes."
+    },
+    "koa": {
+      "tr": "Node.js ile web sunucusu kurmak için ara katmanlara dayanan sade ve küçük çatı.",
+      "en": "A small, minimal Node.js framework for web servers built around middleware."
+    },
+    "langchain": {
+      "tr": "Yapay zekâ modellerini belgeler, araçlar ve hafızayla birleştiren uygulamalar kurmak için çatı.",
+      "en": "A framework for building apps that combine AI models with documents, tools and memory."
+    },
+    "lint-staged": {
+      "tr": "Yalnızca kayda hazırlanan dosyalar üzerinde biçimlendirme ve denetim komutlarını çalıştırır.",
+      "en": "Runs formatters and checks only on the files staged for a Git commit."
+    },
+    "lodash": {
+      "tr": "Liste, nesne ve metin işlemleri için hazır yardımcı işlevler sunan kütüphane.",
+      "en": "A library of ready-made helper functions for lists, objects and text."
+    },
+    "lucide-react": {
+      "tr": "React arayüzlerinde kullanılan sade çizgili simge takımı.",
+      "en": "A set of simple line icons for React interfaces."
+    },
+    "luxon": {
+      "tr": "Tarih, saat ve saat dilimi işlemleri için kütüphane.",
+      "en": "A library for working with dates, times and time zones."
+    },
+    "marked": {
+      "tr": "Markdown biçimindeki metni web sayfasında gösterilecek HTML koduna çevirir.",
+      "en": "Converts Markdown text into HTML for display on web pages."
+    },
+    "mocha": {
+      "tr": "JavaScript testlerini düzenleyip çalıştıran esnek test aracı.",
+      "en": "A flexible tool for organizing and running JavaScript tests."
+    },
+    "moment": {
+      "tr": "Tarihleri okumak, hesaplamak ve farklı biçimlerde göstermek için kütüphane.",
+      "en": "A library for reading, calculating and displaying dates in different formats."
+    },
+    "mongodb": {
+      "tr": "Node.js programlarından MongoDB veritabanına bağlanmak için resmi sürücü.",
+      "en": "The official driver for connecting Node.js programs to a MongoDB database."
+    },
+    "mongoose": {
+      "tr": "MongoDB verisi için şema tanımlayıp kayıtları kolayca okuyup yazmayı sağlayan araç.",
+      "en": "Defines schemas for MongoDB data and makes reading and writing records easy."
+    },
+    "morgan": {
+      "tr": "Express sunucusuna gelen her isteği günlüğe satır satır yazar.",
+      "en": "Logs each request that reaches an Express server, line by line."
+    },
+    "msw": {
+      "tr": "Testlerde ve geliştirmede gerçek sunucu yerine sahte yanıtlar vererek ağ isteklerini taklit eder.",
+      "en": "Imitates network requests with fake API responses during tests and development."
+    },
+    "multer": {
+      "tr": "Express sunucusuna formla yüklenen dosyaları alıp kaydetmeyi sağlar.",
+      "en": "Receives and saves files uploaded through forms to an Express server."
+    },
+    "mysql2": {
+      "tr": "Node.js programlarından MySQL veritabanına bağlanmak için hızlı sürücü.",
+      "en": "A fast driver for connecting Node.js programs to a MySQL database."
+    },
+    "nanoid": {
+      "tr": "Bağlantılarda ve kayıtlarda kullanılabilecek kısa, benzersiz ve rastgele kimlikler üretir.",
+      "en": "Generates short, unique random IDs for links and records."
+    },
+    "next": {
+      "tr": "React ile sayfaları, yönlendirmeyi ve sunucu kodunu bir arada sunan web uygulaması çatısı.",
+      "en": "A React framework that brings pages, routing and server code together for web apps."
+    },
+    "next-auth": {
+      "tr": "Next.js uygulamalarına Google ya da GitHub gibi hesaplarla veya e-postayla giriş ekler.",
+      "en": "Adds sign-in with accounts such as Google or GitHub, or by email, to Next.js apps."
+    },
+    "next-themes": {
+      "tr": "Next.js uygulamalarında açık ve koyu tema arasında geçişi kolaylaştırır.",
+      "en": "Makes switching between light and dark themes easy in Next.js apps."
+    },
+    "node-fetch": {
+      "tr": "Tarayıcıdaki fetch işlevini Node.js programlarına getirerek web isteği göndermeyi sağlar.",
+      "en": "Brings the browser's fetch function to Node.js for sending web requests."
+    },
+    "nodemailer": {
+      "tr": "Node.js programlarından e-posta göndermek için kütüphane.",
+      "en": "Sends email from Node.js programs."
+    },
+    "nodemon": {
+      "tr": "Kod dosyaları değiştikçe Node.js programını otomatik olarak yeniden başlatır.",
+      "en": "Restarts a Node.js program automatically whenever code files change."
+    },
+    "nuxt": {
+      "tr": "Vue ile sayfaları, yönlendirmeyi ve sunucu kodunu bir arada sunan web uygulaması çatısı.",
+      "en": "A Vue framework that brings pages, routing and server code together for web apps."
+    },
+    "ollama": {
+      "tr": "Bilgisayarda çalışan Ollama yapay zekâ modellerine JavaScript ile bağlanmak için istemci.",
+      "en": "A JavaScript client for talking to AI models running locally in Ollama."
+    },
+    "openai": {
+      "tr": "OpenAI modellerini çağırmak için resmi JavaScript ve TypeScript istemcisi.",
+      "en": "OpenAI's official JavaScript and TypeScript client for calling its models."
+    },
+    "ora": {
+      "tr": "Komut satırında uzun süren işler sırasında dönen bir bekleme simgesi gösterir.",
+      "en": "Shows a spinning progress indicator in the command line during long tasks."
+    },
+    "passport": {
+      "tr": "Node.js sunucularına farklı giriş yöntemlerini eklentilerle ekleyen kimlik doğrulama aracı.",
+      "en": "An authentication tool that adds different sign-in methods to Node.js servers through plug-ins."
+    },
+    "pg": {
+      "tr": "Node.js programlarından PostgreSQL veritabanına bağlanmak için sürücü.",
+      "en": "A driver for connecting Node.js programs to a PostgreSQL database."
+    },
+    "pinia": {
+      "tr": "Vue uygulamalarında sayfalar arasında paylaşılan veriyi yönetmek için resmi durum deposu.",
+      "en": "The official store for managing shared data across pages in Vue apps."
+    },
+    "pino": {
+      "tr": "Sunucu programlarında düşük yükle, düzenli JSON günlük kayıtları yazan kütüphane.",
+      "en": "Writes structured JSON log records from server programs with little overhead."
+    },
+    "playwright": {
+      "tr": "Chromium, Firefox ve WebKit tarayıcılarını koddan yönetip otomatik işlemler yaptırır.",
+      "en": "Controls Chromium, Firefox and WebKit browsers from code to automate tasks."
+    },
+    "postcss": {
+      "tr": "CSS dosyalarını eklentilerle işleyen araç; örneğin tarayıcı ön ekleri eklemek için.",
+      "en": "Processes CSS files with plug-ins, for example to add browser prefixes."
+    },
+    "prettier": {
+      "tr": "Kodu her seferinde aynı düzende otomatik biçimlendirerek okunur ve tutarlı tutar.",
+      "en": "Formats code automatically in the same consistent layout every time."
+    },
+    "prisma": {
+      "tr": "Veritabanı şemasını yöneten, tablo değişikliklerini uygulayan ve istemciyi üreten Prisma aracı.",
+      "en": "Prisma's command-line tool for managing the database schema, applying changes and generating the client."
+    },
+    "puppeteer": {
+      "tr": "Chrome tarayıcısını koddan yönetir; ekran görüntüsü almak ya da sayfa adımlarını otomatikleştirmek için.",
+      "en": "Controls Chrome from code, for example to take screenshots or automate page steps."
+    },
+    "react": {
+      "tr": "Web arayüzlerini yeniden kullanılabilir bileşenlerle kurmak için kütüphane.",
+      "en": "A library for building web interfaces from reusable components."
+    },
+    "react-dom": {
+      "tr": "React bileşenlerini tarayıcıdaki web sayfasına yerleştirip ekranda gösterir.",
+      "en": "Puts React components onto the web page and shows them in the browser."
+    },
+    "react-hook-form": {
+      "tr": "React formlarına girilen bilgileri az kodla toplayıp doğrulamayı sağlar.",
+      "en": "Collects and validates form input in React with little code."
+    },
+    "react-icons": {
+      "tr": "Pek çok hazır simge takımını React bileşeni olarak tek pakette sunar.",
+      "en": "Bundles many icon sets as React components in one package."
+    },
+    "react-native": {
+      "tr": "React ile iOS ve Android için gerçek mobil uygulamalar yapmayı sağlayan çatı.",
+      "en": "A framework for building real iOS and Android apps with React."
+    },
+    "react-redux": {
+      "tr": "Redux deposundaki veriyi React bileşenlerine bağlayan resmi paket.",
+      "en": "The official package that connects a Redux store to React components."
+    },
+    "react-router": {
+      "tr": "React uygulamalarında adres çubuğuna göre hangi sayfanın gösterileceğini yönetir.",
+      "en": "Decides which page a React app shows based on the address in the browser."
+    },
+    "react-router-dom": {
+      "tr": "React Router sayfa yönlendirmesini web tarayıcısında kullanmak için paket.",
+      "en": "Brings React Router page routing to web browsers."
+    },
+    "recharts": {
+      "tr": "React bileşenleriyle çizgi, sütun ve pasta grafikleri çizen kütüphane.",
+      "en": "Draws line, bar and pie charts using React components."
+    },
+    "redis": {
+      "tr": "Node.js programlarından Redis veri deposuna bağlanmak için resmi istemci.",
+      "en": "The official client for connecting Node.js programs to a Redis data store."
+    },
+    "redux": {
+      "tr": "Uygulamanın paylaşılan verisini tek merkezde, öngörülebilir biçimde yöneten durum kütüphanesi.",
+      "en": "A state library that keeps an app's shared data in one central, predictable place."
+    },
+    "resend": {
+      "tr": "Resend hizmeti üzerinden e-posta göndermek için resmi istemci.",
+      "en": "Official client for sending email through Resend."
+    },
+    "rollup": {
+      "tr": "JavaScript modüllerini birleştirip kütüphane ve uygulama paketleri üreten derleme aracı.",
+      "en": "A build tool that combines JavaScript modules into packages for libraries and apps."
+    },
+    "rxjs": {
+      "tr": "Zamanla gelen olayları ve veri akışlarını birleştirip dönüştürmeyi sağlayan kütüphane.",
+      "en": "A library for combining and transforming events and data streams that arrive over time."
+    },
+    "sass": {
+      "tr": "Değişken ve iç içe kurallarla yazılan Sass stil dosyalarını tarayıcının anladığı CSS koduna çevirir.",
+      "en": "Turns Sass style files, written with variables and nesting, into plain CSS for browsers."
+    },
+    "sequelize": {
+      "tr": "PostgreSQL, MySQL ve SQLite gibi veritabanlarıyla tablolar yerine nesnelerle çalışmayı sağlar.",
+      "en": "Lets code work with databases such as PostgreSQL, MySQL and SQLite through objects instead of tables."
+    },
+    "sharp": {
+      "tr": "Görselleri hızlıca yeniden boyutlandırır, kırpar ve farklı biçimlere dönüştürür.",
+      "en": "Quickly resizes, crops and converts images between formats."
+    },
+    "socket.io": {
+      "tr": "Sunucu ile tarayıcı arasında anlık, iki yönlü iletişim kurar; sohbet ve canlı bildirimler için.",
+      "en": "Sets up instant two-way communication between server and browser, for chat and live updates."
+    },
+    "socket.io-client": {
+      "tr": "Tarayıcının ya da uygulamanın Socket.IO sunucusuyla anlık iletişim kurmasını sağlar.",
+      "en": "Lets a browser or app talk instantly with a Socket.IO server."
+    },
+    "sonner": {
+      "tr": "React arayüzlerinde üst üste dizilen kısa bildirim mesajları gösteren bileşen.",
+      "en": "A component that shows short, stacked notification messages in React interfaces."
+    },
+    "stripe": {
+      "tr": "Sunucudan Stripe ödeme, abonelik ve fatura işlemlerini yönetmek için resmi istemci.",
+      "en": "Official server-side client for handling Stripe payments, subscriptions and invoices."
+    },
+    "styled-components": {
+      "tr": "React bileşenlerinin stilini JavaScript içinde CSS yazarak bileşenle birlikte tutar.",
+      "en": "Keeps each React component's styles with it by writing CSS inside JavaScript."
+    },
+    "supertest": {
+      "tr": "Web sunucusuna testlerde gerçek istekler gönderip yanıtlarını denetlemeyi sağlar.",
+      "en": "Sends real requests to a web server during tests and checks the responses."
+    },
+    "svelte": {
+      "tr": "Arayüz bileşenlerini derleme sırasında sade JavaScript koduna çeviren arayüz çatısı.",
+      "en": "An interface framework that turns components into plain JavaScript at build time."
+    },
+    "swr": {
+      "tr": "React bileşenlerinde sunucudan veri çekip önbellekte tutan ve arka planda tazeleyen araç.",
+      "en": "A React tool that fetches server data, caches it and refreshes it in the background."
+    },
+    "tailwind-merge": {
+      "tr": "Çakışan Tailwind CSS sınıflarını ayıklayıp birleştirerek doğru görünümü korur.",
+      "en": "Merges Tailwind CSS classes and removes conflicting ones so the right style wins."
+    },
+    "tailwindcss": {
+      "tr": "Hazır küçük CSS sınıflarını doğrudan sayfa koduna yazarak tasarım yapmayı sağlayan stil çatısı.",
+      "en": "A styling framework where you design by adding small ready-made CSS classes right in the markup."
+    },
+    "three": {
+      "tr": "Web tarayıcısında üç boyutlu sahne, model ve animasyon göstermek için kütüphane.",
+      "en": "A library for showing three-dimensional scenes, models and animations in the web browser."
+    },
+    "ts-jest": {
+      "tr": "Jest testlerinin TypeScript dosyalarını doğrudan çalıştırabilmesini sağlar.",
+      "en": "Lets Jest run tests written in TypeScript directly."
+    },
+    "ts-node": {
+      "tr": "TypeScript dosyalarını önceden derlemeden Node.js ile doğrudan çalıştırır.",
+      "en": "Runs TypeScript files directly in Node.js without compiling them first."
+    },
+    "tsup": {
+      "tr": "TypeScript kütüphanelerini az ayarla yayımlanmaya hazır paketlere dönüştüren derleme aracı.",
+      "en": "A build tool that turns TypeScript libraries into ready-to-publish packages with little setup."
+    },
+    "tsx": {
+      "tr": "TypeScript dosyalarını Node.js ile hızlıca ve ayar gerektirmeden çalıştırır.",
+      "en": "Runs TypeScript files in Node.js quickly, with no setup needed."
+    },
+    "turbo": {
+      "tr": "Birden çok paketten oluşan projelerde derleme ve test komutlarını önbellekle hızlandırır.",
+      "en": "Speeds up builds and tests in multi-package projects by caching results."
+    },
+    "typeorm": {
+      "tr": "Veritabanı tablolarını TypeScript sınıflarıyla tanımlayıp kayıtlarla nesne gibi çalışmayı sağlar.",
+      "en": "Defines database tables as TypeScript classes so records can be handled as objects."
+    },
+    "typescript": {
+      "tr": "JavaScript koduna tür bilgisi ekleyerek hataları kod çalışmadan önce yakalayan dil ve derleyici.",
+      "en": "A language and compiler that adds types to JavaScript so mistakes are caught before the code runs."
+    },
+    "typescript-eslint": {
+      "tr": "ESLint aracının TypeScript kodunu okuyup TypeScript kurallarıyla denetlemesini tek pakette sağlar.",
+      "en": "Lets ESLint read and check TypeScript code with TypeScript-specific rules, in one package."
+    },
+    "uuid": {
+      "tr": "Kayıtlar ve nesneler için evrensel olarak benzersiz kimlikler (UUID) üretir.",
+      "en": "Generates universally unique IDs (UUIDs) for records and objects."
+    },
+    "vite": {
+      "tr": "Geliştirme sırasında sayfayı anında yenileyen ve yayın için kodu paketleyen hızlı derleme aracı.",
+      "en": "A fast build tool that refreshes the page instantly during development and bundles code for release."
+    },
+    "vitest": {
+      "tr": "Vite ile birlikte çalışan, JavaScript ve TypeScript kodunu hızlıca test eden araç.",
+      "en": "A fast testing tool for JavaScript and TypeScript that works with Vite."
+    },
+    "vue": {
+      "tr": "Web arayüzlerini bileşenlerle ve kolay okunan şablonlarla kurmak için çatı.",
+      "en": "A framework for building web interfaces with components and easy-to-read templates."
+    },
+    "webpack": {
+      "tr": "Kod, stil ve görsel dosyalarını tarayıcıya gönderilecek paketlere dönüştüren derleme aracı.",
+      "en": "A build tool that bundles code, styles and images into files the browser can load."
+    },
+    "winston": {
+      "tr": "Günlük kayıtlarını dosyaya, konsola ya da başka hedeflere düzenli biçimde yazan kütüphane.",
+      "en": "Writes log records to files, the console or other destinations in an organized way."
+    },
+    "ws": {
+      "tr": "Node.js programlarında WebSocket ile anlık, iki yönlü bağlantı kurmayı sağlar.",
+      "en": "Lets Node.js programs open instant two-way WebSocket connections."
+    },
+    "yargs": {
+      "tr": "Komut satırı programlarına verilen seçenekleri okuyup yardım metni üreten araç.",
+      "en": "Reads the options given to command-line programs and builds help text."
+    },
+    "yup": {
+      "tr": "Form ve veri alanları için kurallar tanımlayıp girilen değerleri bu kurallara göre denetler.",
+      "en": "Defines rules for form and data fields and checks values against them."
+    },
+    "zod": {
+      "tr": "Verinin beklenen biçimini TypeScript ile tanımlayıp gelen veriyi bu tanıma göre doğrular.",
+      "en": "Describes the expected shape of data in TypeScript and validates incoming data against it."
+    },
+    "zustand": {
+      "tr": "React uygulamalarında paylaşılan veriyi az kodla yöneten küçük durum deposu.",
+      "en": "A small store for managing shared data in React apps with little code."
+    }
+  },
+  "pypi": {
+    "aiohttp": {
+      "tr": "Python ile aynı anda çok sayıda web isteği göndermeyi ve web sunucusu kurmayı sağlayan kütüphane.",
+      "en": "A Python library for sending many web requests at once and for building web servers."
+    },
+    "alembic": {
+      "tr": "SQLAlchemy kullanan projelerde veritabanı tablo değişikliklerini sırayla kaydedip uygular.",
+      "en": "Records and applies database table changes step by step in projects that use SQLAlchemy."
+    },
+    "anthropic": {
+      "tr": "Anthropic Claude modellerini çağırmak için resmi Python istemcisi.",
+      "en": "Anthropic's official Python client for calling Claude models."
+    },
+    "apscheduler": {
+      "tr": "Python programında görevleri belirli saatlerde ya da düzenli aralıklarla otomatik çalıştırır.",
+      "en": "Runs tasks automatically at set times or regular intervals in a Python program."
+    },
+    "asyncpg": {
+      "tr": "PostgreSQL veritabanına Python ile bağlanan, birçok sorguyu aynı anda yürütebilen hızlı sürücü.",
+      "en": "A fast Python driver for PostgreSQL that can handle many queries at the same time."
+    },
+    "attrs": {
+      "tr": "Python sınıflarını alanları ve karşılaştırmalarıyla birlikte az kodla tanımlamayı sağlar.",
+      "en": "Lets you define Python classes with fields and comparisons using very little code."
+    },
+    "bcrypt": {
+      "tr": "Python programlarında kullanıcı şifrelerini geri çevrilemeyen bir biçimde güvenle saklamaya yarar.",
+      "en": "Stores user passwords in Python programs in a form that cannot be reversed."
+    },
+    "beautifulsoup4": {
+      "tr": "HTML ve XML sayfalarının içinden başlık, bağlantı ve metin gibi bilgileri ayıklamayı sağlar.",
+      "en": "Pulls information such as titles, links and text out of HTML and XML pages."
+    },
+    "black": {
+      "tr": "Python kodunu tek ve sabit bir düzene göre otomatik biçimlendiren araç.",
+      "en": "Automatically formats Python code in one fixed, consistent style."
+    },
+    "boto3": {
+      "tr": "Amazon Web Services hizmetlerini Python ile kullanmak için resmi AWS istemcisi.",
+      "en": "The official AWS client for using Amazon Web Services from Python."
+    },
+    "celery": {
+      "tr": "Uzun süren işleri bir kuyruğa alıp arka planda ayrı çalışan süreçlerle yürüten görev sistemi.",
+      "en": "A task system that queues long-running jobs and runs them in the background on separate workers."
+    },
+    "chromadb": {
+      "tr": "Yapay zekâ uygulamalarında metinleri anlam benzerliğine göre aramak için kullanılan veritabanı.",
+      "en": "A database for AI apps that finds text by similarity of meaning."
+    },
+    "click": {
+      "tr": "Python ile komutları, seçenekleri ve yardım metni olan komut satırı araçları yazmayı sağlar.",
+      "en": "Helps write Python command-line tools with commands, options and help text."
+    },
+    "colorama": {
+      "tr": "Komut satırındaki renkli yazıların Windows üzerinde de doğru görünmesini sağlar.",
+      "en": "Makes colored command-line text display correctly on Windows too."
+    },
+    "coverage": {
+      "tr": "Testler çalışırken kodun hangi satırlarının denendiğini ölçüp rapor eder.",
+      "en": "Measures which lines of code the tests actually run and reports it."
+    },
+    "cryptography": {
+      "tr": "Python programlarında veriyi şifrelemek, imzalamak ve sertifikalarla çalışmak için kütüphane.",
+      "en": "A Python library for encrypting and signing data and working with certificates."
+    },
+    "datasets": {
+      "tr": "Hugging Face veri setlerini indirip yapay zekâ eğitimine hazır hale getiren kütüphane.",
+      "en": "Downloads Hugging Face datasets and prepares them for training AI models."
+    },
+    "django": {
+      "tr": "Veritabanı katmanı, yönetim paneli ve kullanıcı girişi gibi parçaları hazır sunan Python web çatısı.",
+      "en": "A Python web framework with a database layer, admin panel and user sign-in built in."
+    },
+    "django-cors-headers": {
+      "tr": "Django sunucusunun başka adreslerdeki sayfalardan gelen isteklere izin verip vermeyeceğini ayarlar.",
+      "en": "Controls whether a Django server accepts requests from web pages on other domains."
+    },
+    "django-environ": {
+      "tr": "Django ayarlarını ortam değişkenlerinden ve .env dosyasından okumayı kolaylaştırır.",
+      "en": "Makes it easy to read Django settings from environment variables and .env files."
+    },
+    "djangorestframework": {
+      "tr": "Django projelerinde veri sunan web API uçları kurmak için araç takımı.",
+      "en": "A toolkit for building web APIs that serve data from Django projects."
+    },
+    "docker": {
+      "tr": "Docker kapsayıcılarını ve imajlarını Python kodundan yönetmek için resmi istemci.",
+      "en": "The official client for managing Docker containers and images from Python code."
+    },
+    "email-validator": {
+      "tr": "Bir e-posta adresinin doğru yazılıp yazılmadığını ve alan adının geçerli görünüp görünmediğini denetler.",
+      "en": "Checks whether an email address is written correctly and its domain looks valid."
+    },
+    "faiss-cpu": {
+      "tr": "Yapay zekâ verileri arasında birbirine benzeyenleri hızlıca bulan arama kütüphanesi; ekran kartı gerektirmez.",
+      "en": "A library that quickly finds similar items in large sets of AI data, running without a graphics card."
+    },
+    "faker": {
+      "tr": "Testler ve deneme verisi için sahte ad, adres ve e-posta gibi gerçekçi bilgiler üretir.",
+      "en": "Generates realistic fake names, addresses, emails and more for tests and sample data."
+    },
+    "fastapi": {
+      "tr": "Python ile hızlı web API sunucuları kurmak için çatı; API belgesini kendiliğinden üretir.",
+      "en": "A Python framework for building fast web APIs that writes its own API documentation."
+    },
+    "firebase-admin": {
+      "tr": "Python sunucusundan Firebase hizmetlerini yönetici yetkisiyle kullanmak için resmi paket.",
+      "en": "Official package for using Firebase services with admin rights from a Python server."
+    },
+    "flake8": {
+      "tr": "Python kodundaki hataları ve stil kuralına uymayan yazımları bulan denetim aracı.",
+      "en": "Finds mistakes and style rule breaks in Python code."
+    },
+    "flask": {
+      "tr": "Python ile web sunucusu ve küçük web uygulamaları kurmak için sade çatı.",
+      "en": "A minimal Python framework for building web servers and small web apps."
+    },
+    "flask-cors": {
+      "tr": "Flask sunucusunun başka adreslerdeki sayfalardan gelen isteklere izin verip vermeyeceğini ayarlar.",
+      "en": "Controls whether a Flask server accepts requests from web pages on other domains."
+    },
+    "flask-sqlalchemy": {
+      "tr": "Flask uygulamalarında SQLAlchemy ile veritabanı kullanmayı kolaylaştıran eklenti.",
+      "en": "An add-on that makes using a database through SQLAlchemy easy in Flask apps."
+    },
+    "google-cloud-storage": {
+      "tr": "Google Cloud Storage üzerinde dosya saklayıp okumak için resmi Python istemcisi.",
+      "en": "Official Python client for storing and reading files in Google Cloud Storage."
+    },
+    "google-genai": {
+      "tr": "Google Gemini modellerini çağırmak için resmi Python istemcisi.",
+      "en": "Google's official Python client for calling Gemini models."
+    },
+    "google-generativeai": {
+      "tr": "Gemini modellerine metin ve görsel gönderip yanıt almak için Google tarafından sunulan Python istemcisi.",
+      "en": "Google's Python client for sending text and images to Gemini models and getting answers."
+    },
+    "gradio": {
+      "tr": "Yapay zekâ modelleri ve Python işlevleri için birkaç satır kodla deneme amaçlı web arayüzü kurar.",
+      "en": "Builds a simple web interface for AI models and Python functions with a few lines of code."
+    },
+    "grpcio": {
+      "tr": "Servislerin birbirini gRPC yöntemiyle hızlıca çağırmasını sağlayan Python kütüphanesi.",
+      "en": "A Python library that lets services call each other quickly using gRPC."
+    },
+    "gunicorn": {
+      "tr": "Python web uygulamalarını sunucuda birden çok işlemle çalıştırarak yayına alan web sunucusu.",
+      "en": "A web server that runs Python web apps in production using several worker processes."
+    },
+    "httpx": {
+      "tr": "Python ile web servislerine istek gönderen istemci; aynı anda birçok isteği yürütebilir.",
+      "en": "A Python client for sending web requests that can also run many requests at the same time."
+    },
+    "huggingface-hub": {
+      "tr": "Hugging Face üzerindeki modelleri ve dosyaları indirmek ve yüklemek için resmi istemci.",
+      "en": "Official client for downloading and uploading models and files on Hugging Face."
+    },
+    "hypothesis": {
+      "tr": "Kodu çok sayıda otomatik üretilmiş girdiyle deneyerek gözden kaçan hataları bulan test aracı.",
+      "en": "A testing tool that tries code with many automatically generated inputs to find hidden bugs."
+    },
+    "ipython": {
+      "tr": "Python kodunu satır satır deneyip sonucu hemen görmeyi sağlayan, otomatik tamamlamalı etkileşimli kabuk.",
+      "en": "An interactive shell with autocompletion for trying Python code line by line and seeing results at once."
+    },
+    "isort": {
+      "tr": "Python dosyalarının başındaki içe aktarma satırlarını otomatik olarak sıraya dizer.",
+      "en": "Automatically sorts the import lines at the top of Python files."
+    },
+    "jinja2": {
+      "tr": "Şablonlara veri yerleştirerek HTML sayfaları ve başka metinler üreten şablon motoru.",
+      "en": "A template engine that fills templates with data to produce HTML pages and other text."
+    },
+    "jsonschema": {
+      "tr": "JSON verisinin önceden tanımlanmış bir şemaya uyup uymadığını Python ile denetler.",
+      "en": "Checks in Python whether JSON data matches a predefined schema."
+    },
+    "jupyter": {
+      "tr": "Kod, grafik ve açıklamaları aynı belgede birleştiren not defteri ortamını kurar.",
+      "en": "Installs the notebook environment that combines code, charts and notes in one document."
+    },
+    "keras": {
+      "tr": "Yapay sinir ağlarını sade bir arayüzle kurup eğitmeyi sağlayan derin öğrenme kütüphanesi.",
+      "en": "A deep learning library for building and training neural networks through a simple interface."
+    },
+    "langchain": {
+      "tr": "Yapay zekâ modellerini belgeler, araçlar ve hafızayla birleştiren uygulamalar kurmak için Python çatısı.",
+      "en": "A Python framework for building apps that combine AI models with documents, tools and memory."
+    },
+    "langchain-community": {
+      "tr": "LangChain için topluluk tarafından yazılan çok sayıda model, veri kaynağı ve araç bağlantısı.",
+      "en": "Community-made connections to many models, data sources and tools for LangChain."
+    },
+    "langchain-core": {
+      "tr": "LangChain paketlerinin ortak temeli; yapay zekâ model çağrılarını adım adım birbirine bağlamaya yarar.",
+      "en": "The shared foundation of LangChain packages for chaining AI model calls step by step."
+    },
+    "langchain-openai": {
+      "tr": "LangChain ile OpenAI modellerini kullanmayı sağlayan bağlantı paketi.",
+      "en": "Connects LangChain to OpenAI's models."
+    },
+    "langgraph": {
+      "tr": "Yapay zekâ ajanlarının çok adımlı ve dallanan iş akışlarını kurmak için çatı.",
+      "en": "A framework for building AI agents whose work follows multi-step, branching flows."
+    },
+    "litellm": {
+      "tr": "Pek çok yapay zekâ sağlayıcısının modellerini tek ve ortak bir biçimde çağırmayı sağlayan Python aracı.",
+      "en": "A Python tool that calls models from many AI providers in one shared format."
+    },
+    "llama-index": {
+      "tr": "Kendi belgelerinizi yapay zekâ modellerine bağlayıp onlar hakkında soru sormayı sağlayan çatı.",
+      "en": "A framework that connects your own documents to AI models so you can ask questions about them."
+    },
+    "loguru": {
+      "tr": "Python programlarında ayar gerektirmeden okunaklı ve renkli günlük kayıtları yazar.",
+      "en": "Writes readable, colored log records in Python programs with no setup."
+    },
+    "lxml": {
+      "tr": "XML ve HTML belgelerini hızlıca okuyup işlemek için Python kütüphanesi.",
+      "en": "A Python library for reading and processing XML and HTML documents quickly."
+    },
+    "marshmallow": {
+      "tr": "Python nesnelerini JSON gibi düz veriye çevirir ve gelen veriyi kurallara göre doğrular.",
+      "en": "Converts Python objects to plain data such as JSON and validates incoming data."
+    },
+    "matplotlib": {
+      "tr": "Python ile çizgi, sütun ve dağılım gibi grafikler çizip görsel olarak kaydetmeyi sağlar.",
+      "en": "Draws line, bar, scatter and other charts in Python and saves them as images."
+    },
+    "mcp": {
+      "tr": "Yapay zekâ uygulamalarına araç ve veri sunan MCP sunucuları ile istemcileri yazmak için resmi Python paketi.",
+      "en": "Official Python kit for building MCP servers and clients that give AI apps tools and data."
+    },
+    "motor": {
+      "tr": "MongoDB veritabanı için Python sürücüsü; aynı anda birçok sorguyu yürütebilir.",
+      "en": "A Python driver for MongoDB that can handle many queries at the same time."
+    },
+    "mypy": {
+      "tr": "Python kodundaki tür bilgilerini denetleyerek hataları kod çalışmadan önce bulur.",
+      "en": "Checks the type hints in Python code to find mistakes before the code runs."
+    },
+    "networkx": {
+      "tr": "Düğüm ve bağlantılardan oluşan ağları kurup incelemek için Python kütüphanesi.",
+      "en": "A Python library for creating and studying networks made of nodes and links."
+    },
+    "numpy": {
+      "tr": "Python ile büyük sayı tablolarında hızlı matematik hesapları yapmayı sağlayan temel kütüphane.",
+      "en": "The core Python library for fast math on large tables of numbers."
+    },
+    "ollama": {
+      "tr": "Bilgisayarda çalışan Ollama yapay zekâ modellerine Python ile bağlanmak için istemci.",
+      "en": "A Python client for talking to AI models running locally in Ollama."
+    },
+    "openai": {
+      "tr": "OpenAI modellerini çağırmak için resmi Python istemcisi.",
+      "en": "OpenAI's official Python client for calling its models."
+    },
+    "opencv-python": {
+      "tr": "Görüntü ve videoları işlemek, içlerindeki nesneleri ve yüzleri algılamak için kütüphane.",
+      "en": "A library for processing images and video and detecting objects and faces in them."
+    },
+    "openpyxl": {
+      "tr": "Excel dosyalarını Python ile okuyup yazmayı ve düzenlemeyi sağlar.",
+      "en": "Reads, writes and edits Excel files with Python."
+    },
+    "orjson": {
+      "tr": "Python verisini JSON biçimine, JSON verisini de Python verisine çok hızlı çeviren kütüphane.",
+      "en": "Converts Python data to JSON and back very quickly."
+    },
+    "pandas": {
+      "tr": "Python ile tablo biçimindeki verileri okumak, temizlemek, süzmek ve özetlemek için kütüphane.",
+      "en": "A Python library for reading, cleaning, filtering and summarizing table-shaped data."
+    },
+    "paramiko": {
+      "tr": "Python ile SSH üzerinden uzak sunuculara bağlanıp komut çalıştırmayı ve dosya aktarmayı sağlar.",
+      "en": "Connects to remote servers over SSH from Python to run commands and transfer files."
+    },
+    "passlib": {
+      "tr": "Şifreleri güvenli biçimde saklamak ve doğrulamak için birçok yöntemi bir arada sunan kütüphane.",
+      "en": "A library that offers many methods for storing and checking passwords safely."
+    },
+    "pillow": {
+      "tr": "Python ile görselleri açmak, boyutlandırmak, kırpmak ve farklı biçimlerde kaydetmek için kütüphane.",
+      "en": "A Python library for opening, resizing, cropping and saving images in different formats."
+    },
+    "playwright": {
+      "tr": "Python kodundan Chromium, Firefox ve WebKit tarayıcılarını yönetip test ve otomasyon yaptırır.",
+      "en": "Controls Chromium, Firefox and WebKit browsers from Python for testing and automation."
+    },
+    "plotly": {
+      "tr": "Yakınlaştırılabilen ve üzerine gelince bilgi gösteren etkileşimli grafikler çizen kütüphane.",
+      "en": "Draws interactive charts that you can zoom into and hover over for details."
+    },
+    "polars": {
+      "tr": "Büyük tablo verilerini çok hızlı işlemek için tasarlanmış veri analizi kütüphanesi.",
+      "en": "A data analysis library designed to process large tables very quickly."
+    },
+    "pre-commit": {
+      "tr": "Git kaydı öncesinde biçimlendirme ve denetim araçlarını otomatik olarak çalıştırır.",
+      "en": "Runs formatting and checking tools automatically before each Git commit."
+    },
+    "protobuf": {
+      "tr": "Verileri Protocol Buffers biçiminde az yer kaplayacak şekilde paketleyip açmak için kütüphane.",
+      "en": "Packs and unpacks data in the compact Protocol Buffers format."
+    },
+    "psutil": {
+      "tr": "Bilgisayarın işlemci, bellek, disk ve çalışan süreç bilgilerini okumayı sağlar.",
+      "en": "Reads information about the computer's processor, memory, disks and running processes."
+    },
+    "psycopg2": {
+      "tr": "Python programlarından PostgreSQL veritabanına bağlanmak için sürücü.",
+      "en": "A driver for connecting Python programs to a PostgreSQL database."
+    },
+    "psycopg2-binary": {
+      "tr": "PostgreSQL için Python sürücüsünün derleme gerektirmeden kurulan hazır paketi.",
+      "en": "A pre-built package of the PostgreSQL driver for Python that installs without compiling."
+    },
+    "pyarrow": {
+      "tr": "Büyük veriyi Apache Arrow biçiminde bellekte verimli tutar ve Parquet dosyalarını okuyup yazar.",
+      "en": "Keeps large data in memory efficiently in the Apache Arrow format and reads and writes Parquet files."
+    },
+    "pydantic": {
+      "tr": "Python verisinin beklenen biçime uyup uymadığını tür bilgisine bakarak denetleyen ve dönüştüren kütüphane.",
+      "en": "Checks and converts Python data against the expected shape using type hints."
+    },
+    "pydantic-settings": {
+      "tr": "Uygulama ayarlarını ortam değişkenlerinden ve .env dosyasından okuyup Pydantic ile denetler.",
+      "en": "Loads app settings from environment variables and .env files and checks them with Pydantic."
+    },
+    "pyinstaller": {
+      "tr": "Python programını, Python kurulu olmayan bilgisayarlarda da çalışan bağımsız bir uygulamaya dönüştürür.",
+      "en": "Turns a Python program into a standalone app that runs on computers without Python."
+    },
+    "pyjwt": {
+      "tr": "Kullanıcı girişini kanıtlayan imzalı JWT belirteçlerini Python ile oluşturup doğrular.",
+      "en": "Creates and verifies signed JWT tokens in Python to prove a user is signed in."
+    },
+    "pylint": {
+      "tr": "Python kodundaki hataları, kötü alışkanlıkları ve stil sorunlarını bulan denetim aracı.",
+      "en": "A checker that finds bugs, bad habits and style issues in Python code."
+    },
+    "pymongo": {
+      "tr": "Python programlarından MongoDB veritabanına bağlanmak için resmi sürücü.",
+      "en": "The official driver for connecting Python programs to a MongoDB database."
+    },
+    "pymysql": {
+      "tr": "Python programlarından MySQL veritabanına bağlanmak için yalnızca Python ile yazılmış sürücü.",
+      "en": "A driver written purely in Python for connecting to a MySQL database."
+    },
+    "pypdf": {
+      "tr": "PDF dosyalarını Python ile okumak, birleştirmek, bölmek ve içindeki metni çıkarmak için kütüphane.",
+      "en": "A Python library for reading, merging and splitting PDF files and pulling out their text."
+    },
+    "pytest": {
+      "tr": "Python kodunun beklendiği gibi çalıştığını sade yazılan testlerle denetleyen test aracı.",
+      "en": "A testing tool that checks Python code works as expected using simple tests."
+    },
+    "pytest-asyncio": {
+      "tr": "Pytest aracının async ile yazılmış Python kodunu da test edebilmesini sağlayan eklenti.",
+      "en": "A pytest add-on for testing Python code written with async."
+    },
+    "pytest-cov": {
+      "tr": "Pytest testleri çalışırken kodun ne kadarının denendiğini ölçüp rapor eden eklenti.",
+      "en": "A pytest add-on that measures and reports how much of the code the tests cover."
+    },
+    "pytest-mock": {
+      "tr": "Pytest testlerinde gerçek parçaların yerine sahtelerini koymayı kolaylaştıran eklenti.",
+      "en": "A pytest add-on that makes it easy to swap real parts for fakes during tests."
+    },
+    "python-dateutil": {
+      "tr": "Farklı biçimlerde yazılmış tarihleri okumayı ve ay, yıl gibi tarih hesaplarını Python ile kolaylaştırır.",
+      "en": "Makes reading dates in many formats and doing month and year math easy in Python."
+    },
+    "python-docx": {
+      "tr": "Word belgelerini Python ile oluşturup düzenlemeyi sağlar.",
+      "en": "Creates and edits Word documents with Python."
+    },
+    "python-dotenv": {
+      "tr": "Gizli ayarları ve anahtarları .env dosyasından okuyup Python programına ortam değişkeni olarak verir.",
+      "en": "Loads settings and secret keys from a .env file into a Python program's environment variables."
+    },
+    "python-jose": {
+      "tr": "JWT gibi imzalı ve şifreli belirteçleri Python ile oluşturup doğrulamak için kütüphane.",
+      "en": "A Python library for creating and verifying signed and encrypted tokens such as JWTs."
+    },
+    "python-multipart": {
+      "tr": "Formlarla gönderilen veriyi ve yüklenen dosyaları okur; FastAPI formları bu pakete dayanır.",
+      "en": "Reads form data and uploaded files sent to Python web servers; FastAPI forms rely on it."
+    },
+    "pytz": {
+      "tr": "Python programlarında dünya saat dilimleriyle doğru tarih ve saat hesabı yapmayı sağlar.",
+      "en": "Gives Python programs the world's time zones for correct date and time math."
+    },
+    "pyyaml": {
+      "tr": "YAML biçimindeki ayar dosyalarını Python ile okuyup yazmak için kütüphane.",
+      "en": "Reads and writes YAML configuration files in Python."
+    },
+    "redis": {
+      "tr": "Python programlarından Redis veri deposuna bağlanmak için resmi istemci.",
+      "en": "The official client for connecting Python programs to a Redis data store."
+    },
+    "requests": {
+      "tr": "Python ile web sitelerine ve servislere kolayca istek gönderip yanıt almayı sağlar.",
+      "en": "Makes it easy to send requests to websites and web services from Python and read the replies."
+    },
+    "rich": {
+      "tr": "Komut satırında renkli yazı, tablo, ilerleme çubuğu ve düzenli hata çıktısı gösterir.",
+      "en": "Shows colored text, tables, progress bars and tidy error output in the command line."
+    },
+    "ruamel-yaml": {
+      "tr": "YAML dosyalarını yorumları ve sırayı koruyarak okuyup yazan Python kütüphanesi.",
+      "en": "A Python library that reads and writes YAML files while keeping comments and order."
+    },
+    "ruff": {
+      "tr": "Python kodunu çok hızlı denetleyen ve biçimlendiren, Rust ile yazılmış araç.",
+      "en": "A very fast tool written in Rust that checks and formats Python code."
+    },
+    "scikit-learn": {
+      "tr": "Sınıflandırma, tahmin ve kümeleme gibi makine öğrenmesi yöntemlerini hazır sunan Python kütüphanesi.",
+      "en": "A Python library with ready-made machine learning methods for classification, prediction and clustering."
+    },
+    "scipy": {
+      "tr": "İstatistik, optimizasyon ve sinyal işleme gibi bilimsel hesaplar için Python kütüphanesi.",
+      "en": "A Python library for scientific math such as statistics, optimization and signal processing."
+    },
+    "scrapy": {
+      "tr": "Web sitelerini sayfa sayfa gezip içinden düzenli veri toplamak için çatı.",
+      "en": "A framework for crawling websites page by page and collecting structured data."
+    },
+    "seaborn": {
+      "tr": "Matplotlib üzerine kurulu, istatistik grafiklerini az kodla çizen kütüphane.",
+      "en": "A library built on Matplotlib for drawing statistical charts with little code."
+    },
+    "selenium": {
+      "tr": "Gerçek web tarayıcılarını koddan yönetip tıklama ve yazma gibi adımları otomatikleştirir.",
+      "en": "Controls real web browsers from code to automate steps such as clicking and typing."
+    },
+    "sentence-transformers": {
+      "tr": "Cümleleri anlamlarını yansıtan sayı dizilerine çevirerek anlamca benzer metinleri bulmayı sağlar.",
+      "en": "Turns sentences into number lists that capture their meaning, so similar texts can be found."
+    },
+    "sentry-sdk": {
+      "tr": "Python uygulamasındaki hataları ve yavaşlıkları yakalayıp Sentry hizmetine bildiren resmi istemci.",
+      "en": "The official client that catches errors and slowdowns in Python apps and reports them to Sentry."
+    },
+    "setuptools": {
+      "tr": "Python paketlerini derleyip kurulabilir ve yayımlanabilir hale getiren araç.",
+      "en": "A tool that builds Python packages so they can be installed and published."
+    },
+    "sqlalchemy": {
+      "tr": "Python programlarında veritabanıyla SQL sorguları ya da nesneler üzerinden çalışmayı sağlayan araç takımı.",
+      "en": "A toolkit for working with databases in Python through SQL queries or objects."
+    },
+    "sqlmodel": {
+      "tr": "Veritabanı tablolarını ve veri doğrulamasını tek bir Python sınıfıyla tanımlamayı sağlar.",
+      "en": "Defines database tables and data validation with a single Python class."
+    },
+    "starlette": {
+      "tr": "Python ile hızlı web sunucuları kurmak için hafif araç takımı; FastAPI bunun üzerine kuruludur.",
+      "en": "A lightweight toolkit for building fast Python web servers; FastAPI is built on it."
+    },
+    "statsmodels": {
+      "tr": "Regresyon ve zaman serisi gibi istatistiksel modelleri kurup sonuçlarını raporlamak için kütüphane.",
+      "en": "A library for building statistical models such as regressions and time series and reporting results."
+    },
+    "streamlit": {
+      "tr": "Python kodundan veri panoları ve küçük web uygulamaları oluşturmayı sağlar.",
+      "en": "Builds data dashboards and small web apps straight from Python code."
+    },
+    "stripe": {
+      "tr": "Python sunucusundan Stripe ödeme, abonelik ve fatura işlemlerini yönetmek için resmi istemci.",
+      "en": "Official Python client for handling Stripe payments, subscriptions and invoices."
+    },
+    "supabase": {
+      "tr": "Supabase veritabanı, kullanıcı girişi ve dosya depolama hizmetlerini Python ile kullanmak için istemci.",
+      "en": "A Python client for Supabase's database, user sign-in and file storage services."
+    },
+    "sympy": {
+      "tr": "Denklemleri çözmek ve formülleri sembolik olarak sadeleştirmek için Python matematik kütüphanesi.",
+      "en": "A Python math library for solving equations and simplifying formulas symbolically."
+    },
+    "tenacity": {
+      "tr": "Başarısız olan işlemleri belirlenen kurallara göre otomatik olarak yeniden dener.",
+      "en": "Automatically retries failed operations according to rules you set."
+    },
+    "tensorflow": {
+      "tr": "Yapay zekâ ve derin öğrenme modellerini kurmak, eğitmek ve çalıştırmak için kütüphane.",
+      "en": "A library for building, training and running AI and deep learning models."
+    },
+    "tiktoken": {
+      "tr": "Bir metnin OpenAI modelleri için kaç parçaya (token) bölüneceğini hızlıca hesaplar.",
+      "en": "Quickly counts how many tokens a text splits into for OpenAI models."
+    },
+    "torch": {
+      "tr": "PyTorch kütüphanesi; yapay zekâ ve derin öğrenme modellerini kurup eğitmeye yarar.",
+      "en": "PyTorch, a library for building and training AI and deep learning models."
+    },
+    "tqdm": {
+      "tr": "Uzun süren döngüler ve işlemler için komut satırında ilerleme çubuğu gösterir.",
+      "en": "Shows a progress bar in the command line for long loops and tasks."
+    },
+    "transformers": {
+      "tr": "Hazır eğitilmiş dil, görüntü ve ses modellerini indirip kullanmayı sağlayan Hugging Face kütüphanesi.",
+      "en": "Hugging Face's library for downloading and using pretrained language, image and audio models."
+    },
+    "twilio": {
+      "tr": "Twilio üzerinden SMS göndermek, telefon araması yapmak ve mesajlaşmak için resmi Python istemcisi.",
+      "en": "Official Python client for sending SMS, making phone calls and messaging through Twilio."
+    },
+    "typer": {
+      "tr": "Python tür bilgilerinden yararlanarak az kodla komut satırı araçları yazmayı sağlar.",
+      "en": "Lets you write command-line tools with little code by using Python type hints."
+    },
+    "types-requests": {
+      "tr": "Requests kütüphanesi için tür tanımları; editörün ve mypy aracının hataları önceden görmesini sağlar.",
+      "en": "Type definitions for the Requests library, so editors and mypy can spot mistakes early."
+    },
+    "typing-extensions": {
+      "tr": "Python dilinin yeni tür bildirimi özelliklerini daha eski kurulumlarda da kullanmayı sağlar.",
+      "en": "Lets code use newer Python typing features on older Python installs too."
+    },
+    "urllib3": {
+      "tr": "Bağlantıları yeniden kullanan temel Python web isteği kütüphanesi; Requests bunun üzerine kuruludur.",
+      "en": "A core Python HTTP library that reuses connections; Requests is built on top of it."
+    },
+    "uvicorn": {
+      "tr": "FastAPI ve Starlette gibi Python web uygulamalarını çalıştıran hızlı web sunucusu.",
+      "en": "A fast web server that runs Python web apps such as FastAPI and Starlette."
+    },
+    "websockets": {
+      "tr": "Python ile WebSocket üzerinden anlık, iki yönlü bağlantı kuran sunucu ve istemciler yazmayı sağlar.",
+      "en": "Lets Python build servers and clients that keep instant two-way WebSocket connections."
+    },
+    "werkzeug": {
+      "tr": "Python web uygulamalarında istek ve yanıt işlerini yürüten araç takımı; Flask bunun üzerine kuruludur.",
+      "en": "A toolkit that handles requests and responses for Python web apps; Flask is built on it."
+    },
+    "xgboost": {
+      "tr": "Tablo verisinden tahmin yapan, karar ağaçlarına dayalı hızlı makine öğrenmesi kütüphanesi.",
+      "en": "A fast machine learning library based on decision trees for making predictions from table data."
+    }
+  }
+}

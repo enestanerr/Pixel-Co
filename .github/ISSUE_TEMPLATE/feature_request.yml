@@ -1,0 +1,44 @@
+name: Feature request
+description: Something you would like to see or do with Pixel-Co.
+title: "[Idea]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Ideas are welcome, big or small. The most useful requests start from what you were trying to see or do, not from a solution.
+        Check the [roadmap](https://github.com/enestanerr/Pixel-Co#roadmap) first: it may already be planned.
+  - type: textarea
+    id: need
+    attributes:
+      label: What were you trying to see or do?
+      placeholder: "While my agent worked, I wanted to know ..."
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: How could Pixel-Co help?
+      description: A sketch, a screenshot of something similar, or a few words.
+  - type: dropdown
+    id: who
+    attributes:
+      label: Who is it for?
+      options:
+        - People who don't read code
+        - Developers
+        - Both
+  - type: dropdown
+    id: agent
+    attributes:
+      label: Which agent do you use?
+      multiple: true
+      options:
+        - Claude Code
+        - Codex CLI
+        - Gemini CLI
+        - Another one
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else?

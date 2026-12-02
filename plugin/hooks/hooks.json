@@ -1,0 +1,239 @@
+{
+  "modules": ["./register.js"],
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "http",
+            "url": "http://127.0.0.1:${user_config.port}/ingest/claude-code/hooks?via=plugin",
+            "timeout": 2,
+            "headers": { "Authorization": "Bearer ${user_config.token}" }
+          }
+        ]
+      }
+    ],
+    "SessionEnd": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "http",
+            "url": "http://127.0.0.1:${user_config.port}/ingest/claude-code/hooks?via=plugin",
+            "timeout": 2,
+            "headers": { "Authorization": "Bearer ${user_config.token}" }
+          }
+        ]
+      }
+    ],
+    "UserPromptSubmit": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "http",
+            "url": "http://127.0.0.1:${user_config.port}/ingest/claude-code/hooks?via=plugin",
+            "timeout": 2,
+            "headers": { "Authorization": "Bearer ${user_config.token}" }
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "http",
+            "url": "http://127.0.0.1:${user_config.port}/ingest/claude-code/hooks?via=plugin",
+            "timeout": 2,
+            "headers": { "Authorization": "Bearer ${user_config.token}" }
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "http",
+            "url": "http://127.0.0.1:${user_config.port}/ingest/claude-code/hooks?via=plugin",
+            "timeout": 2,
+            "headers": { "Authorization": "Bearer ${user_config.token}" }
+          }
+        ]
+      }
+    ],
+    "PostToolUseFailure": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "http",
+            "url": "http://127.0.0.1:${user_config.port}/ingest/claude-code/hooks?via=plugin",
+            "timeout": 2,
+            "headers": { "Authorization": "Bearer ${user_config.token}" }
+          }
+        ]
+      }
+    ],
+    "PermissionRequest": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "http",
+            "url": "http://127.0.0.1:${user_config.port}/ingest/claude-code/hooks?via=plugin",
+            "timeout": 2,
+            "headers": { "Authorization": "Bearer ${user_config.token}" }
+          }
+        ]
+      }
+    ],
+    "PermissionDenied": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "http",
+            "url": "http://127.0.0.1:${user_config.port}/ingest/claude-code/hooks?via=plugin",
+            "timeout": 2,
+            "headers": { "Authorization": "Bearer ${user_config.token}" }
+          }
+        ]
+      }
+    ],
+    "Notification": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "http",
+            "url": "http://127.0.0.1:${user_config.port}/ingest/claude-code/hooks?via=plugin",
+            "timeout": 2,
+            "headers": { "Authorization": "Bearer ${user_config.token}" }
+          }
+        ]
+      }
+    ],
+    "SubagentStart": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "http",
+            "url": "http://127.0.0.1:${user_config.port}/ingest/claude-code/hooks?via=plugin",
+            "timeout": 2,
+            "headers": { "Authorization": "Bearer ${user_config.token}" }
+          }
+        ]
+      }
+    ],
+    "SubagentStop": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "http",
+            "url": "http://127.0.0.1:${user_config.port}/ingest/claude-code/hooks?via=plugin",
+            "timeout": 2,
+            "headers": { "Authorization": "Bearer ${user_config.token}" }
+          }
+        ]
+      }
+    ],
+    "TaskCreated": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "http",
+            "url": "http://127.0.0.1:${user_config.port}/ingest/claude-code/hooks?via=plugin",
+            "timeout": 2,
+            "headers": { "Authorization": "Bearer ${user_config.token}" }
+          }
+        ]
+      }
+    ],
+    "TaskCompleted": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "http",
+            "url": "http://127.0.0.1:${user_config.port}/ingest/claude-code/hooks?via=plugin",
+            "timeout": 2,
+            "headers": { "Authorization": "Bearer ${user_config.token}" }
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "http",
+            "url": "http://127.0.0.1:${user_config.port}/ingest/claude-code/hooks?via=plugin",
+            "timeout": 2,
+            "headers": { "Authorization": "Bearer ${user_config.token}" }
+          }
+        ]
+      }
+    ],
+    "StopFailure": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "http",
+            "url": "http://127.0.0.1:${user_config.port}/ingest/claude-code/hooks?via=plugin",
+            "timeout": 2,
+            "headers": { "Authorization": "Bearer ${user_config.token}" }
+          }
+        ]
+      }
+    ],
+    "PreCompact": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "http",
+            "url": "http://127.0.0.1:${user_config.port}/ingest/claude-code/hooks?via=plugin",
+            "timeout": 2,
+            "headers": { "Authorization": "Bearer ${user_config.token}" }
+          }
+        ]
+      }
+    ],
+    "PostCompact": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "http",
+            "url": "http://127.0.0.1:${user_config.port}/ingest/claude-code/hooks?via=plugin",
+            "timeout": 2,
+            "headers": { "Authorization": "Bearer ${user_config.token}" }
+          }
+        ]
+      }
+    ],
+    "PostModelSwitch": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "http",
+            "url": "http://127.0.0.1:${user_config.port}/ingest/claude-code/hooks?via=plugin",
+            "timeout": 2,
+            "headers": { "Authorization": "Bearer ${user_config.token}" }
+          }
+        ]
+      }
+    ]
+  }
+}

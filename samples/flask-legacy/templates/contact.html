@@ -1,0 +1,11 @@
+{% extends "layout.html" %}
+{% from "_macros.html" import field %}
+{% block title %}Contact{% endblock %}
+{% block body %}
+  <form method="post" class="form">
+    {{ field("email", "Your e-mail", type="email") }}
+    {{ field("message", "Message", type="textarea") }}
+    <p class="counter" data-for="message"></p>
+    <button type="submit">Send</button>
+  </form>
+{% endblock %}

@@ -1,0 +1,24 @@
+{
+  "feed": [
+    {
+      "prompt": null,
+      "lines": ["Oturum başladı"]
+    },
+    {
+      "prompt": "The build fails, please fix it",
+      "lines": [
+        "Projeyi derliyor",
+        "Komut hata verdi (çıkış kodu 2)",
+        "Kodu okuyor",
+        "Kod yazıyor",
+        "Projeyi derliyor",
+        "Bu turu bitirdi, sıra sende"
+      ]
+    }
+  ],
+  "summary": {
+    "header": "Bu oturumda (28 sn etkin çalışma, 1 tur):",
+    "lines": ["1 dosya değişti (diğer kod: 1)", "6.650 belirteç; liste fiyatıyla yaklaşık 0,05 $"],
+    "attention": null
+  }
+}

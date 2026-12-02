@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>{% block title %}Home{% endblock %} - Little Blog</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <header>
+    <h1><a href="{{ url_for('index') }}">Little Blog</a></h1>
+    <nav>
+      {% if session.user_id %}
+        <a href="{{ url_for('new_post') }}">New post</a>
+        <a href="{{ url_for('logout') }}">Log out</a>
+      {% else %}
+        <a href="{{ url_for('login') }}">Log in</a>
+      {% endif %}
+      <a href="{{ url_for('contact') }}">Contact</a>
+    </nav>
+  </header>
+  {% for message in get_flashed_messages() %}
+    <p class="flash">{{ message }}</p>
+  {% endfor %}
+  <main>{% block body %}{% endblock %}</main>
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

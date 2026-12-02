@@ -1,0 +1,13 @@
+{% extends "layout.html" %}
+{% block title %}Posts{% endblock %}
+{% block body %}
+  {% for post in posts %}
+    <article class="post">
+      <h2><a href="{{ url_for('show_post', post_id=post.id) }}">{{ post.title }}</a></h2>
+      <p class="date">{{ post.created|datetimeformat }}</p>
+      {{ post.body|excerpt }}
+    </article>
+  {% else %}
+    <p>No posts yet.</p>
+  {% endfor %}
+{% endblock %}

@@ -1,0 +1,28 @@
+{
+  "feed": [
+    {
+      "prompt": null,
+      "lines": ["The session started"]
+    },
+    {
+      "prompt": "Add a date filter to the orders list",
+      "lines": [
+        "Reading the code",
+        "Changing code on the server side",
+        "Writing tests",
+        "Running the tests",
+        "Finished this turn; it is your move",
+        "The session ended"
+      ]
+    }
+  ],
+  "summary": {
+    "header": "In this session (26 s of active work, 1 turn):",
+    "lines": [
+      "2 files changed (tests: 1, server side: 1)",
+      "Tests ran once; result: passed",
+      "8,510 tokens; about $0.07 at list price"
+    ],
+    "attention": null
+  }
+}

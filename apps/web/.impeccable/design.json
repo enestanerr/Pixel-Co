@@ -1,0 +1,325 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-25T12:00:00Z",
+  "title": "Design System: Pixel-Co",
+  "extensions": {
+    "colorMeta": {
+      "bg": {
+        "role": "neutral",
+        "displayName": "Zemin (açık)",
+        "canonical": "#ffffff",
+        "tonalRamp": ["#0b0b0b", "#242424", "#5c5c5c", "#a3a3a3", "#e2e2e2", "#e6e6e6", "#f3f3f3", "#ffffff"]
+      },
+      "panel": { "role": "neutral", "displayName": "Yüzey (açık)", "canonical": "#f3f3f3" },
+      "panel-2": { "role": "neutral", "displayName": "İkincil yüzey (açık)", "canonical": "#e6e6e6" },
+      "ink": { "role": "neutral", "displayName": "Mürekkep (açık)", "canonical": "#0b0b0b" },
+      "muted": { "role": "neutral", "displayName": "Soluk (açık)", "canonical": "#5c5c5c" },
+      "line": { "role": "neutral", "displayName": "Çizgi (açık)", "canonical": "#e2e2e2" },
+      "focus": { "role": "neutral", "displayName": "Odak Mavisi (açık)", "canonical": "#1a6db3" },
+      "plate": { "role": "primary", "displayName": "Mürekkep Plaka (açık)", "canonical": "#0b0b0b" },
+      "plate-ink": { "role": "primary", "displayName": "Plaka Yazısı (açık)", "canonical": "#ffffff" },
+      "bg-dark": { "role": "neutral", "displayName": "Zemin (koyu)", "canonical": "#0b0b0b" },
+      "panel-dark": { "role": "neutral", "displayName": "Yüzey (koyu)", "canonical": "#161616" },
+      "panel-2-dark": { "role": "neutral", "displayName": "İkincil yüzey (koyu)", "canonical": "#242424" },
+      "ink-dark": { "role": "neutral", "displayName": "Mürekkep (koyu)", "canonical": "#f5f5f5" },
+      "muted-dark": { "role": "neutral", "displayName": "Soluk (koyu)", "canonical": "#a3a3a3" },
+      "line-dark": { "role": "neutral", "displayName": "Çizgi (koyu)", "canonical": "#2a2a2a" },
+      "focus-dark": { "role": "neutral", "displayName": "Odak Mavisi (koyu)", "canonical": "#4aa6ec" },
+      "plate-dark": { "role": "primary", "displayName": "Mürekkep Plaka (koyu)", "canonical": "#f5f5f5" },
+      "plate-ink-dark": { "role": "primary", "displayName": "Plaka Yazısı (koyu)", "canonical": "#0b0b0b" },
+      "green": {
+        "role": "secondary",
+        "displayName": "Onay Yeşili",
+        "canonical": "#3dbe4a",
+        "tonalRamp": ["#0d2a10", "#10261a", "#176325", "#259233", "#3dbe4a", "#7dd486", "#b9e8be", "#e6f5e8"]
+      },
+      "blue": {
+        "role": "secondary",
+        "displayName": "Soru Mavisi",
+        "canonical": "#2c8fd6",
+        "tonalRamp": ["#0a1c2b", "#0f2233", "#13568f", "#1a6db3", "#2c8fd6", "#4aa6ec", "#a6d2f3", "#e6f1fa"]
+      },
+      "red": {
+        "role": "secondary",
+        "displayName": "Çarpı Kırmızısı",
+        "canonical": "#e8382f",
+        "tonalRamp": ["#2a0d0b", "#2e1311", "#a8201a", "#c92a22", "#e8382f", "#ff8077", "#f9c1bd", "#fce8e6"]
+      },
+      "yellow": {
+        "role": "secondary",
+        "displayName": "Ünlem Sarısı",
+        "canonical": "#f7b71d",
+        "tonalRamp": ["#2b2108", "#4d3500", "#734b00", "#a66d00", "#f7b71d", "#fad064", "#fce5a8", "#fdf3d9"]
+      },
+      "on-accent": { "role": "neutral", "displayName": "Vurgu Üstü Yazı", "canonical": "#0b0b0b" },
+      "sign-line": { "role": "neutral", "displayName": "Simge Çizgisi", "canonical": "#0b0b0b" },
+      "sign-info": { "role": "neutral", "displayName": "Bilgi Plakası Grisi", "canonical": "#d0d0d0" },
+      "work": { "role": "tertiary", "displayName": "Derin Mavi (açık ton yazısı)", "canonical": "#13568f" },
+      "wait": { "role": "tertiary", "displayName": "Derin Hardal (açık ton yazısı)", "canonical": "#734b00" },
+      "good": { "role": "tertiary", "displayName": "Derin Yeşil (açık ton yazısı)", "canonical": "#176325" },
+      "bad": { "role": "tertiary", "displayName": "Derin Kırmızı (açık ton yazısı)", "canonical": "#a8201a" },
+      "write": { "role": "tertiary", "displayName": "Yazma (açık ton yazısı)", "canonical": "#734b00" },
+      "work-dark": { "role": "tertiary", "displayName": "Açık Mavi (koyu ton yazısı)", "canonical": "#4aa6ec" },
+      "wait-dark": { "role": "tertiary", "displayName": "Sarı (koyu ton yazısı)", "canonical": "#f7b71d" },
+      "good-dark": { "role": "tertiary", "displayName": "Yeşil (koyu ton yazısı)", "canonical": "#3dbe4a" },
+      "bad-dark": { "role": "tertiary", "displayName": "Açık Mercan (koyu ton yazısı)", "canonical": "#ff8077" },
+      "scene-sky": { "role": "neutral", "displayName": "Bina Gökyüzü", "canonical": "#39a8fc" },
+      "scene-earth": { "role": "neutral", "displayName": "Bina Toprağı", "canonical": "#b54e3c" },
+      "sign-ink": { "role": "neutral", "displayName": "Tabela Mürekkebi", "canonical": "#1b2147" },
+      "sign-paper": { "role": "neutral", "displayName": "Tabela Kâğıdı", "canonical": "#fffaf0" },
+      "scaffold-plate": { "role": "neutral", "displayName": "İskele Tahtası", "canonical": "#ffd877" }
+    },
+    "typographyMeta": {
+      "page-title": { "displayName": "Sayfa başlığı", "purpose": "Sayfa çubuğunda, piksel yazı." },
+      "logo": { "displayName": "Logo adı", "purpose": "Kule işaretinin yanında; ad yalnız brand.ts'ten." },
+      "now-line": { "displayName": "Şu an cümlesi", "purpose": "Atölye sağ panel başında motorun cümlesi." },
+      "floor-title": { "displayName": "Kat penceresi başlığı", "purpose": "Kat numarası (sans 700) ve katın adı." },
+      "card-title": { "displayName": "Kart başlığı", "purpose": "Her kartın başlığı, cümle düzeninde." },
+      "tab": { "displayName": "Sekme", "purpose": "Atölye sağ panel sekmeleri." },
+      "floor-sign": {
+        "displayName": "Kat tabelası",
+        "purpose": "Sahnede, sanat pikseli cinsinden; sahneyle ölçeklenir."
+      },
+      "body": { "displayName": "Gövde", "purpose": "Bütün metin." },
+      "nav": { "displayName": "Menü", "purpose": "Üst çubuktaki sayfalar." },
+      "control": { "displayName": "Düğme", "purpose": "Bütün düğmeler." },
+      "speech": { "displayName": "Balon", "purpose": "Konuşma balonu, en çok 15rem." },
+      "meta": { "displayName": "Üst bilgi", "purpose": "Süre, anahtar dilimleri, sayı etiketleri." },
+      "number": { "displayName": "Sayı", "purpose": "Bütün sayılar, tablo rakamlı." },
+      "code": { "displayName": "Kod", "purpose": "Kod ve fark görüntüleyici." }
+    },
+    "shadows": [
+      { "name": "float-sm", "value": "0 4px 14px var(--drop)", "purpose": "Sözlük ipucu gibi küçük yüzen öğeler." },
+      { "name": "float-lg", "value": "0 14px 36px var(--drop)", "purpose": "Kod ve fark penceresi." },
+      { "name": "select-line", "value": "inset 0 -3px 0 0 var(--ink)", "purpose": "Geçerli sayfa ve seçili sekme." },
+      {
+        "name": "heat-glow",
+        "value": "0 0 0 2px color-mix(in srgb, var(--glow-color) calc(35% + var(--glow, 1) * 65%), transparent), 0 0 calc(4px + var(--glow, 1) * 14px) calc(var(--glow, 1) * 3px) color-mix(in srgb, var(--glow-color) calc(var(--glow, 1) * 55%), transparent)",
+        "purpose": "Yalnız Harita: ajanın dokunduğu yer; okuma work, yazma write; gücü ısı."
+      }
+    ],
+    "motion": [
+      { "name": "speech-pop", "value": "0.3s steps(3) both", "purpose": "Balonun ve kat penceresinin açılışı." },
+      {
+        "name": "live-in",
+        "value": "0.32s steps(4) both",
+        "purpose": "Canlı şeride ve kat ekibine yeni satır, sağdan 12px."
+      },
+      {
+        "name": "toon-bob",
+        "value": "0.5s steps(2, jump-none) infinite",
+        "purpose": "Yazarken sallanma, sanat pikseli cinsinden."
+      },
+      {
+        "name": "toon-breathe",
+        "value": "1.75s steps(2, jump-none) infinite",
+        "purpose": "Ayakta nefes; uyuklarken 3s."
+      },
+      { "name": "toon-land", "value": "0.375s steps(3) both", "purpose": "Varınca ezilip esneme." },
+      {
+        "name": "toon-drift",
+        "value": "120s steps(960) linear infinite",
+        "purpose": "Bulutlar, saniyede 8 adım; yavaşı 200s."
+      },
+      { "name": "button-hover", "value": "background-color 120ms ease-out", "purpose": "Düğme zemini." },
+      {
+        "name": "reduced-motion",
+        "value": "@media (prefers-reduced-motion: reduce) { animation: none }",
+        "purpose": "Bütün animasyonlar kapanır: bina, balon, canlı şerit, kat penceresi, satır girişi, ısı nabzı."
+      }
+    ],
+    "breakpoints": [
+      { "name": "phone", "value": "40rem" },
+      { "name": "wide", "value": "80rem" },
+      { "name": "wider", "value": "96rem" },
+      { "name": "nav-labels", "value": "100rem" }
+    ],
+    "theming": {
+      "attribute": "html[data-theme=\"light\"|\"dark\"]",
+      "storage": "localStorage 'theme'",
+      "default": "prefers-color-scheme while no theme is chosen",
+      "fixedAcrossThemes": [
+        "green",
+        "blue",
+        "red",
+        "yellow",
+        "on-accent",
+        "sign-line",
+        "scene palette",
+        "speech bubble"
+      ]
+    },
+    "toneSigns": { "good": "check", "bad": "cross", "risk": "bang", "wait": "pause", "work": "dot", "info": "info" }
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Ana iş: mürekkep plaka, zemin renginde yazı, kare.",
+      "html": "<button class=\"ds-btn ds-btn-primary\">Haritada aç</button>",
+      "css": ".ds-btn { display: inline-flex; align-items: center; gap: 6px; padding: 5px 12px; border: 1px solid transparent; border-radius: 0; font: 600 13px ui-sans-serif, system-ui, sans-serif; cursor: pointer; transition: background-color 120ms ease-out; } .ds-btn:active { transform: translateY(1px); } .ds-btn:focus-visible { outline: 2px solid var(--focus, #1a6db3); outline-offset: 2px; } .ds-btn-primary { background: var(--plate, #0b0b0b); color: var(--plate-ink, #ffffff); } .ds-btn-primary:hover { background: color-mix(in srgb, var(--plate, #0b0b0b) 80%, var(--bg, #ffffff)); }"
+    },
+    {
+      "name": "Plain Button",
+      "kind": "button",
+      "refersTo": "button-plain",
+      "description": "Sıradan iş: ikincil yüzey.",
+      "html": "<button class=\"ds-btn-plain\">Yenile</button>",
+      "css": ".ds-btn-plain { display: inline-flex; padding: 5px 12px; border: 1px solid transparent; border-radius: 0; background: var(--panel-2, #e6e6e6); color: var(--ink, #0b0b0b); font: 600 13px ui-sans-serif, system-ui, sans-serif; transition: background-color 120ms ease-out; } .ds-btn-plain:hover { background: color-mix(in srgb, var(--ink, #0b0b0b) 16%, var(--bg, #ffffff)); } .ds-btn-plain:focus-visible { outline: 2px solid var(--focus, #1a6db3); outline-offset: 2px; }"
+    },
+    {
+      "name": "Quiet Button",
+      "kind": "button",
+      "refersTo": "button-quiet",
+      "description": "Kapat gibi ikincil iş: saydam, soluk.",
+      "html": "<button class=\"ds-btn-quiet\">Kapat</button>",
+      "css": ".ds-btn-quiet { padding: 5px 12px; border: 1px solid transparent; border-radius: 0; background: transparent; color: var(--muted, #5c5c5c); font: 600 13px ui-sans-serif, system-ui, sans-serif; } .ds-btn-quiet:hover { background: var(--panel-2, #e6e6e6); color: var(--ink, #0b0b0b); } .ds-btn-quiet:focus-visible { outline: 2px solid var(--focus, #1a6db3); outline-offset: 2px; }"
+    },
+    {
+      "name": "Danger Button",
+      "kind": "button",
+      "refersTo": "button-danger",
+      "description": "Yalnız geri alınamayan iş.",
+      "html": "<button class=\"ds-btn-danger\">Geri al</button>",
+      "css": ".ds-btn-danger { padding: 5px 12px; border: 1px solid var(--bad, #a8201a); border-radius: 0; background: transparent; color: var(--bad, #a8201a); font: 600 13px ui-sans-serif, system-ui, sans-serif; } .ds-btn-danger:hover { background: var(--bad-bg, #fce8e6); } .ds-btn-danger:focus-visible { outline: 2px solid var(--focus, #1a6db3); outline-offset: 2px; }"
+    },
+    {
+      "name": "Segmented Switch",
+      "kind": "chip",
+      "refersTo": "segmented",
+      "description": "Sade | Uzman, TR | EN, Açık | Koyu; seçili dilim mürekkep plaka.",
+      "html": "<div class=\"ds-seg\"><button class=\"ds-seg-opt\" aria-pressed=\"true\">Açık</button><button class=\"ds-seg-opt\" aria-pressed=\"false\">Koyu</button></div>",
+      "css": ".ds-seg { display: inline-flex; gap: 2px; padding: 2px; background: var(--panel, #f3f3f3); } .ds-seg-opt { padding: 3px 8px; border: 0; background: transparent; color: var(--muted, #5c5c5c); font: 600 12px ui-sans-serif, system-ui, sans-serif; cursor: pointer; } .ds-seg-opt:hover { color: var(--ink, #0b0b0b); } .ds-seg-opt[aria-pressed=\"true\"] { background: var(--plate, #0b0b0b); color: var(--plate-ink, #ffffff); } .ds-seg-opt:focus-visible { outline: 2px solid var(--focus, #1a6db3); outline-offset: 2px; }"
+    },
+    {
+      "name": "Nav Item",
+      "kind": "nav",
+      "refersTo": "nav-item",
+      "description": "Üst çubuktaki sayfa; geçerli olan mürekkep ve 3px alt çizgi.",
+      "html": "<nav class=\"ds-nav\"><a class=\"ds-nav-item\" aria-current=\"page\" href=\"#\">Atölye</a><a class=\"ds-nav-item\" href=\"#\">Harita</a></nav>",
+      "css": ".ds-nav { display: flex; gap: 2px; border-bottom: 1px solid var(--line, #e2e2e2); } .ds-nav-item { padding: 8px 10px; color: var(--muted, #5c5c5c); font: 600 14px/20px ui-sans-serif, system-ui, sans-serif; text-decoration: none; box-shadow: inset 0 -3px 0 0 transparent; } .ds-nav-item:hover { background: var(--panel, #f3f3f3); color: var(--ink, #0b0b0b); } .ds-nav-item[aria-current=\"page\"] { color: var(--ink, #0b0b0b); box-shadow: inset 0 -3px 0 0 var(--ink, #0b0b0b); } .ds-nav-item:focus-visible { outline: 2px solid var(--focus, #1a6db3); outline-offset: 2px; }"
+    },
+    {
+      "name": "Card",
+      "kind": "card",
+      "refersTo": "card",
+      "description": "Düz yüzey: kenarlık ve gölge yok, başlık piksel yazı, içi çerçevesiz.",
+      "html": "<section class=\"ds-card\"><h2 class=\"ds-card-title\">Canlı</h2><p class=\"ds-card-body\">Ajan testleri koşturuyor.</p></section>",
+      "css": ".ds-card { background: var(--panel, #f3f3f3); color: var(--ink, #0b0b0b); border-radius: 0; } .ds-card-title { margin: 0; padding: 16px 20px 4px; font: 400 18px/24px 'Pixelify Sans', ui-monospace, monospace; } .ds-card-body { margin: 0; padding: 8px 20px 20px; font: 400 14px/1.45 ui-sans-serif, system-ui, sans-serif; }"
+    },
+    {
+      "name": "Pixel Bar",
+      "kind": "custom",
+      "refersTo": "pixel-bar",
+      "description": "Hücreli çubuk; dolgu tonun vurgusu, sayı yanında yazar.",
+      "html": "<div class=\"ds-bar\"><div class=\"ds-bar-fill\" style=\"width:62%\"></div></div>",
+      "css": ".ds-bar { height: 12px; width: 240px; background: var(--panel-2, #e6e6e6); } .ds-bar-fill { height: 100%; background-color: var(--blue, #2c8fd6); background-image: repeating-linear-gradient(90deg, transparent 0 6px, var(--bg, #ffffff) 6px 8px); }"
+    },
+    {
+      "name": "Speech Bubble",
+      "kind": "custom",
+      "refersTo": "speech-bubble",
+      "description": "Binada kişinin başının üstünde motorun cümlesi; iki temada beyaz ve siyah, basamaklı kuyruk.",
+      "html": "<span class=\"ds-speech\"><span class=\"ds-speech-body\">Testleri koşturuyorum</span><svg class=\"ds-speech-tail\" width=\"8\" height=\"6\" viewBox=\"0 0 4 3\" shape-rendering=\"crispEdges\"><path d=\"M0 0h1v1h-1zM3 0h1v1h-1zM0 1h1v1h-1zM2 1h1v1h-1zM0 2h1v1h-1zM1 2h1v1h-1z\" fill=\"#0b0b0b\"/><path d=\"M1 0h1v1h-1zM2 0h1v1h-1zM1 1h1v1h-1z\" fill=\"#ffffff\"/></svg></span>",
+      "css": ".ds-speech { display: inline-block; animation: ds-pop 0.3s steps(3) both; transform-origin: 5px 100%; } .ds-speech-body { display: flex; align-items: center; gap: 6px; width: max-content; max-width: 15rem; padding: 4px 8px; border: 2px solid #0b0b0b; background: #ffffff; color: #0b0b0b; font: 600 12px/16px ui-sans-serif, system-ui, sans-serif; } .ds-speech-tail { display: block; margin-top: -2px; margin-left: 4px; } @keyframes ds-pop { 0% { scale: 0.4; opacity: 0; } 66% { scale: 1.08; opacity: 1; } 100% { scale: 1; } } @media (prefers-reduced-motion: reduce) { .ds-speech { animation: none; } }"
+    },
+    {
+      "name": "Floor Dialog",
+      "kind": "custom",
+      "refersTo": "floor-dialog",
+      "description": "Bir kata basınca açılan pencere: 2px mürekkep çerçeve, başta katın resmi gökyüzü önünde. Gönderilen sürümdeki 6px sert ofset gölge kural değildir ve burada yoktur.",
+      "html": "<div class=\"ds-floor\"><div class=\"ds-floor-art\"></div><div class=\"ds-floor-head\"><span class=\"ds-floor-mark\">3</span><span class=\"ds-floor-name\">Hizmetler</span></div></div>",
+      "css": ".ds-floor { width: 320px; border: 2px solid var(--ink, #0b0b0b); border-radius: 0; background: var(--bg, #ffffff); color: var(--ink, #0b0b0b); } .ds-floor-art { height: 64px; background: #39a8fc; border-bottom: 2px solid var(--ink, #0b0b0b); } .ds-floor-head { display: flex; align-items: stretch; gap: 10px; padding: 16px 20px; font: 400 22px/30px 'Pixelify Sans', ui-monospace, monospace; } .ds-floor-mark { min-width: 30px; padding: 0 6px; background: var(--ink, #0b0b0b); color: var(--bg, #ffffff); font: 700 18px/30px ui-sans-serif, system-ui, sans-serif; text-align: center; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "Siyah Beyaz Kâğıtta Renkli Bina",
+    "overview": "Pixel-Co (karar 0043) beyaz ya da siyah bir zemindir. Arayüz binayla yarışmaz: kabuk, kartlar, düğmeler ve sekmeler renksiz, düz ve köşesizdir; renk yalnız Enes'in dört piksel simgesinden gelir ve her rengin tek bir anlamı vardır. Seçili olan ve ana iş mürekkep dolgudur: açık temada siyah, koyu temada beyaz. Kutu içinde kutu kurulmaz; kart zeminden bir ton ayrılan düz bir alandır ve içindekiler çerçevesizdir.\n\nRenkli olan tek şey sahnedir. Atölye'de proje, kesiti açılmış çizgi film üslubunda bir piksel binadır (kararlar 0035–0042): gök mavisi, sıcak lambalı katlar, iri kafalı kişiler. Kişilerin başının üstünde motorun cümlesiyle konuşma balonları çıkar; sağ panelde canlı şerit son adımları yüzleriyle gösterir; bir kata basınca o katın penceresi açılır. Bina ve kişiler resimdir ve iki temada aynıdır.\n\nAd, logo ve başlıklar binanın sesi olan Pixelify Sans'la, geri kalan her şey sistem yazısıyla yazılır. Hareket binanın hareketidir: adımlı, saniyede yaklaşık 8 kare; az hareket isteyene kapanır.",
+    "keyCharacteristics": [
+      "Açık ve koyu tema; kişi seçmediyse sistemin tercihi.",
+      "Siyah-beyaz zemin; dört vurgu (yeşil, mavi, kırmızı, sarı) seyrek ve tek anlamlı.",
+      "Her ton bir piksel simge ve bir sözcükle gelir; renk tek başına konuşmaz.",
+      "Kırmızı yalnız gerçek hata ve geri alınamayan iş içindir.",
+      "Köşeler kare (0px); kartta kenarlık ve gölge yok; kutu içinde kutu yok.",
+      "Seçili olan ve ana iş mürekkep dolgu.",
+      "Piksel yazı logo, sayfa başlığı, kart başlığı, sekme, şu an cümlesi ve kat tabelası için; sayılar asla.",
+      "Sahnede çizgi film piksel bina, konuşma balonları; yanında canlı şerit ve kat penceresi.",
+      "Hareket adımlı (`steps()`), az hareket isteyene kapalı."
+    ],
+    "rules": [
+      {
+        "name": "The Renk Tek Başına Konuşmaz Rule",
+        "body": "Her ton kendi piksel simgesiyle ve bir sözcükle gelir (iyi→onay, hata→çarpı, risk→ünlem, bekliyor→duraklama, çalışıyor→nokta, bilgi→\"i\"). Renkli tablo satırının yanında da sözcük yazar.",
+        "section": "colors"
+      },
+      {
+        "name": "The Kırmızı Pahalıdır Rule",
+        "body": "Kırmızı yalnız gerçek hata ve geri alınamayan iş içindir. Dikkat ve bekleme sarıdır.",
+        "section": "colors"
+      },
+      {
+        "name": "The Bir Renk Bir Anlam Rule",
+        "body": "Vurgu süs değildir ve geniş alana yayılmaz; simge, çubuk dolgusu, ton yazısı ve logo pencereleri dışında görünmez.",
+        "section": "colors"
+      },
+      {
+        "name": "The Bina Kendi Gökyüzündedir Rule",
+        "body": "Sahnenin, balonların ve kat tabelalarının renkleri resmin renkleridir ve temayla değişmez.",
+        "section": "colors"
+      },
+      {
+        "name": "The Sayı Pikselle Yazılmaz Rule",
+        "body": "Piksel yazıda 5 S'ye, Z 2'ye benzer; kat numarası sans 700, öteki sayılar tek aralıklı yazıyla yazılır.",
+        "section": "typography"
+      },
+      {
+        "name": "The 18 Piksel Tabanı Rule",
+        "body": "Piksel yazı ekranda 18px'ten küçük kullanılmaz; kat tabelası resmin parçasıdır ve sahneyle ölçeklenir, katın adı yine de pencerede ve ekran okuyucu adında yazılıdır.",
+        "section": "typography"
+      },
+      {
+        "name": "The Tek Ağırlık Rule",
+        "body": "Pixelify Sans kalın yapılmaz; uydurma kalınlık piksellerini bulaştırır.",
+        "section": "typography"
+      },
+      {
+        "name": "The Pencere Kaymaz Rule",
+        "body": "Geniş pencerede pencere kaymaz; kayan her alan kendi kutusunda kayar.",
+        "section": "layout"
+      },
+      {
+        "name": "The Bina Bütün Görünür Rule",
+        "body": "Sahne sanat pikselleriyle çizilir ve kutuya bütün sığan ölçekte, `image-rendering: pixelated` ile büyütülür; kutu kaymaz.",
+        "section": "layout"
+      },
+      {
+        "name": "The Düz Kart Rule",
+        "body": "Kart zeminden yalnız tonla ayrılır; kenarlığı ve sert gölgesi yoktur.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do her tonu kendi piksel simgesi ve sözcüğüyle göster: iyi→onay, hata→çarpı, risk→ünlem, bekliyor→duraklama, çalışıyor→nokta, bilgi→\"i\".",
+      "Do ton yazısını açık temada koyu tonla (work #13568f, wait/write #734b00, good #176325, bad #a8201a), koyu temada açık tonla yaz; panel-2 ve renkli satır zemininde 4.5:1'i koru.",
+      "Do seçili olanı ve ana işi mürekkep plakayla göster.",
+      "Do kartı düz bir yüzey olarak kur; içini boşlukla grupla.",
+      "Do temayı `html` öğesindeki `data-theme` ile ver; seçim `localStorage`'da `theme` anahtarında durur, seçilmemişse sistem teması geçerlidir.",
+      "Do hareketi `steps()` ile adımlı kur ve `prefers-reduced-motion: reduce` altında kapat.",
+      "Do her etkileşimli öğeye `data-testid` ver ve klavyeyle kullanılır yap.",
+      "Do her etiketi TR/EN ileti kataloğundan al; logodaki ad yalnız `brand.ts`'ten gelir.",
+      "Do Sade kipte kart başına en çok bir cümle ve iki sayı göster; yol, komut ve kimlik yalnız Uzman kipte.",
+      "Do sayıları tek aralıklı, tablo rakamlı yaz; tahmini \"~\" ve noktalı altçizgiyle işaretle, italik yapma."
+    ],
+    "donts": [
+      "Don't kırmızıyı dikkat, fark ya da süs için kullan; yalnız gerçek hata ve geri alınamayan iş.",
+      "Don't vurguyu geniş alana yay ya da zemine boya.",
+      "Don't kutu içinde kutu kur; kart içinde bir öğeyi yeniden çerçeveleme.",
+      "Don't köşe yuvarlat; bütün yarıçaplar 0px.",
+      "Don't karta, düğmeye ya da pencereye sert ofset gölge ver; 0037'nin sert gölgesi ve krem plakası kalktı.",
+      "Don't sayıyı piksel yazıyla yaz, Pixelify Sans'ı kalın yap ya da 18px'ten küçük kullan (kat tabelası hariç).",
+      "Don't sahneyi, balonu ve kat tabelasını temaya göre yeniden renklendir.",
+      "Don't ürün adını `brand.ts` dışında koda yaz."
+    ]
+  }
+}

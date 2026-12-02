@@ -1,0 +1,39 @@
+{
+  "sessionId": "1a2b3c4d-2222-4333-8444-955566667777",
+  "projectHash": "shop",
+  "startTime": "2026-11-20T09:00:00.000Z",
+  "lastUpdated": "2026-11-20T09:05:00.000Z",
+  "summary": "summary-never-stored",
+  "messages": [
+    {
+      "id": "a1",
+      "timestamp": "2026-11-20T09:00:05.000Z",
+      "type": "user",
+      "content": [{ "text": "user-text-never-stored" }]
+    },
+    {
+      "id": "a2",
+      "timestamp": "2026-11-20T09:00:09.000Z",
+      "type": "gemini",
+      "content": [{ "text": "answer-text-never-stored" }],
+      "model": "gemini-2.5-flash",
+      "tokens": { "input": 900, "output": 60, "cached": 0, "thoughts": 20, "tool": 0, "total": 980 },
+      "toolCalls": [
+        {
+          "id": "list_directory-1794992407000-e5",
+          "name": "list_directory",
+          "args": { "dir_path": "src" },
+          "status": "success",
+          "timestamp": "2026-11-20T09:00:07.000Z"
+        }
+      ]
+    },
+    {
+      "id": "a3",
+      "timestamp": "2026-11-20T09:00:10.000Z",
+      "type": "warning",
+      "content": "warning-text-never-stored"
+    },
+    { "id": "a4", "type": "gemini" }
+  ]
+}

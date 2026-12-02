@@ -1,0 +1,153 @@
+{
+  "sample": "supabase-todo",
+  "note": "Elle yazıldı: kaynak okunarak, harita çalıştırılmadan (docs/19 §5).",
+  "notes": [
+    "Kilit dosyası ve packageManager alanı yok: package-manager yığını çıkmaz, sürümler package.json'daki aralıklardır (exact false), betikler npm ile çalışır.",
+    "Kenar işlevindeki jsr: ve npm: içe aktarmaları çözülmüş dış kaynaktır; package.json kütüphanelerine bağlanmaz (npm:zod burada bildirilmemiş, kenar işlevi @supabase/supabase-js kullanmıyor).",
+    "usedIn yalnız içe aktarma satırlarını sayar: JSX'in örtük react/jsx-runtime'ı sayılmaz; @types/*, supabase (CLI) ve typescript 0. index.html içindeki script src giriş noktasıdır, kenar değil.",
+    "Çalıştırma türleri docs/10 §6.4'ten yeniden çıkarıldı. README satırlarında ad yok, komuta bakılır: `npx supabase start` yerel Supabase servislerini çalıştırır, start; `npx supabase functions serve notify` kenar işlevini geliştirme için yerelde sunar ve değişince yeniden yükler, dev; `npx supabase db reset` veritabanı işi, other. `preview` betiğinin adı tür söylemez; komutu vite preview derlenmiş uygulamayı yeniden yüklemeden sunar, start. db:reset adı tür söylemez, komutu veritabanı işi, other.",
+    "Ortam listeleri (docs/10 §8.2): SUPABASE_URL ve SUPABASE_SERVICE_ROLE_KEY kenar işlevinde okunur (Deno.env.get), hiçbir örnek dosyada yok (functions/.env.example'da yalnız yorumda anılıyor); exposedSecrets boş: VITE_SUPABASE_ANON_KEY istemciye açık ama adı sır sözcüklerinden birini taşımıyor, SUPABASE_SERVICE_ROLE_KEY sır gibi ama istemci önekli değil (ret örnekleri).",
+    "Kullanılmayan (docs/10 §8.1): doğrudan bağımlılıkların üçü de içe aktarılıyor; sıfır kullanımlılar devDependencies'te ya da @types/*. unused yok.",
+    "Kenar işlevi (D-20): supabase/functions/notify/index.ts her yöntemi karşılar (OPTIONS'ı kendisi yanıtlar): ANY /functions/v1/notify; işleyici adsız ok işlevi, handler beklenmez. _shared/cors.ts bir işlev değil, paylaşılan koddur.",
+    "Okuma ve yazma (docs/10 §6.2): işlev REST ile todos'u okur (yöntemsiz fetch, select=) ve activity_log'a POST ile yazar. İstemcinin supabase.from(...) çağrıları bir uç noktanın işleyicisinde olmadığı için kenar vermez.",
+    "Tablolar (D-07, D-20): public varsayılan şemadır, tablo adı öneksiz (istemci de .from('todos') der). todos'ta satır güvenliği açık ve bir politika var: enabled; activity_log'ta açılmamış: disabled (G-06'nın hedefi). auth.users yalnız yabancı anahtarın hedefi, projenin tablosu değil.",
+    "Dış servisler (D-14, D-20): @supabase/supabase-js'i içe aktaran iki dosyadan calls kenarı (useSession.ts yalnız tür içe aktarır; usedIn'deki iki dosya). Kenar işlevi yalnız jsr:@supabase/functions-js tür bildirimlerini içe aktarır ve REST'e fetch ile gider: kenar yok. supabase.auth çağrıları supabase-js üzerinden, ayrı kimlik paketi yok: supabase-auth beklenmez.",
+    "Yönlendirici yok: sayfa öğesi beklenmez. Test, model çağrısı ve istem dosyası yok.",
+    "Port (docs/10 §8.3, karar 0024): dev betiği vite, vite.config.ts'teki server.port 5173: port 5173. preview betiği vite preview; Vite'ın önizleme sunucusu server.port'u değil preview.port'u kullanır (yoksa kendi varsayılanı 4173; vite 8.3.8 dist/node/chunks/node.js resolvePreviewOptions), yapılandırmada preview yok ve varsayılan port tahmin edilmez: port yok. README satırları betik değildir; supabase functions serve port yazmaz.",
+    "Bileşenler (D-16, isComponentFile kuralı): PascalCase adlı src/App.tsx ve src/components/ altındaki beş .tsx dosyası; main.tsx küçük harfli ve components/ dışında, hooks/ ve lib/ altındakiler .ts: bileşen değil.",
+    "Okunmayanlar (docs/10 §10): kapsamın yalnız saydığı dil sql (iki göç dosyası). D-07 ve D-20 onları okuduğu için veritabanı merceği saymaz; SQL tablo tanımlar, içinde uç nokta, model çağrısı, sayfa, test ya da ortam okuması olmaz: dil kuralı onu öbür merceklerin hiçbirine yazmaz. supabase (D-20), react (D-16) ve vite (port) okunur; kütüphanelerin hiçbiri merceklerin okumadığı listelerde değil; kütüphane bildirimi yalnız package.json: hiçbir mercek okumadığı bir şey saymaz (lensNotRead boş)."
+  ],
+  "files": [
+    [".env.example", "env"],
+    [".gitignore", "other"],
+    ["README.md", "markdown"],
+    ["expected.json", "json"],
+    ["index.html", "html"],
+    ["package.json", "json"],
+    ["src/App.tsx", "typescript"],
+    ["src/components/ActivityFeed.tsx", "typescript"],
+    ["src/components/AuthForm.tsx", "typescript"],
+    ["src/components/TodoForm.tsx", "typescript"],
+    ["src/components/TodoItem.tsx", "typescript"],
+    ["src/components/TodoList.tsx", "typescript"],
+    ["src/hooks/useSession.ts", "typescript"],
+    ["src/hooks/useTodos.ts", "typescript"],
+    ["src/index.css", "css"],
+    ["src/lib/notify.ts", "typescript"],
+    ["src/lib/supabase.ts", "typescript"],
+    ["src/lib/types.ts", "typescript"],
+    ["src/main.tsx", "typescript"],
+    ["supabase/.gitignore", "other"],
+    ["supabase/config.toml", "toml"],
+    ["supabase/functions/.env.example", "env"],
+    ["supabase/functions/_shared/cors.ts", "typescript"],
+    ["supabase/functions/notify/index.ts", "typescript"],
+    ["supabase/migrations/20250101000000_create_todos.sql", "sql"],
+    ["supabase/migrations/20250102000000_create_activity_log.sql", "sql"],
+    ["tsconfig.json", "json"],
+    ["vite.config.ts", "typescript"]
+  ],
+  "stacks": [
+    "data-tool:supabase",
+    "framework:react",
+    "framework:vite",
+    "language:typescript",
+    "runtime:node"
+  ],
+  "subprojects": [],
+  "imports": [
+    ["src/App.tsx", "src/components/ActivityFeed.tsx"],
+    ["src/App.tsx", "src/components/AuthForm.tsx"],
+    ["src/App.tsx", "src/components/TodoForm.tsx"],
+    ["src/App.tsx", "src/components/TodoList.tsx"],
+    ["src/App.tsx", "src/hooks/useSession.ts"],
+    ["src/App.tsx", "src/hooks/useTodos.ts"],
+    ["src/App.tsx", "src/lib/supabase.ts"],
+    ["src/components/ActivityFeed.tsx", "src/lib/supabase.ts"],
+    ["src/components/ActivityFeed.tsx", "src/lib/types.ts"],
+    ["src/components/AuthForm.tsx", "src/lib/supabase.ts"],
+    ["src/components/TodoItem.tsx", "src/lib/types.ts"],
+    ["src/components/TodoList.tsx", "src/components/TodoItem.tsx"],
+    ["src/components/TodoList.tsx", "src/lib/types.ts"],
+    ["src/hooks/useSession.ts", "src/lib/supabase.ts"],
+    ["src/hooks/useTodos.ts", "src/lib/notify.ts"],
+    ["src/hooks/useTodos.ts", "src/lib/supabase.ts"],
+    ["src/hooks/useTodos.ts", "src/lib/types.ts"],
+    ["src/lib/notify.ts", "src/lib/supabase.ts"],
+    ["src/main.tsx", "src/App.tsx"],
+    ["src/main.tsx", "src/index.css"],
+    ["supabase/functions/notify/index.ts", "supabase/functions/_shared/cors.ts"]
+  ],
+  "unresolvedImports": 0,
+  "libraries": [
+    { "ecosystem": "npm", "name": "@supabase/supabase-js", "version": "^2.47.10", "exact": false, "dev": false, "usedIn": 2 },
+    { "ecosystem": "npm", "name": "@types/react", "version": "^18.3.18", "exact": false, "dev": true, "usedIn": 0 },
+    { "ecosystem": "npm", "name": "@types/react-dom", "version": "^18.3.5", "exact": false, "dev": true, "usedIn": 0 },
+    { "ecosystem": "npm", "name": "@vitejs/plugin-react", "version": "^4.3.4", "exact": false, "dev": true, "usedIn": 1 },
+    { "ecosystem": "npm", "name": "react", "version": "^18.3.1", "exact": false, "dev": false, "usedIn": 6 },
+    { "ecosystem": "npm", "name": "react-dom", "version": "^18.3.1", "exact": false, "dev": false, "usedIn": 1 },
+    { "ecosystem": "npm", "name": "supabase", "version": "^2.2.1", "exact": false, "dev": true, "usedIn": 0 },
+    { "ecosystem": "npm", "name": "typescript", "version": "~5.6.3", "exact": false, "dev": true, "usedIn": 0 },
+    { "ecosystem": "npm", "name": "vite", "version": "^6.0.5", "exact": false, "dev": true, "usedIn": 1 }
+  ],
+  "env": [
+    { "name": "NOTIFY_WEBHOOK_URL", "usedIn": ["supabase/functions/notify/index.ts"], "declaredIn": ["supabase/functions/.env.example"], "hasDefault": false, "clientExposed": false },
+    { "name": "SUPABASE_SERVICE_ROLE_KEY", "usedIn": ["supabase/functions/notify/index.ts"], "declaredIn": [], "hasDefault": true, "clientExposed": false },
+    { "name": "SUPABASE_URL", "usedIn": ["supabase/functions/notify/index.ts"], "declaredIn": [], "hasDefault": true, "clientExposed": false },
+    { "name": "VITE_SUPABASE_ANON_KEY", "usedIn": ["src/lib/supabase.ts"], "declaredIn": [".env.example"], "hasDefault": false, "clientExposed": true },
+    { "name": "VITE_SUPABASE_URL", "usedIn": ["src/lib/supabase.ts"], "declaredIn": [".env.example"], "hasDefault": false, "clientExposed": true }
+  ],
+  "envLists": {
+    "missingFromExample": ["SUPABASE_SERVICE_ROLE_KEY", "SUPABASE_URL"],
+    "unusedInCode": [],
+    "exposedSecrets": []
+  },
+  "runCommands": [
+    { "kind": "dev", "command": "npm run dev", "source": "package.json", "path": "", "port": 5173 },
+    { "kind": "build", "command": "npm run build", "source": "package.json", "path": "" },
+    { "kind": "start", "command": "npm run preview", "source": "package.json", "path": "" },
+    { "kind": "lint", "command": "npm run typecheck", "source": "package.json", "path": "" },
+    { "kind": "other", "command": "npm run db:reset", "source": "package.json", "path": "" },
+    { "kind": "install", "command": "npm install", "source": "README", "path": "" },
+    { "kind": "start", "command": "npx supabase start", "source": "README", "path": "" },
+    { "kind": "other", "command": "npx supabase db reset", "source": "README", "path": "" },
+    { "kind": "dev", "command": "npx supabase functions serve notify", "source": "README", "path": "" },
+    { "kind": "dev", "command": "npm run dev", "source": "README", "path": "" }
+  ],
+  "endpoints": [
+    { "id": "endpoint:supabase/functions/notify/index.ts#ANY /functions/v1/notify", "facts": { "method": "ANY", "path": "/functions/v1/notify", "framework": "supabase" } }
+  ],
+  "pages": [],
+  "tables": [
+    { "id": "table:activity_log", "facts": { "columns": ["id", "todo_id", "user_id", "action", "created_at"], "rls": "disabled", "models": [] } },
+    { "id": "table:todos", "facts": { "columns": ["id", "user_id", "title", "done", "created_at"], "rls": "enabled", "models": [] } }
+  ],
+  "modelCalls": [],
+  "promptFiles": [],
+  "externalServices": [
+    { "id": "external-service:supabase" }
+  ],
+  "testSuites": [],
+  "handles": [
+    ["endpoint:supabase/functions/notify/index.ts#ANY /functions/v1/notify", "file:supabase/functions/notify/index.ts"]
+  ],
+  "readsWrites": [
+    ["reads", "endpoint:supabase/functions/notify/index.ts#ANY /functions/v1/notify", "table:todos"],
+    ["writes", "endpoint:supabase/functions/notify/index.ts#ANY /functions/v1/notify", "table:activity_log"]
+  ],
+  "tests": [],
+  "calls": [
+    ["file:src/hooks/useSession.ts", "external-service:supabase"],
+    ["file:src/lib/supabase.ts", "external-service:supabase"]
+  ],
+  "references": [],
+  "components": [
+    "src/App.tsx",
+    "src/components/ActivityFeed.tsx",
+    "src/components/AuthForm.tsx",
+    "src/components/TodoForm.tsx",
+    "src/components/TodoItem.tsx",
+    "src/components/TodoList.tsx"
+  ],
+  "lensNotRead": {}
+}

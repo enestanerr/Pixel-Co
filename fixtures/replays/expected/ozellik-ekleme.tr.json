@@ -1,0 +1,28 @@
+{
+  "feed": [
+    {
+      "prompt": null,
+      "lines": ["Oturum başladı"]
+    },
+    {
+      "prompt": "Add a date filter to the orders list",
+      "lines": [
+        "Kodu okuyor",
+        "Sunucu tarafındaki bir işlevi düzenliyor",
+        "Test yazıyor",
+        "Testleri çalıştırıyor",
+        "Bu turu bitirdi, sıra sende",
+        "Oturum kapandı"
+      ]
+    }
+  ],
+  "summary": {
+    "header": "Bu oturumda (26 sn etkin çalışma, 1 tur):",
+    "lines": [
+      "2 dosya değişti (test: 1, sunucu tarafı: 1)",
+      "Testler bir kez çalıştırıldı; sonuç: başarılı",
+      "8.510 belirteç; liste fiyatıyla yaklaşık 0,07 $"
+    ],
+    "attention": null
+  }
+}

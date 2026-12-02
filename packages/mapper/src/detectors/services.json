@@ -1,0 +1,158 @@
+{
+  "services": [
+    {
+      "id": "stripe",
+      "title": "Stripe",
+      "category": "payments",
+      "npm": ["stripe", "@stripe/stripe-js", "@stripe/react-stripe-js"],
+      "python": ["stripe"]
+    },
+    {
+      "id": "paypal",
+      "title": "PayPal",
+      "category": "payments",
+      "npm": ["@paypal/*", "paypal-rest-sdk"],
+      "python": ["paypalrestsdk", "paypalcheckoutsdk", "paypalserversdk"]
+    },
+    { "id": "iyzico", "title": "iyzico", "category": "payments", "npm": ["iyzipay"], "python": ["iyzipay"] },
+    { "id": "lemon-squeezy", "title": "Lemon Squeezy", "category": "payments", "npm": ["@lemonsqueezy/*"] },
+    { "id": "auth0", "title": "Auth0", "category": "auth", "npm": ["auth0", "@auth0/*"], "python": ["auth0"] },
+    { "id": "clerk", "title": "Clerk", "category": "auth", "npm": ["@clerk/*"], "python": ["clerk_backend_api"] },
+    { "id": "next-auth", "title": "NextAuth.js", "category": "auth", "npm": ["next-auth", "@next-auth/*", "@auth/*"] },
+    {
+      "id": "supabase-auth",
+      "title": "Supabase Auth",
+      "category": "auth",
+      "npm": [
+        "@supabase/auth-js",
+        "@supabase/gotrue-js",
+        "@supabase/auth-helpers-nextjs",
+        "@supabase/auth-helpers-react",
+        "@supabase/auth-helpers-remix",
+        "@supabase/auth-helpers-sveltekit",
+        "@supabase/auth-ui-react",
+        "@supabase/auth-ui-shared"
+      ],
+      "python": ["supabase_auth", "gotrue"]
+    },
+    {
+      "id": "firebase-auth",
+      "title": "Firebase Authentication",
+      "category": "auth",
+      "npm": ["firebase/auth", "@firebase/auth", "firebase-admin/auth"],
+      "python": ["firebase_admin.auth"]
+    },
+    {
+      "id": "supabase",
+      "title": "Supabase",
+      "category": "backend",
+      "npm": ["@supabase/*"],
+      "python": ["supabase", "postgrest", "storage3"]
+    },
+    {
+      "id": "firebase",
+      "title": "Firebase",
+      "category": "backend",
+      "npm": ["firebase", "@firebase/*", "firebase-admin", "firebase-functions"],
+      "python": ["firebase_admin"]
+    },
+    {
+      "id": "appwrite",
+      "title": "Appwrite",
+      "category": "backend",
+      "npm": ["appwrite", "node-appwrite"],
+      "python": ["appwrite"]
+    },
+    {
+      "id": "mongodb",
+      "title": "MongoDB",
+      "category": "database",
+      "npm": ["mongodb", "mongoose"],
+      "python": ["pymongo", "motor", "mongoengine"]
+    },
+    {
+      "id": "redis",
+      "title": "Redis",
+      "category": "database",
+      "npm": ["redis", "ioredis", "@redis/*", "@upstash/redis"],
+      "python": ["redis"]
+    },
+    { "id": "resend", "title": "Resend", "category": "email", "npm": ["resend"], "python": ["resend"] },
+    { "id": "sendgrid", "title": "SendGrid", "category": "email", "npm": ["@sendgrid/*"], "python": ["sendgrid"] },
+    { "id": "postmark", "title": "Postmark", "category": "email", "npm": ["postmark"], "python": ["postmarker"] },
+    { "id": "mailgun", "title": "Mailgun", "category": "email", "npm": ["mailgun.js", "mailgun-js"] },
+    { "id": "nodemailer", "title": "Nodemailer", "category": "email", "npm": ["nodemailer"] },
+    { "id": "twilio", "title": "Twilio", "category": "messaging", "npm": ["twilio"], "python": ["twilio"] },
+    {
+      "id": "slack",
+      "title": "Slack",
+      "category": "messaging",
+      "npm": ["@slack/*"],
+      "python": ["slack_sdk", "slack_bolt"]
+    },
+    {
+      "id": "aws-s3",
+      "title": "Amazon S3",
+      "category": "storage",
+      "npm": [
+        "@aws-sdk/client-s3",
+        "@aws-sdk/s3-request-presigner",
+        "@aws-sdk/lib-storage",
+        "@aws-sdk/s3-presigned-post"
+      ]
+    },
+    {
+      "id": "aws",
+      "title": "AWS",
+      "category": "cloud",
+      "npm": ["aws-sdk", "@aws-sdk/*"],
+      "python": ["boto3", "aiobotocore"]
+    },
+    {
+      "id": "google-cloud-storage",
+      "title": "Google Cloud Storage",
+      "category": "storage",
+      "npm": ["@google-cloud/storage"],
+      "python": ["google.cloud.storage"]
+    },
+    {
+      "id": "cloudinary",
+      "title": "Cloudinary",
+      "category": "storage",
+      "npm": ["cloudinary", "next-cloudinary", "@cloudinary/*"],
+      "python": ["cloudinary"]
+    },
+    { "id": "uploadthing", "title": "UploadThing", "category": "storage", "npm": ["uploadthing", "@uploadthing/*"] },
+    { "id": "sentry", "title": "Sentry", "category": "monitoring", "npm": ["@sentry/*"], "python": ["sentry_sdk"] },
+    {
+      "id": "posthog",
+      "title": "PostHog",
+      "category": "analytics",
+      "npm": ["posthog-js", "posthog-node"],
+      "python": ["posthog"]
+    },
+    {
+      "id": "mixpanel",
+      "title": "Mixpanel",
+      "category": "analytics",
+      "npm": ["mixpanel", "mixpanel-browser"],
+      "python": ["mixpanel"]
+    },
+    { "id": "segment", "title": "Segment", "category": "analytics", "npm": ["@segment/*", "analytics-node"] },
+    {
+      "id": "algolia",
+      "title": "Algolia",
+      "category": "search",
+      "npm": ["algoliasearch", "@algolia/*"],
+      "python": ["algoliasearch"]
+    },
+    { "id": "pusher", "title": "Pusher", "category": "realtime", "npm": ["pusher", "pusher-js"], "python": ["pusher"] },
+    {
+      "id": "github",
+      "title": "GitHub",
+      "category": "developer",
+      "npm": ["octokit", "@octokit/*"],
+      "python": ["github"]
+    }
+  ]
+}

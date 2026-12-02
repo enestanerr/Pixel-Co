@@ -1,0 +1,55 @@
+body {
+  font-family: Georgia, "Times New Roman", serif;
+  max-width: 42em;
+  margin: 0 auto;
+  padding: 0 1em;
+  color: #222;
+  background: #fdfcf8;
+}
+
+header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  border-bottom: 1px solid #ddd;
+}
+
+header h1 a {
+  color: inherit;
+  text-decoration: none;
+}
+
+nav a {
+  margin-left: 1em;
+}
+
+.flash {
+  padding: 0.5em 1em;
+  background: #eef6e8;
+  border-left: 4px solid #6a9f4b;
+}
+
+.error {
+  color: #a33;
+}
+
+.post .date {
+  color: #777;
+  font-size: 0.9em;
+}
+
+.form label {
+  display: block;
+  margin-top: 1em;
+}
+
+.form input,
+.form textarea {
+  width: 100%;
+  font: inherit;
+}
+
+.counter {
+  color: #777;
+  font-size: 0.8em;
+}

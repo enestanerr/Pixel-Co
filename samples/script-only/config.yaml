@@ -1,0 +1,3 @@
+# Settings for report.py
+currency: EUR
+min_amount: 5.0

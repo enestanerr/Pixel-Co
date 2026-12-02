@@ -1,0 +1,16 @@
+{"sessionId":"8f2c1a7e-1111-4222-8333-944455556666","projectHash":"shop","startTime":"2026-11-22T10:15:00.000Z","lastUpdated":"2026-11-22T10:15:00.000Z","kind":"main"}
+{"id":"m1","timestamp":"2026-11-22T10:15:10.000Z","type":"user","content":[{"text":"user-text-never-stored"}]}
+{"id":"m2","timestamp":"2026-11-22T10:15:25.000Z","type":"gemini","content":[{"text":"answer-text-never-stored"}],"thoughts":[{"subject":"thought-never-stored","description":"thought-never-stored"}],"model":"gemini-2.5-pro","tokens":{"input":15230,"output":420,"cached":12000,"thoughts":310,"tool":0,"total":15960},"toolCalls":[{"id":"run_shell_command-1795000520000-a1","name":"run_shell_command","args":{"command":"npm test"},"result":[{"text":"result-never-stored"}],"status":"success","timestamp":"2026-11-22T10:15:20.000Z"}]}
+{"id":"m3","timestamp":"2026-11-22T10:15:26.000Z","type":"info","content":"info-text-never-stored"}
+{"$set":{"lastUpdated":"2026-11-22T10:15:30.000Z"}}
+{"broken"
+{"id":"m4","timestamp":"2026-11-22T10:15:40.000Z","type":"gemini","content":[{"text":"answer-text-never-stored"}],"model":"gemini-2.5-pro","tokens":{"input":16000,"output":200,"cached":15000,"thoughts":0,"tool":0,"total":16200},"toolCalls":[{"id":"write_file-1795000531000-b2","name":"write_file","args":{"file_path":"/home/demo/shop/src/app.ts","content":"file-content-never-stored"},"status":"error","timestamp":"2026-11-22T10:15:31.000Z"},{"id":"replace-1795000535000-c3","name":"replace","args":{"file_path":"/home/demo/shop/src/b.ts","old_string":"old-never-stored","new_string":"new-never-stored"},"status":"success","timestamp":"2026-11-22T10:15:35.000Z"}]}
+{"$patch":{"id":"m4","tokens":{"input":16000,"output":260,"cached":15000,"thoughts":40,"tool":0,"total":16300}}}
+{"id":"m5","timestamp":"2026-11-22T10:16:00.000Z","type":"user","content":[{"text":"user-text-never-stored"}]}
+{"id":"m6","timestamp":"2026-11-22T10:16:10.000Z","type":"gemini","content":[{"text":"answer-text-never-stored"}],"model":"gemini-2.5-flash","tokens":{"input":17000,"output":100,"cached":0,"thoughts":0,"tool":0,"total":17100},"toolCalls":[{"id":"read_file-1795000565000-d4","name":"read_file","args":{"file_path":"/home/demo/shop/README.md"},"status":"success","timestamp":"2026-11-22T10:16:05.000Z"}]}
+{"$rewindTo":"m4"}
+{"id":"m7","timestamp":"2026-11-22T10:17:00.000Z","type":"user","content":[{"text":"user-text-never-stored"}]}
+{"id":"m8","timestamp":"2026-11-22T10:17:20.000Z","type":"gemini","content":[{"text":"answer-text-never-stored"}],"model":"gemini-2.5-pro","tokens":{"input":18000,"output":50,"cached":17000,"total":18050}}
+{"id":"c1","timestamp":"2026-11-22T10:17:30.000Z","type":"compression"}
+{"$rewindTo":"no-such-message"}
+{"id":"m9","type":"gemini","model":"gemini-2.5-pro"}

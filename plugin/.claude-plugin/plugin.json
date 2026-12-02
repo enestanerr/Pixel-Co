@@ -1,0 +1,36 @@
+{
+  "name": "seyir",
+  "displayName": "Seyir",
+  "version": "0.1.0",
+  "description": "Shows what the agent is doing above the prompt and in a pane, from the Seyir engine running on this computer (127.0.0.1). Nothing leaves the machine.",
+  "author": { "name": "Seyir" },
+  "keywords": ["observability", "progress", "plan", "local"],
+  "userConfig": {
+    "port": {
+      "type": "number",
+      "title": "Engine port",
+      "description": "The port the Seyir engine listens on at 127.0.0.1.",
+      "default": 47318,
+      "min": 1,
+      "max": 65535
+    },
+    "token": {
+      "type": "string",
+      "title": "Connection key",
+      "description": "The connection key the Seyir engine asks for (seyir setup --level 3 fills it in). Kept as a secret.",
+      "sensitive": true
+    },
+    "autoDeliver": {
+      "type": "boolean",
+      "title": "Send queued tasks by itself",
+      "description": "When a turn ends, send the oldest task queued in the Workshop as the next prompt, without showing it to you first.",
+      "default": false
+    },
+    "openOnUrgent": {
+      "type": "boolean",
+      "title": "Open the pane on an urgent alert",
+      "description": "Open the Seyir pane by itself, once per session, when an alert is urgent. Only where Claude Code docks a pane beside the chat (the terminal's fullscreen layout); elsewhere, /seyir opens it.",
+      "default": true
+    }
+  }
+}

@@ -1,0 +1,82 @@
+// The safety belt's words (docs/15 §2, decision 0031): the reasons the guard hooks and the mod give,
+// the alert's sentences and the guard plan's notes. The rules' names and plain explanations on the
+// Connection page are `ui.guard.rule.*` (guard-ui.ts). Keys `guard.*`. The product name is never
+// written here (use {app}).
+
+export const guardTr = {
+  // The reason (decision 0031 item 6): `{app}: <plain explanation> (<target>). <extra>`.
+  'guard.reason': '{app}: {what} ({target}). {extra}',
+  'guard.reason.stop':
+    "Bu kural «Durdur» düzeyinde, bu yüzden {app} bu adımı durdurdu. Gerekliyse kullanıcıya sor. Kullanıcı Atölye'de bu adım için kuralı bu oturumda susturabilir ya da kuralın düzeyini değiştirebilir.",
+  'guard.what.E-01': 'bu komut bir klasörü içindekilerle birlikte siliyor',
+  'guard.what.E-01.heavy': 'bu komut projenin kökünü, onun üstündeki bir klasörü ya da ev klasörünü siliyor',
+  'guard.what.E-02': 'bu komut sunucudaki kayıtlı geçmişin üzerine yazıyor',
+  'guard.what.E-03': 'bu komut son git kaydından sonraki değişiklikleri siliyor',
+  'guard.what.E-04': 'bu komut veritabanından tablo ya da veri siliyor',
+  'guard.what.E-05': 'bu komut internetten indirdiği bir betiği doğrudan çalıştırıyor',
+  'guard.what.E-06': 'bu adım parola ve anahtarların durduğu bir dosyayı değiştiriyor',
+  'guard.what.E-07': 'bu adım bu projenin dışındaki bir dosyayı değiştiriyor',
+  'guard.what.E-08': 'bu komut işi canlıya ya da paylaşılan bir yere gönderiyor',
+  'guard.what.E-09': 'bu komut gizli ayarları bir adrese gönderiyor olabilir',
+  'guard.extra.E-01': 'Geri alınamaz.',
+  'guard.extra.E-01.heavy': 'Geri alınamaz; bütün proje ve başka dosyalar gidebilir.',
+  'guard.extra.E-02': 'Başkalarının işi kaybolabilir.',
+  'guard.extra.E-03': 'Diske kaydedilmiş olsalar da silinen değişiklikler geri gelmez.',
+  'guard.extra.E-04': 'Yedek yoksa veri geri gelmez.',
+  'guard.extra.E-05': 'Betiğin ne yapacağı önceden görülmez.',
+  'guard.extra.E-06': 'Gizli bilgiler değişebilir ya da bozulabilir.',
+  'guard.extra.E-07': 'Başka bir proje ya da bilgisayarın ayarları etkilenebilir.',
+  'guard.extra.E-08': 'Gönderilen şey geri alınamayabilir.',
+  'guard.extra.E-09': 'Parolalar ve anahtarlar başkasının eline geçebilir.',
+  // The mod's question and its two answers (decision 0031 item 9).
+  'guard.mod.question': 'Yine de devam edilsin mi?',
+  'guard.mod.proceed': 'Devam',
+  'guard.mod.cancel': 'Vazgeç',
+  // The alert's sentence (U-08) where the narrator has none.
+  'guard.subject.heavy': 'Projenin kökünü ya da ev klasörünü siliyor',
+  'guard.subject.outside': 'Projenin dışındaki bir dosyaya yazıyor',
+  'guard.subject.sensitive': 'Parola ya da anahtar dosyasına yazıyor',
+  // The guard plan (decision 0031 item 3).
+  'guard.setup.add': 'Koruma kancaları eklenecek: biri her komuttan ve dosya yazmadan önce, biri her istekten önce.',
+  'guard.setup.update': 'Koruma kancaları bu motorun adresine göre güncellenecek (port {port}).',
+  'guard.setup.remove': 'Koruma kancaları kaldırılacak (girdi sayısı: {count}). İzleme kancaları yerinde kalır.',
+  'guard.setup.nothing': 'Koruma kancaları zaten kurulu. Değişecek bir şey yok.',
+  'guard.setup.nothingToRemove': 'Kaldırılacak koruma kancası yok.',
+} as const;
+
+export const guardEn: Record<keyof typeof guardTr, string> = {
+  'guard.reason': '{app}: {what} ({target}). {extra}',
+  'guard.reason.stop':
+    'This rule is set to “Stop”, so {app} stopped this step. If it is needed, ask the user. In the Workshop they can silence the rule for this step in this session, or change the rule’s level.',
+  'guard.what.E-01': 'this command deletes a folder with everything in it',
+  'guard.what.E-01.heavy': 'this command deletes the project root, a folder above it or the home folder',
+  'guard.what.E-02': 'this command overwrites the history saved on the server',
+  'guard.what.E-03': 'this command deletes the changes made since the last git record',
+  'guard.what.E-04': 'this command deletes tables or data from a database',
+  'guard.what.E-05': 'this command runs a script it downloads from the internet',
+  'guard.what.E-06': 'this step changes a file that holds passwords and keys',
+  'guard.what.E-07': 'this step changes a file outside this project',
+  'guard.what.E-08': 'this command sends the work live or to a shared place',
+  'guard.what.E-09': 'this command may be sending secret settings to an address',
+  'guard.extra.E-01': 'It cannot be undone.',
+  'guard.extra.E-01.heavy': 'It cannot be undone; the whole project and other files may go.',
+  'guard.extra.E-02': 'Other people’s work may be lost.',
+  'guard.extra.E-03': 'Deleted changes do not come back, even if they were saved to disk.',
+  'guard.extra.E-04': 'Without a backup the data does not come back.',
+  'guard.extra.E-05': 'What the script will do is not seen beforehand.',
+  'guard.extra.E-06': 'Secrets may change or break.',
+  'guard.extra.E-07': 'Another project or the computer’s settings may be affected.',
+  'guard.extra.E-08': 'What is sent may not be taken back.',
+  'guard.extra.E-09': 'Passwords and keys may reach someone else.',
+  'guard.mod.question': 'Go ahead anyway?',
+  'guard.mod.proceed': 'Continue',
+  'guard.mod.cancel': 'Cancel',
+  'guard.subject.heavy': 'Deleting the project root or the home folder',
+  'guard.subject.outside': 'Writing to a file outside the project',
+  'guard.subject.sensitive': 'Writing to a password or key file',
+  'guard.setup.add': 'The guard hooks will be added: one before each command and file write, one before each request.',
+  'guard.setup.update': 'The guard hooks will be updated to this engine’s address (port {port}).',
+  'guard.setup.remove': 'The guard hooks will be removed (entries: {count}). The monitoring hooks stay.',
+  'guard.setup.nothing': 'The guard hooks are already installed. Nothing changes.',
+  'guard.setup.nothingToRemove': 'There are no guard hooks to remove.',
+};

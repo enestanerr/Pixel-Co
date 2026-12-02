@@ -1,0 +1,10 @@
+{% extends "layout.html" %}
+{% block title %}{{ post.title }}{% endblock %}
+{% block body %}
+  <article class="post">
+    <h2>{{ post.title }}</h2>
+    <p class="date">{{ post.created|datetimeformat("%d %B %Y, %H:%M") }}</p>
+    <div class="body">{{ post.body }}</div>
+  </article>
+  <p><a href="{{ url_for('index') }}">Back to all posts</a></p>
+{% endblock %}

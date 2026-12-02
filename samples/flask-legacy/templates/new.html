@@ -1,0 +1,11 @@
+{% extends "layout.html" %}
+{% from "_macros.html" import field %}
+{% block title %}New post{% endblock %}
+{% block body %}
+  <form method="post" class="form">
+    {{ field("title", "Title") }}
+    {{ field("body", "Text", type="textarea") }}
+    <p class="counter" data-for="body"></p>
+    <button type="submit">Publish</button>
+  </form>
+{% endblock %}

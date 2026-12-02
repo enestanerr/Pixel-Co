@@ -1,0 +1,168 @@
+{
+  "SessionStart": {
+    "session_id": "019ab3c4-0000-7000-8000-000000000001",
+    "transcript_path": "/home/demo/.codex/sessions/2026/11/22/rollout-2026-11-22T10-15-03-019ab3c4-0000-7000-8000-000000000001.jsonl",
+    "cwd": "/home/demo/shop",
+    "hook_event_name": "SessionStart",
+    "model": "gpt-5-codex",
+    "source": "resume",
+    "permission_mode": "default"
+  },
+  "PreToolUseBash": {
+    "session_id": "019ab3c4-0000-7000-8000-000000000001",
+    "transcript_path": "/home/demo/.codex/sessions/2026/11/22/rollout-2026-11-22T10-15-03-019ab3c4-0000-7000-8000-000000000001.jsonl",
+    "cwd": "/home/demo/shop",
+    "hook_event_name": "PreToolUse",
+    "model": "gpt-5-codex",
+    "permission_mode": "default",
+    "turn_id": "t-1",
+    "tool_name": "Bash",
+    "tool_use_id": "call_bash01",
+    "tool_input": { "command": "npm test" }
+  },
+  "PreToolUseBashList": {
+    "session_id": "019ab3c4-0000-7000-8000-000000000001",
+    "transcript_path": null,
+    "cwd": "/home/demo/shop",
+    "hook_event_name": "PreToolUse",
+    "model": "gpt-5-codex",
+    "permission_mode": "default",
+    "turn_id": "t-1",
+    "tool_name": "Bash",
+    "tool_use_id": "call_bash02",
+    "tool_input": { "command": ["git", "status"] }
+  },
+  "PreToolUseSecret": {
+    "session_id": "019ab3c4-0000-7000-8000-000000000001",
+    "transcript_path": null,
+    "cwd": "/home/demo/shop",
+    "hook_event_name": "PreToolUse",
+    "model": "gpt-5-codex",
+    "permission_mode": "default",
+    "turn_id": "t-1",
+    "tool_name": "Bash",
+    "tool_use_id": "call_bash03",
+    "tool_input": { "command": "API_TOKEN=s3cr3t-value-0123456789 npm run deploy" }
+  },
+  "PreToolUsePatch": {
+    "session_id": "019ab3c4-0000-7000-8000-000000000001",
+    "transcript_path": null,
+    "cwd": "/home/demo/shop",
+    "hook_event_name": "PreToolUse",
+    "model": "gpt-5-codex",
+    "permission_mode": "acceptEdits",
+    "turn_id": "t-2",
+    "tool_name": "apply_patch",
+    "tool_use_id": "call_patch01",
+    "tool_input": {
+      "command": "*** Begin Patch\n*** Add File: src/new.ts\n+export const secretEdit = 1;\n*** Update File: src/lib.ts\n@@\n-old line\n+new line\n*** Delete File: src/old.ts\n*** End Patch\n"
+    }
+  },
+  "PreToolUseMcp": {
+    "session_id": "019ab3c4-0000-7000-8000-000000000001",
+    "transcript_path": null,
+    "cwd": "/home/demo/shop",
+    "hook_event_name": "PreToolUse",
+    "model": "gpt-5-codex",
+    "permission_mode": "default",
+    "turn_id": "t-2",
+    "tool_name": "mcp__docs__search",
+    "tool_use_id": "call_mcp01",
+    "tool_input": { "query": "checkout flow" }
+  },
+  "PreToolUseInSubagent": {
+    "session_id": "019ab3c4-0000-7000-8000-000000000001",
+    "transcript_path": null,
+    "cwd": "/home/demo/shop",
+    "hook_event_name": "PreToolUse",
+    "model": "gpt-5-codex",
+    "permission_mode": "default",
+    "turn_id": "t-3",
+    "tool_name": "update_plan",
+    "tool_use_id": "call_plan01",
+    "tool_input": { "plan": [{ "step": "Read the tests", "status": "in_progress" }] },
+    "agent_id": "agent-7",
+    "agent_type": "reviewer"
+  },
+  "PostToolUse": {
+    "session_id": "019ab3c4-0000-7000-8000-000000000001",
+    "transcript_path": null,
+    "cwd": "/home/demo/shop",
+    "hook_event_name": "PostToolUse",
+    "model": "gpt-5-codex",
+    "permission_mode": "default",
+    "turn_id": "t-1",
+    "tool_name": "Bash",
+    "tool_use_id": "call_bash01",
+    "tool_input": { "command": "npm test" },
+    "tool_response": "Tests  3 passed (3) secret-output"
+  },
+  "SubagentStart": {
+    "session_id": "019ab3c4-0000-7000-8000-000000000001",
+    "transcript_path": null,
+    "cwd": "/home/demo/shop",
+    "hook_event_name": "SubagentStart",
+    "model": "gpt-5-codex",
+    "agent_id": "agent-7",
+    "agent_type": "reviewer"
+  },
+  "SubagentStop": {
+    "session_id": "019ab3c4-0000-7000-8000-000000000001",
+    "transcript_path": null,
+    "cwd": "/home/demo/shop",
+    "hook_event_name": "SubagentStop",
+    "model": "gpt-5-codex",
+    "agent_id": "agent-7",
+    "agent_type": "reviewer",
+    "last_assistant_message": "secret-answer from the reviewer"
+  },
+  "Stop": {
+    "session_id": "019ab3c4-0000-7000-8000-000000000001",
+    "transcript_path": null,
+    "cwd": "/home/demo/shop",
+    "hook_event_name": "Stop",
+    "model": "gpt-5-codex",
+    "permission_mode": "default",
+    "turn_id": "t-1",
+    "stop_hook_active": false,
+    "last_assistant_message": "secret-answer: all tests pass"
+  },
+  "SessionEnd": {
+    "session_id": "019ab3c4-0000-7000-8000-000000000001",
+    "transcript_path": null,
+    "cwd": "/home/demo/shop",
+    "hook_event_name": "SessionEnd",
+    "model": "gpt-5-codex",
+    "reason": "other"
+  },
+  "UserPromptSubmit": {
+    "session_id": "019ab3c4-0000-7000-8000-000000000001",
+    "transcript_path": null,
+    "cwd": "/home/demo/shop",
+    "hook_event_name": "UserPromptSubmit",
+    "model": "gpt-5-codex",
+    "permission_mode": "default",
+    "turn_id": "t-4",
+    "prompt": "secret-prompt: deploy to production"
+  },
+  "PostModelRequest": {
+    "session_id": "019ab3c4-0000-7000-8000-000000000001",
+    "transcript_path": null,
+    "cwd": "/home/demo/shop",
+    "hook_event_name": "PostModelRequest",
+    "model": "gpt-5-codex",
+    "attempt_number": 1,
+    "kind": "sampling",
+    "request_id": "req-1",
+    "thread_id": "019ab3c4-0000-7000-8000-000000000001",
+    "turn_id": "t-1",
+    "status": "completed",
+    "token_usage": {
+      "input_tokens": 100,
+      "cached_input_tokens": 0,
+      "output_tokens": 10,
+      "reasoning_output_tokens": 0,
+      "total_tokens": 110
+    }
+  }
+}

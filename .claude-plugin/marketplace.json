@@ -1,0 +1,11 @@
+{
+  "name": "seyir",
+  "owner": { "name": "Seyir" },
+  "plugins": [
+    {
+      "name": "seyir",
+      "source": "./plugin",
+      "description": "The band above the prompt, the pane, the hooks and the MCP tools of the Seyir engine on this computer."
+    }
+  ]
+}

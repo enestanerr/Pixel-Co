@@ -1,0 +1,41 @@
+version = 1
+
+[[package]]
+name = "alembic"
+version = "1.16.4"
+
+[[package]]
+name = "anthropic"
+version = "0.69.0"
+
+[[package]]
+name = "fastapi"
+version = "0.116.1"
+
+[[package]]
+name = "httpx"
+version = "0.28.1"
+
+[[package]]
+name = "pydantic"
+version = "2.11.7"
+
+[[package]]
+name = "pydantic-settings"
+version = "2.10.1"
+
+[[package]]
+name = "pytest"
+version = "8.4.1"
+
+[[package]]
+name = "ruff"
+version = "0.12.4"
+
+[[package]]
+name = "sqlalchemy"
+version = "2.0.41"
+
+[[package]]
+name = "uvicorn"
+version = "0.35.0"

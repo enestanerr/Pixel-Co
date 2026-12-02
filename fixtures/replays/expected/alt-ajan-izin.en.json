@@ -1,0 +1,27 @@
+{
+  "feed": [
+    {
+      "prompt": null,
+      "lines": ["The session started"]
+    },
+    {
+      "prompt": "Find unused dependencies and remove them",
+      "lines": [
+        "Handing work to a helper agent",
+        "A helper agent started working",
+        "Checking which libraries are used",
+        "Searching the project",
+        "A helper agent finished",
+        "Running a command",
+        "Waiting for your permission to continue",
+        "Finished this turn; it is your move",
+        "The session ended"
+      ]
+    }
+  ],
+  "summary": {
+    "header": "In this session (19 s of active work, 1 turn):",
+    "lines": ["13 thousand tokens; about $0.05 at list price", "Waited for your permission once (8 s)"],
+    "attention": null
+  }
+}

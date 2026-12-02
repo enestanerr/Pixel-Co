@@ -1,0 +1,14 @@
+# bağımlılıklar ve derleme çıktısı
+node_modules
+dist
+dist-ssr
+*.local
+
+# ortam
+.env
+
+# düzenleyici
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store

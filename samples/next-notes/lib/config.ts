@@ -1,0 +1,3 @@
+// Uygulamanın kendi adresi: meta veride ve paylaşılan bağlantılarda kullanılır.
+export const appName = 'Notlar';
+export const appUrl = process.env.NEXT_PUBLIC_APP_URL ?? 'http://localhost:3000';
