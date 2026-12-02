@@ -58,8 +58,7 @@ function hookKey(agent: SetupAgentKind): string {
  * The wizard's last step, "test" (docs/06 §7.1 step 6): waits for the agent's first hook event
  * after the write. `after` is the newest hook time the engine had seen before writing; a later
  * one means the hooks work. After a minute without one, the usual reasons are listed, with the steps
- * the plan left to the person (
-otes, such as approving the hooks in the agent): the likeliest reason.
+ * the plan left to the person (notes, such as approving the hooks in the agent): the likeliest reason.
  */
 export function ConnectionCheck({
   after,

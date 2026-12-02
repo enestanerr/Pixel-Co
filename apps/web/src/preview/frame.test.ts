@@ -32,9 +32,13 @@ function status(server: Partial<PreviewStatus['server']>, project: string): Prev
   };
 }
 
-/** The page's markup with this status in the cache. */
+/**
+ * The page's markup with this status in the cache. A server render reads the store's first state,
+ * whose language follows the machine's (`navigator.language`), so the status goes under both
+ * languages: what the frame shows does not depend on the language.
+ */
 function page(s: PreviewStatus): string {
-  queryClient.setQueryData(previewKeys.status(s.projectId, 'tr'), s);
+  for (const lang of ['tr', 'en'] as const) queryClient.setQueryData(previewKeys.status(s.projectId, lang), s);
   return renderToStaticMarkup(
     createElement(QueryClientProvider, { client: queryClient }, createElement(PreviewPage, { projectId: s.projectId })),
   );

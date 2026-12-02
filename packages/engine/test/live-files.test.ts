@@ -19,7 +19,9 @@ let submitted: Incoming[];
 let later: (() => void)[];
 
 beforeEach(() => {
-  root = fs.mkdtempSync(path.join(os.tmpdir(), 'live-files-'));
+  // The real path: on Windows the temp folder may come as a short (8.3) name, which the live reader
+  // refuses because its real path differs (a possible link).
+  root = fs.realpathSync.native(fs.mkdtempSync(path.join(os.tmpdir(), 'live-files-')));
   sessions = path.join(root, 'sessions');
   fs.mkdirSync(sessions);
   submitted = [];

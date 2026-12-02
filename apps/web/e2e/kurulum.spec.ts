@@ -170,6 +170,9 @@ test.describe('[U2U-KURULUM] first run and the connection wizard', () => {
     await openConnection(page);
     await page.getByTestId('wizard-plan').click();
     await page.getByTestId('wizard-apply').click();
+    // The wizard gives way to the connected card, whose check starts its minute anew: the clock moves
+    // only once that card is in place, or on a slow machine it would move before the minute begins.
+    await expect(page.getByTestId('level-1')).toHaveAttribute('aria-current', 'step');
     await expect(page.getByTestId('wizard-check')).toBeVisible();
     // A minute is the limit (docs/06 §7 step 6): at 59 seconds nothing is said, at 61 the reasons are
     // there (T10, A3 audit). Each reason says when it applies and what to do.

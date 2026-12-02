@@ -521,5 +521,7 @@ describe('[GUV-YEREL] nothing git reads inside the repository is a link (TH-18)'
     // The same wide folder past a small budget: stopped, not listed to the end.
     expect(await vetRepository(roots[1] as string, 100)).toBe(false);
     expect(performance.now() - started).toBeLessThan(2000);
-  });
+    // The bound is the 2 s above, on the reading alone. Writing the 3,000 files first can take longer
+    // than vitest's default 5 s on a slow disk (a CI runner with a virus scanner), so the test gets more.
+  }, 60_000);
 });

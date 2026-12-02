@@ -40,6 +40,31 @@ Enes üç soruyu önerilen seçeneklerle cevapladı.
 - **Yüzde biçimi.** Görseller çekilirken İngilizce arayüzde yüzdenin Türkçe biçimde ("%41") yazıldığı görüldü. `formatPercent` ile düzeltildi; U2U-DIL grubuna test eklendi.
 - **README düzeltmesi.** README kurulumu "yalnız senin kullanıcın için" diye anlatıyordu. Kurulum dosyası ise "kimin için" sayfasını gösteriyor (açık soru 11). README artık "yalnız kendin için kurmayı seç" diyor. Açık soru 11'in kendisi açık kalır.
 
+## Ek: ilk CI koşusu (2026-12-02)
+
+A0'dan beri hiç koşmamış CI ilk push'ta koştu. `check` dört ortamda da geçti; `test`, `e2e` ve `pack` düştü. Hiçbir testin beklentisi ya da eşiği değiştirilmedi.
+
+**Test ortamına bağlı hatalar düzeltildi.** Her biri yerelde CI koşulları kurularak yeniden üretildi ve düzeltmeyle geçtiği görüldü.
+
+1. **Önizleme çerçevesi testi** makinenin diline bağlıydı. Sunucu çizimi deponun ilk durumunu okur, onun dili de `navigator.language`'dan gelir. Test durumu yalnız `tr` anahtarıyla koyuyordu; İngilizce makinede sayfa boş kalıyordu. Artık iki dil anahtarına da konuyor.
+2. **Canlı dosya testleri** Windows'un kısa (8.3) geçici klasör adında düşüyordu. Okuyucu, gerçek yolu farklı görünen dosyayı bağlantı sayıp reddediyor; bu güvenlik davranışı doğru ve değişmedi. Testler geçici klasörü gerçek yoluyla açıyor; `git-vet` testi bunu zaten böyle yapıyordu.
+3. **Veritabanı merceği testi** 100 satırı ayrı ayrı yazıyordu; yavaş diskte bu 5 sn'yi aşıyordu. Artık tek işlemde yazıyor, tablo aynı.
+4. **git-vet testinin kurulumu** 3000 dosya yazıyor. Testteki 2 sn'lik okuma sınırı aynı kaldı; vitest'in genel çalışma sınırı bu test için 60 sn yapıldı.
+5. **npm'in yeri ve ayarları.** `tools/pack.ts` npm'i yalnız Windows'taki yerinde arıyordu; artık macOS ve Linux'taki `lib/node_modules` yerine de bakıyor. Ortamdaki büyük harfli `NPM_CONFIG_CACHE` bizim önbellek ayarımızla yarışıyordu; artık ayıklanıyor. Bu davranışa test eklendi (`tools/npm-env.test.ts`).
+6. **Bağlantı sihirbazının "bir dakika" testi.** Saat, kontrol kartı yeni yerine oturmadan ileri sarılıyordu. Kart yerleşince kendi dakikasını baştan başlatıyor. Test artık kartın yerleşmesini bekliyor.
+
+**İki ayar değişti.**
+
+- **PRF ölçümleri** CI'da ayrı bir işte koşar ve koşuyu düşürmez; yerel kapıda bloklayıcıdır (açık soru 15).
+- **Linux'ta e2e ve pack işleri** koşar ve sonuçları görünür, ama koşuyu düşürmez. Ürün Linux'ta sınanmadı ve README bunu söylüyor. Linux'ta açık kalan üç tarayıcı testi:
+  - Atölye'de klavye okuma sırası: bir adım geri gidiyor (`feed-detail → workshop-history`);
+  - harita aramasında bir seçenek görünür olmuyor;
+  - yolculuk testinde sayfa `ERR_FILE_NOT_FOUND` günlüğe düşürüyor.
+
+  Bunlar "Linux'ta sınanmış" yol haritası maddesinin işidir.
+
+**Eylem sürümleri.** GitHub eylemleri Node 20 uyarısı veriyordu. `actions/checkout@v7`, `actions/setup-node@v7` ve `pnpm/action-setup@v6` sürümlerine geçildi; üçü de node24 ile çalışıyor ve kıran değişiklikleri bu iş akışını etkilemiyor.
+
 ## Sonuçlar
 
 - Açık soru 8'deki yayın adresi için depo artık belli. `appId`, imza ve güncelleme adresi açık kalır; uygulamanın güncelleme denetimi hâlâ hiçbir istek göndermez.

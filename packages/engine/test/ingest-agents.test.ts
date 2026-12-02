@@ -32,7 +32,9 @@ let live: LiveFiles;
 let app: ReturnType<typeof createApp>;
 
 beforeEach(() => {
-  home = fs.mkdtempSync(path.join(os.tmpdir(), 'ingest-agents-'));
+  // The real path: on Windows the temp folder may come as a short (8.3) name, which the live reader
+  // refuses because its real path differs (a possible link).
+  home = fs.realpathSync.native(fs.mkdtempSync(path.join(os.tmpdir(), 'ingest-agents-')));
   codexHome = path.join(home, '.codex');
   const day = path.join(codexHome, 'sessions', '2026', '11', '22');
   fs.mkdirSync(day, { recursive: true });

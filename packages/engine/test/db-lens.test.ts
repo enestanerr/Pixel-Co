@@ -215,8 +215,11 @@ describe("[GUV-SIR] none of the project's own SQL runs", () => {
       INSERT INTO g (id, name) VALUES (1, 'ada');
       INSERT INTO ft (body) VALUES ('hello');
     `);
+    // One transaction: a hundred separate commits each wait for the disk, seconds on a slow one.
     const add = db.prepare('INSERT INTO t VALUES (?)');
+    db.exec('BEGIN');
     for (let i = 1; i <= 100; i++) add.run(i);
+    db.exec('COMMIT');
     db.close();
   }
 

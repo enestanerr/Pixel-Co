@@ -273,25 +273,38 @@ export async function stage(
   return { version, commit, notices };
 }
 
-/** npm's own entry beside this Node: run with Node, so no `.cmd` wrapper needs a shell. */
+/**
+ * npm's own entry beside this Node: run with Node, so no `.cmd` wrapper needs a shell. Windows keeps it
+ * next to `node.exe`; macOS and Linux under `lib/` beside the `bin/` folder that holds `node`.
+ */
 export function npmCli(): string {
-  const file = path.join(path.dirname(process.execPath), 'node_modules', 'npm', 'bin', 'npm-cli.js');
-  if (!fs.existsSync(file)) throw new Error(`npm was not found beside Node (${file})`);
-  return file;
+  const bin = path.dirname(process.execPath);
+  const places = [
+    path.join(bin, 'node_modules', 'npm', 'bin', 'npm-cli.js'),
+    path.join(bin, '..', 'lib', 'node_modules', 'npm', 'bin', 'npm-cli.js'),
+  ];
+  const file = places.find((p) => fs.existsSync(p));
+  if (!file) throw new Error(`npm was not found beside Node (${places.join(', ')})`);
+  return path.resolve(file);
 }
 
 /**
  * npm's environment for a build or a test: a cache and a user config inside `dir`, so the person's npm
- * cache and `.npmrc` are neither read nor written (test finding T7 at the A13 gate).
+ * cache and `.npmrc` are neither read nor written (test finding T7 at the A13 gate). The same settings
+ * already in the environment under another case (`NPM_CONFIG_CACHE`) are left out: Windows names are
+ * case-blind, and with both present which one npm sees would be left to chance.
  */
-export function npmEnv(dir: string): NodeJS.ProcessEnv {
-  return {
-    ...process.env,
+export function npmEnv(dir: string, base: NodeJS.ProcessEnv = process.env): NodeJS.ProcessEnv {
+  const ours: Record<string, string> = {
     npm_config_cache: path.join(dir, 'npm-cache'),
     npm_config_userconfig: path.join(dir, 'npmrc'),
     npm_config_update_notifier: 'false',
     npm_config_fund: 'false',
   };
+  const taken = new Set(Object.keys(ours).map((k) => k.toLowerCase()));
+  const env: NodeJS.ProcessEnv = {};
+  for (const [k, v] of Object.entries(base)) if (!taken.has(k.toLowerCase())) env[k] = v;
+  return { ...env, ...ours };
 }
 
 /** Packs the stage folder into a tarball in dist/pack: its path, the files it holds and its size. */
