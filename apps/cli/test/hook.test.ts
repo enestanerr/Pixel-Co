@@ -207,7 +207,9 @@ describe('[ENT-ALICI] each wrapper stays silent and exits 0 under the agent’s 
       const ran = await shell.run(command as string, START[kind]);
       expect(ran).toMatchObject({ code: 0, stdout: '', stderr: '' });
       expect(await waitFor(() => last(kind))).toBeGreaterThan(0);
-    });
+      // The shell itself may take seconds to start on a CI runner (PowerShell above all); each run is
+      // stopped after 10 s, so the test waits longer than that.
+    }, 30_000);
 
     it(`${shell.name}: Node missing, still silent and 0`, async () => {
       const missing = path.join(home, 'no such folder', process.platform === 'win32' ? 'node.exe' : 'node');
@@ -218,6 +220,6 @@ describe('[ENT-ALICI] each wrapper stays silent and exits 0 under the agent’s 
       );
       const ran = await shell.run(command as string, START[kind]);
       expect(ran).toMatchObject({ code: 0, stdout: '', stderr: '' });
-    });
+    }, 30_000);
   }
 });

@@ -14,7 +14,10 @@ export default defineConfig({
   forbidOnly: true,
   fullyParallel: false,
   workers: 2,
-  retries: 0,
+  // A shared CI runner can be slow for a moment (a virus scan of freshly installed files); there a test
+  // gets one more try, and one that passes on it is reported as flaky, not hidden. On a developer's
+  // computer and at the gate a test runs once (decision 0046).
+  retries: process.env.CI ? 1 : 0,
   timeout: 90_000,
   expect: { timeout: 15_000 },
   reporter: [['list']],

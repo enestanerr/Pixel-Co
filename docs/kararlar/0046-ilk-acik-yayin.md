@@ -64,6 +64,12 @@ A0'dan beri hiç koşmamış CI ilk push'ta koştu. `check` dört ortamda da ge�
   İkinci koşuda yalnız ilki düştü; diğer ikisi geçti, yani Linux'ta kararsızlar. Bunlar "Linux'ta sınanmış" yol haritası maddesinin işidir.
 - **pack testinin "iki örneği haritalar" adımı** dört program başlatıyor; her birine zaten 1 dk tanınıyordu. vitest'in genel 5 sn sınırı ikinci koşuda bunları kesti; bu test için 4 dk yapıldı.
 
+**Üçüncü koşu.**
+
+- PowerShell'i gerçekten başlatan kanca testi Windows/Node 26'da 5 sn'yi aştı. Kabuğun her çalışmasına zaten 10 sn tanınıyordu; iki kabuk testi 30 sn aldı.
+- Paketten kurulan kopyayla koşan e2e'de bir test, bağlantı sayfasını 15 sn içinde göremedi. Aynı test normal e2e işinde geçiyor. Olası neden: yeni kurulan dosyaların ilk okunuşta virüs taramasına takılması. Bu doğrulanmadı.
+- Playwright artık yalnız CI'da (`CI` değişkeni varken) bir kez yeniden deniyor. İkinci denemede geçen test raporda "flaky" diye görünür. Yerelde ve kapıda yeniden deneme yok.
+
 **Eylem sürümleri.** GitHub eylemleri Node 20 uyarısı veriyordu. `actions/checkout@v7`, `actions/setup-node@v7` ve `pnpm/action-setup@v6` sürümlerine geçildi; üçü de node24 ile çalışıyor ve kıran değişiklikleri bu iş akışını etkilemiyor.
 
 ## Sonuçlar
