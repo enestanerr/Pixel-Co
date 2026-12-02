@@ -88,6 +88,16 @@ A0'dan beri hiç koşmamış CI ilk push'ta koştu. `check` dört ortamda da ge�
 - Artık odak yalnız kaybolmuşsa geri veriliyor: hiçbir öğede değilse, sayfa gövdesindeyse ya da kapanan pencerenin içindeyse (`apps/web/src/focus.ts`, testi `focus.test.ts`).
 - Harita, erişilebilirlik ve izleme e2e dosyalarının 39 testi geçti; eski kararsız test 8 tekrarda 8/8 geçti.
 
+**Altıncı koşu yeşil** (`f1ea337`).
+
+- Koşu başarılı. Düşen işler koşuyu düşürmeyenlerdir: iki perf işi (açık soru 15) ve Ubuntu e2e.
+- Harita kod görüntüleyici testi iki Windows işinde de ilk denemede geçti.
+- Kararsız testler:
+  - Ubuntu'da düşen: Atölye klavye okuma sırası (`erisim.spec.ts:433`).
+  - İkinci denemede geçen:
+    - Ubuntu'da ve Windows pack işinde yolculuk ekran görüntüleri (`onizleme.spec.ts:301`);
+    - Windows e2e'de sağlık sayfasının koyu temadaki erişilebilirlik taraması (`karne.spec.ts:687`).
+
 **Eylem sürümleri.** GitHub eylemleri Node 20 uyarısı veriyordu. `actions/checkout@v7`, `actions/setup-node@v7` ve `pnpm/action-setup@v6` sürümlerine geçildi; üçü de node24 ile çalışıyor ve kıran değişiklikleri bu iş akışını etkilemiyor.
 
 ## Sonuçlar
