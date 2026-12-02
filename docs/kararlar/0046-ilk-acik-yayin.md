@@ -70,6 +70,16 @@ A0'dan beri hiç koşmamış CI ilk push'ta koştu. `check` dört ortamda da ge�
 - Paketten kurulan kopyayla koşan e2e'de bir test, bağlantı sayfasını 15 sn içinde göremedi. Aynı test normal e2e işinde geçiyor. Olası neden: yeni kurulan dosyaların ilk okunuşta virüs taramasına takılması. Bu doğrulanmadı.
 - Playwright artık yalnız CI'da (`CI` değişkeni varken) bir kez yeniden deniyor. İkinci denemede geçen test raporda "flaky" diye görünür. Yerelde ve kapıda yeniden deneme yok.
 
+**Dördüncü koşu yeşil** (`328e35a`).
+
+- 14 işin 13'ü geçti. Windows perf işi düştü; bu iş koşuyu düşürmüyor (açık soru 15). README'ye CI rozeti eklendi.
+- İkinci denemede geçen, yani kararsız testler:
+  - Windows'ta harita kod görüntüleyicisi testi (`harita.spec.ts:811`; Linux'ta da bir kez düşmüştü);
+  - Windows'ta masaüstü uygulamasının motor testi (`masaustu.spec.ts:233`);
+  - Ubuntu'da sağlık sayfasının açık temadaki erişilebilirlik taraması (`karne.spec.ts:687`).
+- Ubuntu'daki klavye okuma sırası testi bu koşuda ilk denemede geçti.
+- Kararsız testlerin nedeni bulunup giderilmeli. CI'daki tek yeniden deneme onları gizlemez; her koşuda raporda görünürler.
+
 **Eylem sürümleri.** GitHub eylemleri Node 20 uyarısı veriyordu. `actions/checkout@v7`, `actions/setup-node@v7` ve `pnpm/action-setup@v6` sürümlerine geçildi; üçü de node24 ile çalışıyor ve kıran değişiklikleri bu iş akışını etkilemiyor.
 
 ## Sonuçlar

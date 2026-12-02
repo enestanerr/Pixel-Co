@@ -50,6 +50,9 @@ Yapay zekâ bir projeyi yazarken ne olup bittiğini kod bilmeyenin de anlayacağ
   - İki dilli pazarlama README'si ve topluluk dosyaları eklendi.
   - Yayın: v0.1.0 önizleme sürümü, Windows kurulum dosyasıyla.
   - docs/22 ve docs/23 yalnız yerelde. Çalışma artık `main` üzerinde.
+  - CI ilk kez koştu. Test ortamına bağlı hatalar düzeltildi ve dördüncü koşu yeşil bitti.
+    - Linux'ta e2e ve pack, ayrıca bütün perf ölçümleri koşuyu düşürmüyor (açık soru 15).
+    - Kararsız üç e2e testi karar 0046 ekinde.
 - Enes onay beklenmeden ilerlenmesini ve kendisine gereken adımların atlanmasını istedi ([[kararlar/0003-onay-beklemeden-tam-plan|karar 0003]]).
 - Doğrulama kapıları DK1–DK3 Enes'in; ajan geçemez, "Bekliyor" kalır.
 

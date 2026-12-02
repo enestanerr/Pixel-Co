@@ -12,6 +12,7 @@ See who is working, on which part of the project, what changed and what is still
 without reading a single line of code. Everything runs on your computer.
 
 [![Preview release](https://img.shields.io/github/v/release/enestanerr/Pixel-Co?include_prereleases&label=preview&color=f7b71d&style=flat-square)](https://github.com/enestanerr/Pixel-Co/releases/tag/v0.1.0)
+[![CI](https://img.shields.io/github/actions/workflow/status/enestanerr/Pixel-Co/ci.yml?branch=main&label=CI&style=flat-square)](https://github.com/enestanerr/Pixel-Co/actions/workflows/ci.yml)
 [![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-2c8fd6?style=flat-square)](LICENSE)
 [![Windows x64](https://img.shields.io/badge/Windows-x64-0b0b0b?style=flat-square)](https://github.com/enestanerr/Pixel-Co/releases/tag/v0.1.0)
 [![Node 24+](https://img.shields.io/badge/node-24%2B-3dbe4a?style=flat-square)](#run-from-source)

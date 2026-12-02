@@ -12,6 +12,7 @@ Kimin çalıştığını, projenin hangi parçasında olduğunu, neyin değişti
 tek satır kod okumadan görürsün. Her şey kendi bilgisayarında çalışır.
 
 [![Önizleme sürümü](https://img.shields.io/github/v/release/enestanerr/Pixel-Co?include_prereleases&label=%C3%B6nizleme&color=f7b71d&style=flat-square)](https://github.com/enestanerr/Pixel-Co/releases/tag/v0.1.0)
+[![CI](https://img.shields.io/github/actions/workflow/status/enestanerr/Pixel-Co/ci.yml?branch=main&label=CI&style=flat-square)](https://github.com/enestanerr/Pixel-Co/actions/workflows/ci.yml)
 [![Lisans: Apache-2.0](https://img.shields.io/badge/lisans-Apache--2.0-2c8fd6?style=flat-square)](LICENSE)
 [![Windows x64](https://img.shields.io/badge/Windows-x64-0b0b0b?style=flat-square)](https://github.com/enestanerr/Pixel-Co/releases/tag/v0.1.0)
 [![Node 24+](https://img.shields.io/badge/node-24%2B-3dbe4a?style=flat-square)](#kaynaktan-çalıştırma)
